@@ -1,4 +1,4 @@
-# TITS 论文代码
+# DMU-EFS-Park: Risk-Aware Scene-Adaptive Hierarchical Planning and Safety-Corridor Trajectory Optimization for Confined-Space Automated Parking
 
 | 目录 | 内容与入口 |
 | --- | --- |
