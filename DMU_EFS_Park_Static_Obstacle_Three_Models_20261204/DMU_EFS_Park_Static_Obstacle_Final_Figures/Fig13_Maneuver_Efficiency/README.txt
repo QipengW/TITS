@@ -1,0 +1,3 @@
+Run plot_Fig13_Maneuver_Efficiency.m from any working directory. All required data and helpers are local.
+Maneuver Efficiency. Formal experiments; 900/900 tasks executed. Representative paired repeat 1 is fixed across methods; failed tasks are retained. Continuous body clearance is evaluated independently from QP proposal envelopes. Model order is B03 (PSRO), B08 (CCDDE-IMCTAs), and B00 (DMU-EFS-Park). Execution times refer to the common frozen time scaler; native supervised timing remains separately saved and is not conflated with common replay.
+Missing values remain NaN; no best-repeat substitution. The MAT file stores actual native and public stages. Source IDs and hashes are in data_source.json.

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "ExactSignKnownCaseP": 0.25,
+  "ZeroAndMissingCasesPassed": true,
+  "HolmKnownCasePassed": true,
+  "ActualNewExperimentTestsPerformed": 0
+}

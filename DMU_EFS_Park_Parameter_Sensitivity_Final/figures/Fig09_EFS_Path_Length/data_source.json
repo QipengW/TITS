@@ -1,0 +1,7 @@
+{
+  "statisticsSource": "statistics/Compact_Results.csv",
+  "runSources": "Source field identifies each original runs/<design>/<RunID>",
+  "scope": "Persistent-state EFS parameter sensitivity: accepted path length (m). Each setting follows the same 30-task stream from an identical initial EFS state. Error bars are sample SD across eligible tasks within one stream, not uncertainty across independent stream replications. The vertical line marks the shared default. Conditional quality populations and counts are supplied in the CSV. ",
+  "metric": "Length_m",
+  "defaultReuse": "Shared actual default records, not extra independent trials"
+}

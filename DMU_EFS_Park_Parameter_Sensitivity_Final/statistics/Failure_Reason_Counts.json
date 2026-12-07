@@ -1,0 +1,7 @@
+{
+  "total": 0,
+  "primaryFailureStage": {},
+  "budgetExceededIncludingOtherFailures": 0,
+  "budgetStatusUnavailable": 0,
+  "scope": "Primary stage counts are exclusive; detailed reasons and all stage flags are retained. Zero failure rows means no failed observed trials, not removed failures."
+}

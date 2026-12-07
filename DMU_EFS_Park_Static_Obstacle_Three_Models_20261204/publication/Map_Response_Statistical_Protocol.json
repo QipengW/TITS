@@ -1,0 +1,36 @@
+{
+  "Status": "Original conservative multiplicity families inherited after user-authorized scope reduction",
+  "Comparisons": "Within each model and width, S1/S2/N1/N2 minus paired S0 at the same repetition",
+  "BinaryFamilySize": 84,
+  "BinaryTest": "Exact paired McNemar/binomial; Holm across 7 models x 4 maps x 3 widths",
+  "ContinuousFamilySize": 588,
+  "ContinuousTest": "Exact paired sign test; Holm across all 84 contrasts x 7 metrics",
+  "Metrics": [
+    "PlanningTime_s",
+    "Length_m",
+    "RMSLateral_m",
+    "PlanClearanceLB_m",
+    "TrackClearanceLB_m",
+    "GearSwitches",
+    "Duration_s"
+  ],
+  "Effects": [
+    "paired success risk difference",
+    "paired mean and median differences",
+    "paired dz where defined",
+    "matched rank-biserial"
+  ],
+  "Eligibility": "Planning time: all executed finite pairs. Other metrics: both complete with finite measurements.",
+  "Dependence": "No pooling across maps or widths as independent perturbations. Holm remains applicable under dependence.",
+  "Zeros": "Retained in paired N; excluded only from exact sign-test denominator; all-zero differences yield p=1",
+  "Missing": "Never imputed as zero; N and exclusions reported",
+  "Pilot": "Exploratory only, never pooled into formal confirmation",
+  "CurrentReportedBinary": 36,
+  "CurrentReportedContinuous": 252,
+  "CurrentModels": [
+    "B03",
+    "B08",
+    "B00"
+  ],
+  "OriginalFamilySizesRetained": true
+}

@@ -1,0 +1,7 @@
+{
+  "statisticsSource": "statistics/Compact_Results.csv",
+  "runSources": "Source field identifies each original runs/<design>/<RunID>",
+  "scope": "Paired one-at-a-time sensitivity of DMU-EFS-Park: rms lateral error (m). Each width uses three seeds; error bars denote sample standard deviation when at least two eligible values exist. The vertical line marks the default. ",
+  "metric": "RMSLateral_m",
+  "defaultReuse": "Shared actual default records, not extra independent trials"
+}

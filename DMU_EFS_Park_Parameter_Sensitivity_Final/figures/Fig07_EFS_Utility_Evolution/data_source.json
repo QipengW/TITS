@@ -1,0 +1,7 @@
+{
+  "statisticsSource": "statistics/All_Trials.csv",
+  "runSources": "Source field identifies each original runs/<design>/<RunID>",
+  "scope": "Continuous-task EFS sensitivity: mean historical rule utility. Every setting uses the same initial EFS state, 30-task scene sequence and paired seeds; the default curve is shared. One stream per setting; task samples are not independent stream replicates. Index 0 is the genuinely saved pre-task-1 state and is not an additional executed task. Coincident curves are retained without offsets. ",
+  "metric": "MeanUtilityAfter",
+  "defaultReuse": "Shared actual default records, not extra independent trials"
+}

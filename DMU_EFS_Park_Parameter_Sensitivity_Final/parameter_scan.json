@@ -1,0 +1,194 @@
+{
+  "parameters": [
+    {
+      "id": "particles",
+      "symbol": "N_p",
+      "meaning": "PSO population",
+      "variable": "pso.numParticles",
+      "default": 12,
+      "values": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ],
+      "experiment": "oat",
+      "calls": "terminal.m",
+      "mechanism": "12 includes permanent identity particle; actual coarse evaluations per call 1+(N_p-1)I"
+    },
+    {
+      "id": "iterations",
+      "symbol": "I_p",
+      "meaning": "PSO iterations",
+      "variable": "pso.maxIter",
+      "default": 8,
+      "values": [
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "experiment": "oat",
+      "calls": "terminal.m",
+      "mechanism": "Maximum iterations; particle 1 is retained"
+    },
+    {
+      "id": "temperature",
+      "symbol": "T_r",
+      "meaning": "Risk transport temperature",
+      "variable": "efs.temperature",
+      "default": 0.8,
+      "values": [
+        0.4,
+        0.6,
+        0.8,
+        1,
+        1.2
+      ],
+      "experiment": "oat",
+      "calls": "riskTransport.m",
+      "mechanism": "sigmoid(logit(polarized risk)/T_r); overrides efsOptions 1.2"
+    },
+    {
+      "id": "supervisor",
+      "symbol": "g_s",
+      "meaning": "Directional supervisor gain",
+      "variable": "supervisor.gain",
+      "default": 0.6,
+      "values": [
+        0.3,
+        0.45,
+        0.6,
+        0.75,
+        0.9
+      ],
+      "experiment": "oat",
+      "calls": "supervise.m",
+      "mechanism": "Scales directional correction without changing physical acceptance"
+    },
+    {
+      "id": "smooth",
+      "symbol": "w_s",
+      "meaning": "QP second difference weight",
+      "variable": "param.default(3)",
+      "default": 350,
+      "values": [
+        175,
+        262.5,
+        350,
+        437.5,
+        525
+      ],
+      "experiment": "oat",
+      "calls": "efsParameterPolicy.m; smooth.m",
+      "mechanism": "Initial policy vector component; inherited by EFS initialization, then policy/supervisor modulation"
+    },
+    {
+      "id": "highorder",
+      "symbol": "w_j",
+      "meaning": "QP third difference weight",
+      "variable": "param.default(4)",
+      "default": 2500,
+      "values": [
+        1250,
+        1875,
+        2500,
+        3125,
+        3750
+      ],
+      "experiment": "oat",
+      "calls": "efsParameterPolicy.m; smooth.m",
+      "mechanism": "Spatial third difference weight, not temporal jerk limit"
+    },
+    {
+      "id": "novelty",
+      "symbol": "nu_new",
+      "meaning": "Rule growth novelty threshold",
+      "variable": "efs.noveltyNew",
+      "default": 0.55,
+      "values": [
+        0.275,
+        0.4125,
+        0.55,
+        0.6875,
+        0.825
+      ],
+      "experiment": "stream",
+      "calls": "efsUpdate.m",
+      "mechanism": "Creation requires low membership AND novelty > threshold; cfg overrides .48"
+    },
+    {
+      "id": "density",
+      "symbol": "sigma_0^2",
+      "meaning": "Local density covariance scale",
+      "variable": "efs.covariance",
+      "default": 0.12,
+      "values": [
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18
+      ],
+      "experiment": "stream",
+      "calls": "efsInit.m; efsActivation.m; efsUpdate.m",
+      "mechanism": "Affects initialization covariance, density and novelty; initial EFS fixed across settings to isolate ongoing mechanism"
+    },
+    {
+      "id": "utility",
+      "symbol": "beta_U",
+      "meaning": "Rule utility exponent weight",
+      "variable": "efs.utilityWeight",
+      "default": 0.5,
+      "values": [
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75
+      ],
+      "experiment": "stream",
+      "calls": "efsPredict.m",
+      "mechanism": "Normalized weights times exp(beta_U*clipped utility); one-rule cancellation documented"
+    },
+    {
+      "id": "rules",
+      "symbol": "L_max",
+      "meaning": "Maximum rule count",
+      "variable": "efs.maxRules",
+      "default": 16,
+      "values": [
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "experiment": "stream",
+      "calls": "efsUpdate.m",
+      "mechanism": "Positive integer growth budget; no effect if observed rule count never reaches cap"
+    }
+  ],
+  "widths": [
+    4.5,
+    5.5,
+    6.5
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "streamLength": 30,
+  "streamNames": [
+    "narrow_perpendicular",
+    "irregular_obstacles",
+    "cluttered_entry",
+    "asymmetric_left",
+    "asymmetric_right"
+  ],
+  "streamReplicates": 1,
+  "note": "Paired pilot; one fixed 30-task stream per setting, not independent stream replication. Defaults run once within each design, never pooled as new repetitions."
+}

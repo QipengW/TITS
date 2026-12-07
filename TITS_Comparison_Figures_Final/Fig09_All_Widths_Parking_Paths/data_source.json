@@ -1,0 +1,413 @@
+{
+  "batch": "public_replay_20261126_191356_b2849cb4",
+  "nativeSourceHash": "8405fa59ca0a261e7c591e892d4a818b9b89a32b65d6051d2c4ece0d3da22455",
+  "publicEvaluationSourceHash": "b2849cb497e56e11e0be45fcfb85d1dccee417175dd066fd640f4d067b0ba64b",
+  "sourceRootRelativeToWorkspace": "八模型_TITS可信实验平台_20261125\\validated_platform\\runs\\public_replay_20261126_191356_b2849cb4",
+  "models": [
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B13",
+    "B00"
+  ],
+  "modelNames": [
+    "PSRO",
+    "HA-NMPC",
+    "mCMA-ES-SF",
+    "I-RRT",
+    "CCDDE-IMCTAs",
+    "TT-HA*",
+    "DMU-EFS-Park"
+  ],
+  "widths": [
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5
+  ],
+  "representativeSeed": 2,
+  "sources": [
+    {
+      "ID": "B03",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B03/width_4.5m/rep_002",
+      "ResultSHA256": "7aa7c7b1a30b1fb39e450207f76a77ae8655258c7cc38c9dafcb2e11da44a347",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B04/width_4.5m/rep_002",
+      "ResultSHA256": "be427ce8f3e503e62650494c925a6de62ce0fd88bf951ec51915f80be4f7a995",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B05/width_4.5m/rep_002",
+      "ResultSHA256": "79400d04315c101b507bfbc42cb2aeb23ecba009a75fb9e57916924adea46618",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B07/width_4.5m/rep_002",
+      "ResultSHA256": "18ce877db18bf599a445f55eafe53b1d36bb4e12c33a4c3535a9ca5ba856e402",
+      "Reason": "No certified native final candidate; frontend/solver diagnostics retained in r.extra",
+      "SpatialPassed": false,
+      "FullPassed": false
+    },
+    {
+      "ID": "B08",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B08/width_4.5m/rep_002",
+      "ResultSHA256": "fe2eff9b5bb06a6921c687d5a5518927dabe696fc21006ce8bf247e8fd34f97b",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B13/width_4.5m/rep_002",
+      "ResultSHA256": "5792304476fa3e62950ebf093142ebbebb5adb555403f98b6209d65923ef0525",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B00/width_4.5m/rep_002",
+      "ResultSHA256": "c4e30bf8340de8de391d29824715f583be782b1b95dd91929565b55675839611",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B03",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B03/width_5.0m/rep_002",
+      "ResultSHA256": "25adcf640a716008c30ec345b719fe34f60c938cc6e7ea5313b4c06ab795bb0f",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B04/width_5.0m/rep_002",
+      "ResultSHA256": "0d6085c05879e8a672b0817eebdb2e4788f15239f9678f53f0f78dfb29d16c88",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B05/width_5.0m/rep_002",
+      "ResultSHA256": "5c1bded890f08ae3c57299726126a2c730785bdcafe0614f94711b7fd22f1028",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B07/width_5.0m/rep_002",
+      "ResultSHA256": "f9b3002331d96a8d0e589070b61b5e66f6fa88b296c6f86fdd99cac9d1dab3cc",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B08",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B08/width_5.0m/rep_002",
+      "ResultSHA256": "9cfb6d1d93207f93438fbe201297d5ad1f92b774f73fcda85ca32e2afdbe9f9e",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B13/width_5.0m/rep_002",
+      "ResultSHA256": "931149fc0f6106cec6d5d7c2eff2135af966f188828fd34c1f3baf4b78973615",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 5.0,
+      "Seed": 2,
+      "Record": "B00/width_5.0m/rep_002",
+      "ResultSHA256": "eba99b34c6c167923736834662c75c495922c912b903ffbdb460a631732ce962",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B03",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B03/width_5.5m/rep_002",
+      "ResultSHA256": "6e5eadcddc86ca395d56b5aa55215e1ab7396533bd7bb8018a24c3831ba1d9fa",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B04/width_5.5m/rep_002",
+      "ResultSHA256": "da8031fa820618dbb0d5952a5c4882334d20cf0fe4e75a093df1aff101f11f28",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B05/width_5.5m/rep_002",
+      "ResultSHA256": "04b6931eb8ebf483f85905da112632d14115e45ab6aadb0ad4cfa1b64c82ac9a",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B07/width_5.5m/rep_002",
+      "ResultSHA256": "8e2af23ff2256f5d3a4a7aaffe3b1bdea3adeb2fdca21eb64e4646cf28db4394",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B08",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B08/width_5.5m/rep_002",
+      "ResultSHA256": "6f754c8f57b651e56cd6e40d72090d17f7d02ab96cae86e485c66b2b194f17d7",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B13/width_5.5m/rep_002",
+      "ResultSHA256": "5d140519b0fb8652579b420f648c41d3279dc82b72a417b8b6dc35844fb93a36",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 5.5,
+      "Seed": 2,
+      "Record": "B00/width_5.5m/rep_002",
+      "ResultSHA256": "325e1133486c03c530c1fabb8e8186b4319e1909c59c708caeb7b6f24a1f389f",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B03",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B03/width_6.0m/rep_002",
+      "ResultSHA256": "39e67c6f02ef2a22edd14b66455ab246f9858e2d3ffa112b3b96c16eb090e9fa",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B04/width_6.0m/rep_002",
+      "ResultSHA256": "33010c62786cebe4338b11f5c18dda0b331dc4e941382c5b54bbf2994d584b9f",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B05/width_6.0m/rep_002",
+      "ResultSHA256": "3e9b9f84488ba3a1c85edb9fe21df5d619a94178c3644f7e949339f210b6de67",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B07/width_6.0m/rep_002",
+      "ResultSHA256": "4ebeb3302b32a1ea3fc785aa5bdddcd91861996b837184f6c3f07086041384f5",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B08",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B08/width_6.0m/rep_002",
+      "ResultSHA256": "6d91349c54ac785356a3bc8016b191a6c5a5b9de57c3194fbbbbb39a3e5ff257",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B13/width_6.0m/rep_002",
+      "ResultSHA256": "c5c77a874df26af9518b24fc434f9cce7d28df44a9af5eaa067490fd88df8523",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 6.0,
+      "Seed": 2,
+      "Record": "B00/width_6.0m/rep_002",
+      "ResultSHA256": "8f75809d7ec75dccea1f83759153cf7d1d15fd69bde8635409f950dde8e7ba74",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B03",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B03/width_6.5m/rep_002",
+      "ResultSHA256": "94b539a29aac7c4666d92dbd8393db1e2e43e970d10ba107e4800240fdfb3c12",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B04/width_6.5m/rep_002",
+      "ResultSHA256": "861c55794356aa21fc7c9653a136c1ce0ef2833036b07353e980171437264051",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B05/width_6.5m/rep_002",
+      "ResultSHA256": "35634822211b437fb8fb91c76caeba9a599bd4bda7b6fd5719ceaebc5fb7d909",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B07/width_6.5m/rep_002",
+      "ResultSHA256": "9c31f8d4c790372566e8372bfb8d9c661f0b3a6b1aaa6925735abfec39f190f2",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B08",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B08/width_6.5m/rep_002",
+      "ResultSHA256": "e9e51fd9966d718b9e62b31bca103687286e51fc3235825d220877149baedd73",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B13/width_6.5m/rep_002",
+      "ResultSHA256": "12a2b7d78744d6b9d983f2b3aa1b0b1dc3c83e942990a803d39c889c2f6a2585",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 6.5,
+      "Seed": 2,
+      "Record": "B00/width_6.5m/rep_002",
+      "ResultSHA256": "e2bfe0a1ec5005e4255de947906189a1b77121d987b675c1cf27267013d0a78f",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    }
+  ],
+  "metrics": [],
+  "geometry": "Rear-axle pose; front extent 3.44m, rear extent 1.015m, width 1.916m, wheelbase 2.5m. Source MAT includes exact parameters.",
+  "clearancePostprocessing": "Exact saved-trajectory rectangle-to-obstacle-segment sampled clearance, independently computed with global-polygon geometry. helpers/FP_clearance.m preserves batch local-slab geometry for reproducibility; no control/planning rerun. Sampled profiles are not continuous certificates.",
+  "synchronization": "Saved tracking.reference timestamps checked against actual tracking.samples. Saved errors independently recomputed with max discrepancy <1e-9. No unequal-row trajectory subtraction.",
+  "nativeTiming": "Frozen native timing reused. Public stages re-measured. Composite complete cost is not a new whole-run wall measurement. Replay adds no independent planning trial.",
+  "limitations": "Three nominal repeats, deterministic duplicates retained; no population probability or significance claim. Public pass is not native optimizer/controller completion.",
+  "savedMATFields": {
+    "raw": "nativeRaw",
+    "optimized": "nativeOptimized",
+    "final": "nativeFinal",
+    "physical": "physical",
+    "reference": "tr.samples",
+    "actual": "tracking.samples",
+    "sync": "tracking.reference",
+    "scene": "sc",
+    "vehicle": "validCfg.vehicle",
+    "pathMetrics": "detail.metrics",
+    "trackingMetrics": "tracking.metrics",
+    "timeMetrics": "tr",
+    "stageFlagsAndTimes": "row / record.json"
+  },
+  "profileUnitConversions": {
+    "savedPositionAndLateralErrors": "metres; multiplied by 1000 for mm axes",
+    "savedHeadingErrors": "radians; multiplied by 180/pi for deg axes",
+    "referenceSteering": "atan(saved vehicle.wheelbase * reference curvature), radians converted to degrees",
+    "savedTimes": "seconds, unchanged; no stretching or normalization",
+    "sampledClearance": "metres, exact saved-pose rectangle/segment geometry"
+  },
+  "offlineFullRecords": "Source_Records_Selected at package root contains all 105 selected original records; B09 copies in Excluded_B09_Records. Independent figure folders use their own data/input_data.mat only."
+}

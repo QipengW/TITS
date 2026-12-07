@@ -1,0 +1,7 @@
+{
+  "statisticsSource": "statistics/Compact_Results.csv",
+  "runSources": "Source field identifies each original runs/<design>/<RunID>",
+  "scope": "Complete-process passes / actual completed tasks for the paired single-task OAT pilot; grey denotes unavailable settings. ",
+  "metric": "",
+  "defaultReuse": "Shared actual default records, not extra independent trials"
+}

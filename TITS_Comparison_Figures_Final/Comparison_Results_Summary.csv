@@ -1,0 +1,771 @@
+﻿ID,Model,Width_m,Metric,Label,Unit,Category,Population,Actual_N,Eligible_N,Valid_N,MissingEligible_N,FullPassed,FullFailed,Mean,SampleSD,Median,ConversionFromSavedSI
+B03,PSRO,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.26204256666666,0.1015202574973744,119.2669709,1
+B03,PSRO,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.69957926666667,0.228307348428481,119.73081570000001,1
+B03,PSRO,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.4375367,0.1273235905608619,0.4638448,1
+B03,PSRO,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,19.685461481602132,0.768331358554377,20.129057798290333,1
+B03,PSRO,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17026718457694964,0.0003092858819536552,0.17008861828974714,1
+B03,PSRO,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15072258241363978,7.834106268154438e-05,0.15076781264726757,1
+B03,PSRO,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.162792176433858,0.0014421905643664846,0.16195952732329827,1
+B03,PSRO,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800401406476184,3.713052418385378e-05,0.2800187033294857,1
+B03,PSRO,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.4421545769223505,0.3829170960137694,0.66323186538321,1
+B03,PSRO,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B03,PSRO,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,30.333333333333332,9.814954576223638,36.0,1
+B03,PSRO,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,154.88333333333333,35.88231923013521,175.59999999999997,1
+B03,PSRO,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.772981040543509,0.22193949939611002,3.644844210823354,1000
+B03,PSRO,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B03,PSRO,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.4058157167753613,1.4330838070710252,0.5784243949916114,1000
+B03,PSRO,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.006161900639379975,0.001108663788245451,0.006801987975964276,57.29577951308232
+B03,PSRO,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.12299315413315076,0.020773201502918174,0.11099974065351063,57.29577951308232
+B03,PSRO,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.44881986144321157,0.11437715042840134,0.38278418285423177,57.29577951308232
+B03,PSRO,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16992443963724474,0.0021197389667318577,0.16870060777419035,1
+B03,PSRO,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.540930466666667,0.8818292230033906,3.0456267,1
+B03,PSRO,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,115.7158671,0.9789912253975466,116.2192974,1
+B03,PSRO,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B03,PSRO,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.06616953333334,0.04537760033786827,119.0412774,1
+B03,PSRO,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.39728326666666,0.11116605313495143,119.3345535,1
+B03,PSRO,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3311137333333333,0.06585468033187417,0.295868,1
+B03,PSRO,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,18.273833280693133,0.0,18.273833280693133,1
+B03,PSRO,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1985288972419523,0.0,0.1985288972419523,1
+B03,PSRO,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18194490537911895,0.0,0.18194490537911895,1
+B03,PSRO,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.19411377974227992,0.0,0.19411377974227992,1
+B03,PSRO,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2780878209080718,0.0,0.2780878209080718,1
+B03,PSRO,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7942892035807767,0.0,0.7942892035807767,1
+B03,PSRO,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B03,PSRO,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,26.0,0.0,26.0,1
+B03,PSRO,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,130.39999999999998,0.0,130.39999999999998,1
+B03,PSRO,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.749074299887657,0.0,3.749074299887657,1000
+B03,PSRO,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000001671473527,0.0,15.000001671473527,1000
+B03,PSRO,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.2959706438849183,0.0,1.2959706438849183,1000
+B03,PSRO,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.02856222981885267,0.0,0.02856222981885267,57.29577951308232
+B03,PSRO,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1126479394834895,0.0,0.1126479394834895,57.29577951308232
+B03,PSRO,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.4001171320958713,0.0,0.4001171320958713,57.29577951308232
+B03,PSRO,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.19798928122827655,0.0,0.19798928122827655,1
+B03,PSRO,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.0546318666666665,0.13148508085149171,3.0500369,1
+B03,PSRO,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,116.00913343333333,0.17252462084074538,115.986948,1
+B03,PSRO,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B03,PSRO,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,117.98541413333334,0.045800840366996894,117.9770625,1
+B03,PSRO,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,118.32138973333333,0.10235604292319009,118.29093780000001,1
+B03,PSRO,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3359756,0.0569844875671441,0.31387529999999997,1
+B03,PSRO,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.405266599162143,0.0,17.405266599162143,1
+B03,PSRO,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.20797936398651018,0.0,0.20797936398651018,1
+B03,PSRO,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18011456698493183,0.0,0.18011456698493183,1
+B03,PSRO,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1871672304255726,0.0,0.1871672304255726,1
+B03,PSRO,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2792639047081302,0.0,0.2792639047081302,1
+B03,PSRO,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7911239965409712,0.0,0.7911239965409712,1
+B03,PSRO,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B03,PSRO,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,20.0,0.0,20.0,1
+B03,PSRO,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,109.95,0.0,109.95,1
+B03,PSRO,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.726718757210987,0.0,4.726718757210987,1000
+B03,PSRO,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B03,PSRO,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.9397715294392699,0.0,0.9397715294392699,1000
+B03,PSRO,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.010678972506114647,0.0,0.010678972506114647,57.29577951308232
+B03,PSRO,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.14379167070187876,0.0,0.14379167070187876,57.29577951308232
+B03,PSRO,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3880260736643695,0.0,0.3880260736643695,57.29577951308232
+B03,PSRO,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.2071042258300909,0.0,0.2071042258300909,1
+B03,PSRO,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.4991769333333334,0.058187308665836476,1.5235128,1
+B03,PSRO,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,116.48482453333332,0.0618726098758782,116.492052,1
+B03,PSRO,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B03,PSRO,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,116.81152206666667,0.05730512662488154,116.8409634,1
+B03,PSRO,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,117.01084546666667,0.07420121891865461,117.04520720000001,1
+B03,PSRO,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.1993234,0.017188761356188516,0.2042438,1
+B03,PSRO,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,21.05860263412506,0.0,21.05860263412506,1
+B03,PSRO,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18624859587376455,0.0,0.18624859587376455,1
+B03,PSRO,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1501518459064093,0.0,0.1501518459064093,1
+B03,PSRO,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16205165803578073,0.0,0.16205165803578073,1
+B03,PSRO,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2767763994766744,0.0,0.2767763994766744,1
+B03,PSRO,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.521843381956539,0.0,0.521843381956539,1
+B03,PSRO,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B03,PSRO,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,10.0,0.0,10.0,1
+B03,PSRO,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,90.35000000000001,0.0,90.35000000000001,1
+B03,PSRO,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.866601578825425,0.0,4.866601578825425,1000
+B03,PSRO,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B03,PSRO,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.0449938812140747,0.0,1.0449938812140747,1000
+B03,PSRO,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.01247644944624914,0.0,0.01247644944624914,57.29577951308232
+B03,PSRO,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1437596086111885,0.0,0.1437596086111885,57.29577951308232
+B03,PSRO,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.37516815531383424,0.0,0.37516815531383424,57.29577951308232
+B03,PSRO,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.18567309012605968,0.0,0.18567309012605968,1
+B03,PSRO,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.22208486666666666,0.012547005419753886,0.2148444,1
+B03,PSRO,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,116.5875566,0.07039582281875345,116.6244547,1
+B03,PSRO,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B03,PSRO,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,118.0428514,0.37130146576145784,117.9423294,1
+B03,PSRO,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,118.30992693333334,0.36319124204625663,118.33833630000001,1
+B03,PSRO,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.26707553333333334,0.11166667877394461,0.2040149,1
+B03,PSRO,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,21.238618327590856,0.0,21.238618327590856,1
+B03,PSRO,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1837318228569086,0.0,0.1837318228569086,1
+B03,PSRO,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15055816423629562,0.0,0.15055816423629562,1
+B03,PSRO,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1736954691468979,0.0,0.1736954691468979,1
+B03,PSRO,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.27902861989856503,0.0,0.27902861989856503,1
+B03,PSRO,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.689251051484984,0.0,0.689251051484984,1
+B03,PSRO,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B03,PSRO,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B03,PSRO,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,92.90000000000002,0.0,92.90000000000002,1
+B03,PSRO,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.2922579535777015,0.0,4.2922579535777015,1000
+B03,PSRO,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B03,PSRO,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.0985225329781987,0.0,1.0985225329781987,1000
+B03,PSRO,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.0033958661948719055,0.0,0.0033958661948719055,57.29577951308232
+B03,PSRO,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.12433737599929769,0.0,0.12433737599929769,57.29577951308232
+B03,PSRO,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.37454448851025124,0.0,0.37454448851025124,57.29577951308232
+B03,PSRO,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.183604243750696,0.0,0.183604243750696,1
+B03,PSRO,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.2108377,0.0487697588367012,1.208899,1
+B03,PSRO,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,116.83005093333333,0.3627225471577181,116.6795236,1
+B03,PSRO,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B04,HA-NMPC,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.2366739,0.09369286778869834,119.1845025,1
+B04,HA-NMPC,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,119.49307326666667,0.08059204237021832,119.4508064,1
+B04,HA-NMPC,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2563993666666667,0.01453749762178253,0.25790440000000003,1
+B04,HA-NMPC,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,18.79826884822573,0.0,18.79826884822573,1
+B04,HA-NMPC,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B04,HA-NMPC,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B04,HA-NMPC,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16445747465497745,0.0,0.16445747465497745,1
+B04,HA-NMPC,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838838,0.0,0.2800830152838838,1
+B04,HA-NMPC,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,6.314426473628962e-13,0.0,6.314426473628962e-13,1
+B04,HA-NMPC,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B04,HA-NMPC,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,19.0,0.0,19.0,1
+B04,HA-NMPC,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,113.45000000000002,0.0,113.45000000000002,1
+B04,HA-NMPC,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.029254699983818,0.0,4.029254699983818,1000
+B04,HA-NMPC,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B04,HA-NMPC,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.060598360342862,0.0,3.060598360342862,1000
+B04,HA-NMPC,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.004881725966211372,0.0,0.004881725966211372,57.29577951308232
+B04,HA-NMPC,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.14697998109243107,0.0,0.14697998109243107,57.29577951308232
+B04,HA-NMPC,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5808912186211712,0.0,0.5808912186211712,57.29577951308232
+B04,HA-NMPC,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17237210336335348,0.0,0.17237210336335348,1
+B04,HA-NMPC,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.4270524,0.6462816811651015,3.2324591,1
+B04,HA-NMPC,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,115.80471736666667,0.5569328452143336,115.9387678,1
+B04,HA-NMPC,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B04,HA-NMPC,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,78.629082,4.364237448339886,77.3092328,1
+B04,HA-NMPC,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,78.9583854,4.323617389566601,77.7244159,1
+B04,HA-NMPC,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3293034,0.0776815573858429,0.3087897,1
+B04,HA-NMPC,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.66791758469183,0.0,17.66791758469183,1
+B04,HA-NMPC,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17007245586747757,0.0,0.17007245586747757,1
+B04,HA-NMPC,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15056689236369938,0.0,0.15056689236369938,1
+B04,HA-NMPC,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1504691586167528,0.0,0.1504691586167528,1
+B04,HA-NMPC,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008232966982916,0.0,0.28008232966982916,1
+B04,HA-NMPC,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.5101047811149217,0.0,0.5101047811149217,1
+B04,HA-NMPC,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B04,HA-NMPC,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,28.0,0.0,28.0,1
+B04,HA-NMPC,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,123.09999999999998,0.0,123.09999999999998,1
+B04,HA-NMPC,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.4912781570494205,0.0,2.4912781570494205,1000
+B04,HA-NMPC,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B04,HA-NMPC,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.7586176211574963,0.0,0.7586176211574963,1000
+B04,HA-NMPC,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.019943013200830972,0.0,0.019943013200830972,57.29577951308232
+B04,HA-NMPC,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.13859950339016666,0.0,0.13859950339016666,57.29577951308232
+B04,HA-NMPC,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6191985246939107,0.0,0.6191985246939107,57.29577951308232
+B04,HA-NMPC,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1679050755126633,0.0,0.1679050755126633,1
+B04,HA-NMPC,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.3003549333333333,0.47892608890084826,3.0763905,1
+B04,HA-NMPC,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,75.32558376666667,3.922247463921381,74.3330364,1
+B04,HA-NMPC,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B04,HA-NMPC,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,31.924463199999998,1.1609334605008854,31.3122908,1
+B04,HA-NMPC,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,32.252455733333335,1.189461125281636,31.7258736,1
+B04,HA-NMPC,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.32799253333333334,0.09908643624156305,0.3509534,1
+B04,HA-NMPC,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,16.848609913220702,0.0,16.848609913220702,1
+B04,HA-NMPC,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17010109853686203,0.0,0.17010109853686203,1
+B04,HA-NMPC,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15014220194978217,0.0,0.15014220194978217,1
+B04,HA-NMPC,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1532744398859571,0.0,0.1532744398859571,1
+B04,HA-NMPC,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008289647036655,0.0,0.28008289647036655,1
+B04,HA-NMPC,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.5469622173186968,0.0,0.5469622173186968,1
+B04,HA-NMPC,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B04,HA-NMPC,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,23.0,0.0,23.0,1
+B04,HA-NMPC,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,106.7,0.0,106.7,1
+B04,HA-NMPC,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.2406898178495025,0.0,2.2406898178495025,1000
+B04,HA-NMPC,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B04,HA-NMPC,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.32034803360503,0.0,2.32034803360503,1000
+B04,HA-NMPC,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.014729742177087786,0.0,0.014729742177087786,57.29577951308232
+B04,HA-NMPC,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1480594836478448,0.0,0.1480594836478448,57.29577951308232
+B04,HA-NMPC,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6382551492434577,0.0,0.6382551492434577,57.29577951308232
+B04,HA-NMPC,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1692379604512472,0.0,0.1692379604512472,1
+B04,HA-NMPC,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.5116375,0.15232614042707832,1.475359,1
+B04,HA-NMPC,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,30.411304366666666,1.020411931567633,29.929493700000002,1
+B04,HA-NMPC,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B04,HA-NMPC,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,34.474032566666665,1.0910602312827278,34.266966599999996,1
+B04,HA-NMPC,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,34.727895499999995,1.0923954121874662,34.5717672,1
+B04,HA-NMPC,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2538629333333333,0.044792831176911914,0.2361667,1
+B04,HA-NMPC,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.97766994230824,0.0,17.97766994230824,1
+B04,HA-NMPC,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17003928387348177,0.0,0.17003928387348177,1
+B04,HA-NMPC,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1514815213255732,0.0,0.1514815213255732,1
+B04,HA-NMPC,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15168115387180506,0.0,0.15168115387180506,1
+B04,HA-NMPC,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830051395281,0.0,0.2800830051395281,1
+B04,HA-NMPC,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.6816865496471085,0.0,0.6816865496471085,1
+B04,HA-NMPC,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B04,HA-NMPC,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,22.0,0.0,22.0,1
+B04,HA-NMPC,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,112.24999999999997,0.0,112.24999999999997,1
+B04,HA-NMPC,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.4594748737636425,0.0,2.4594748737636425,1000
+B04,HA-NMPC,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B04,HA-NMPC,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.109319203791179,0.0,3.109319203791179,1000
+B04,HA-NMPC,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.003493092721407966,0.0,0.003493092721407966,57.29577951308232
+B04,HA-NMPC,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.13709098481515536,0.0,0.13709098481515536,57.29577951308232
+B04,HA-NMPC,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.624707712124948,0.0,0.624707712124948,57.29577951308232
+B04,HA-NMPC,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1690366335435651,0.0,0.1690366335435651,1
+B04,HA-NMPC,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.1056259,0.01493572509421622,0.1072316,1
+B04,HA-NMPC,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,34.3661281,1.0962729313320045,34.175509399999996,1
+B04,HA-NMPC,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B04,HA-NMPC,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,33.47710036666666,1.1461156560116896,33.0731305,1
+B04,HA-NMPC,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,33.567038466666666,1.1436897089944031,33.1646162,1
+B04,HA-NMPC,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.08993809999999999,0.002506520881620573,0.09128239999999999,1
+B04,HA-NMPC,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,21.051149047143877,0.0,21.051149047143877,1
+B04,HA-NMPC,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1797776014188011,0.0,0.1797776014188011,1
+B04,HA-NMPC,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15113548682061137,0.0,0.15113548682061137,1
+B04,HA-NMPC,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1516515867245129,0.0,0.1516515867245129,1
+B04,HA-NMPC,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.27969133132699336,0.0,0.27969133132699336,1
+B04,HA-NMPC,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,6.15863865215805e-12,0.0,6.15863865215805e-12,1
+B04,HA-NMPC,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B04,HA-NMPC,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,2.0,0.0,2.0,1
+B04,HA-NMPC,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,44.0,0.0,44.0,1
+B04,HA-NMPC,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.762099394610938,0.0,4.762099394610938,1000
+B04,HA-NMPC,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B04,HA-NMPC,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.111436813805817,0.0,2.111436813805817,1000
+B04,HA-NMPC,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.0015287696292210398,0.0,0.0015287696292210398,57.29577951308232
+B04,HA-NMPC,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.12677554303391092,0.0,0.12677554303391092,57.29577951308232
+B04,HA-NMPC,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3721891175300234,0.0,0.3721891175300234,57.29577951308232
+B04,HA-NMPC,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1793333464416543,0.0,0.1793333464416543,1
+B04,HA-NMPC,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.15135389999999999,0.0930153983653782,0.100689,1
+B04,HA-NMPC,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,33.32420823333333,1.0568250681805078,32.9774642,1
+B04,HA-NMPC,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B05,mCMA-ES-SF,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,55.04442473333333,1.765306684164947,54.1053079,1
+B05,mCMA-ES-SF,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,55.5563391,1.8089334535741455,54.7102434,1
+B05,mCMA-ES-SF,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.5119143666666667,0.11863323313457885,0.5524908,1
+B05,mCMA-ES-SF,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.63034809046501,0.02339567581610178,17.619314380785553,1
+B05,mCMA-ES-SF,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17001349208790836,7.282902464719369e-05,0.16998635764863268,1
+B05,mCMA-ES-SF,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15037910738574609,0.0006171043464519408,0.1500232858795254,1
+B05,mCMA-ES-SF,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.151932270792261,0.0020725801140566904,0.1512167267957571,1
+B05,mCMA-ES-SF,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528389673,2.1094237467877974e-15,0.28008301528389673,1
+B05,mCMA-ES-SF,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7133118509573703,0.10490546273978962,0.7672064436048788,1
+B05,mCMA-ES-SF,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B05,mCMA-ES-SF,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,23.666666666666668,0.5773502691896257,24.0,1
+B05,mCMA-ES-SF,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,143.35000000000002,2.387990787251935,142.15,1
+B05,mCMA-ES-SF,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.7493170752701577,0.11806900303000267,3.7940071222940888,1000
+B05,mCMA-ES-SF,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B05,mCMA-ES-SF,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,38.37553175676649,3.5793425881030574,40.34326256384002,1000
+B05,mCMA-ES-SF,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6480422996187843,0.5472347358872638,0.9357966070512364,57.29577951308232
+B05,mCMA-ES-SF,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1434205759973293,0.010436102149921854,0.14376242114517077,57.29577951308232
+B05,mCMA-ES-SF,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5827644010358985,0.0019598364676841782,0.5821925702694881,57.29577951308232
+B05,mCMA-ES-SF,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16755005229783587,0.0011521672182311581,0.1669732232766358,1
+B05,mCMA-ES-SF,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.0530909333333334,0.04365439814524231,3.0723813,1
+B05,mCMA-ES-SF,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,51.98740633333333,1.74259765975975,51.093513099999996,1
+B05,mCMA-ES-SF,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B05,mCMA-ES-SF,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,48.4870623,0.8730539893903693,48.2160881,1
+B05,mCMA-ES-SF,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,48.734401,0.8604402171394582,48.432862,1
+B05,mCMA-ES-SF,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2473387,0.03383094334836083,0.2415527,1
+B05,mCMA-ES-SF,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.168716757028513,0.12055655889833046,17.122390220527883,1
+B05,mCMA-ES-SF,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17022035577901454,0.0003488062973711349,0.17003548384694878,1
+B05,mCMA-ES-SF,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1501444831204269,0.00015144202100386464,0.1501228623079636,1
+B05,mCMA-ES-SF,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16003546045705858,0.003911814754973318,0.16031632698893652,1
+B05,mCMA-ES-SF,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528389395,3.0772410290003548e-15,0.2800830152838957,1
+B05,mCMA-ES-SF,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7063170840842202,0.057424144268137474,0.7131871168073655,1
+B05,mCMA-ES-SF,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B05,mCMA-ES-SF,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,16.0,2.6457513110645907,15.0,1
+B05,mCMA-ES-SF,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,104.18333333333334,3.148147603485789,105.9,1
+B05,mCMA-ES-SF,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.589412108966055,0.24617286691135576,3.7164438463704017,1000
+B05,mCMA-ES-SF,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B05,mCMA-ES-SF,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,41.42739226767688,0.9330527558068084,41.063783367242,1000
+B05,mCMA-ES-SF,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5002636099476845,0.4757217099385341,0.4837882216961742,57.29577951308232
+B05,mCMA-ES-SF,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.16244555418406995,0.011690726314452391,0.168743349738459,57.29577951308232
+B05,mCMA-ES-SF,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5967910852544452,0.0008712601873944057,0.5966757950854762,57.29577951308232
+B05,mCMA-ES-SF,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16792270395813952,0.0011612371744969942,0.16758567225057433,1
+B05,mCMA-ES-SF,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.1810996,0.10310306017005506,3.1311453,1
+B05,mCMA-ES-SF,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,45.30425676666667,0.7715019975773255,45.0821114,1
+B05,mCMA-ES-SF,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B05,mCMA-ES-SF,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,44.7286415,1.0030747360746313,44.5181113,1
+B05,mCMA-ES-SF,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,44.996270700000004,1.0550797704506143,44.7369553,1
+B05,mCMA-ES-SF,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2676292,0.061388517498714684,0.2474847,1
+B05,mCMA-ES-SF,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,16.62086606836944,0.01602674650164899,16.617397542030638,1
+B05,mCMA-ES-SF,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17005378849915595,8.072908785027948e-05,0.1700101270435998,1
+B05,mCMA-ES-SF,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506909704785123,0.0004983744891898235,0.1505986339648111,1
+B05,mCMA-ES-SF,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15584865147619872,0.0016081224244496096,0.15519864335481748,1
+B05,mCMA-ES-SF,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838953,3.0492419041760315e-15,0.28008301528389623,1
+B05,mCMA-ES-SF,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.6858232257653767,0.0713677904011332,0.7015508746588992,1
+B05,mCMA-ES-SF,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B05,mCMA-ES-SF,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,7.666666666666667,1.1547005383792515,7.0,1
+B05,mCMA-ES-SF,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,74.28333333333335,5.777182127415866,74.10000000000001,1
+B05,mCMA-ES-SF,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.790871823267095,0.3866219742424413,4.664160051341712,1000
+B05,mCMA-ES-SF,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B05,mCMA-ES-SF,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,40.97703555898585,1.4625841838881615,40.236770788907,1000
+B05,mCMA-ES-SF,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.8613609422984547,0.06046939792168436,0.8502961052206981,57.29577951308232
+B05,mCMA-ES-SF,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.21716429445629992,0.024857029240876388,0.22270682438926617,57.29577951308232
+B05,mCMA-ES-SF,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6018248358707513,0.001764764362795513,0.6023008179410341,57.29577951308232
+B05,mCMA-ES-SF,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16455985946012483,0.0004865712719684871,0.16463960973850086,1
+B05,mCMA-ES-SF,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.5382276333333333,0.09777667147496555,1.5065648,1
+B05,mCMA-ES-SF,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,43.1893916,0.905845076162167,43.0106388,1
+B05,mCMA-ES-SF,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B05,mCMA-ES-SF,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,56.759246266666665,1.0017840008679841,56.6997879,1
+B05,mCMA-ES-SF,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,57.130745166666664,0.998669174355053,57.1213743,1
+B05,mCMA-ES-SF,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3714989,0.04341536106944178,0.3482787,1
+B05,mCMA-ES-SF,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,19.58414538145837,0.34314754416960647,19.685256387649915,1
+B05,mCMA-ES-SF,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1700441018313881,7.213031842378306e-05,0.17004803983673525,1
+B05,mCMA-ES-SF,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15063927260920654,0.00022258283203752382,0.15072630791311817,1
+B05,mCMA-ES-SF,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1557479796449443,0.004690404034764892,0.1564008743350574,1
+B05,mCMA-ES-SF,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528390145,8.657782246947034e-15,0.28008301528389673,1
+B05,mCMA-ES-SF,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.792137242201235,0.005763373771865834,0.795229663820184,1
+B05,mCMA-ES-SF,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B05,mCMA-ES-SF,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,29.333333333333332,3.2145502536643185,28.0,1
+B05,mCMA-ES-SF,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,131.43333333333334,16.237097441763822,132.70000000000002,1
+B05,mCMA-ES-SF,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.3023446719041947,0.1452972939936752,3.3816555158896797,1000
+B05,mCMA-ES-SF,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000007753981318,1.2855436042862578e-05,15.000000668806635,1000
+B05,mCMA-ES-SF,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,40.59607076555497,1.9236837397365167,40.14035419377641,1000
+B05,mCMA-ES-SF,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5397387648684274,0.39738697154477187,0.43412216853891566,57.29577951308232
+B05,mCMA-ES-SF,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.10143068155995903,0.005788165296131683,0.09952579172336301,57.29577951308232
+B05,mCMA-ES-SF,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3715623267946608,0.00510248880546601,0.3724375417389511,57.29577951308232
+B05,mCMA-ES-SF,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17007913113860015,0.0005747805721906425,0.1702406264005881,1
+B05,mCMA-ES-SF,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.002983533333333333,0.0009136588495348433,0.0034656,1
+B05,mCMA-ES-SF,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,56.754843533333336,1.0009854228996993,56.6942678,1
+B05,mCMA-ES-SF,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B05,mCMA-ES-SF,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,58.15224786666666,2.0196658482704066,58.304378,1
+B05,mCMA-ES-SF,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,58.46251796666667,1.9289937923014941,58.5841309,1
+B05,mCMA-ES-SF,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3102701,0.09307850840897698,0.27975289999999997,1
+B05,mCMA-ES-SF,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,19.36204692566585,0.3549407115193143,19.224334700023807,1
+B05,mCMA-ES-SF,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.16998896649711248,2.0733664840335538e-05,0.16998809144134852,1
+B05,mCMA-ES-SF,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1515441911333108,0.0009433034216285465,0.15130283538586478,1
+B05,mCMA-ES-SF,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15560422347065903,0.002460170334064074,0.15423497066026537,1
+B05,mCMA-ES-SF,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838958,8.440433579790886e-15,0.2800830152838932,1
+B05,mCMA-ES-SF,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7537262783764694,0.014981152003244123,0.7492728889987773,1
+B05,mCMA-ES-SF,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B05,mCMA-ES-SF,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,27.333333333333332,2.0816659994661326,28.0,1
+B05,mCMA-ES-SF,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,128.8166666666667,2.087063327580983,129.4,1
+B05,mCMA-ES-SF,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.024619778408656,0.18936889791821782,3.0555152762291153,1000
+B05,mCMA-ES-SF,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B05,mCMA-ES-SF,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,40.99632274333791,1.0181154547674183,40.56282514630214,1000
+B05,mCMA-ES-SF,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.9351439473467763,0.104827532539722,0.9823390674953418,57.29577951308232
+B05,mCMA-ES-SF,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.10480277450037365,0.004518533308701937,0.10376187182559485,57.29577951308232
+B05,mCMA-ES-SF,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3973704218141806,0.012958001412566115,0.39144180760560426,57.29577951308232
+B05,mCMA-ES-SF,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16988670465319344,0.0004023463759694142,0.1698973861450742,1
+B05,mCMA-ES-SF,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.0025966,0.0007754324406419944,0.0021944,1
+B05,mCMA-ES-SF,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,58.148431366666664,2.019273963681127,58.2997661,1
+B05,mCMA-ES-SF,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B07,I-RRT,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,2,1,41.42113093333333,34.367344494562595,36.4276314,1
+B07,I-RRT,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,2,1,41.569194100000004,34.258758862683905,36.6734668,1
+B07,I-RRT,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,2,1,0.14806316666666666,0.13011236977452734,0.19796809999999998,1
+B07,I-RRT,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,2,2,0,2,1,18.635120755969453,0.98736372541717,18.635120755969453,1
+B07,I-RRT,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,2,2,0,2,1,0.17206266241947665,0.0021096459360274767,0.17206266241947665,1
+B07,I-RRT,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,2,2,0,2,1,0.15074955918227345,0.0009900395093582293,0.15074955918227345,1
+B07,I-RRT,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,2,2,0,2,1,0.15492749270536088,0.0037501173710540697,0.15492749270536088,1
+B07,I-RRT,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,2,2,0,2,1,0.28008301528389246,2.8654187370978894e-15,0.28008301528389246,1
+B07,I-RRT,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,2,2,0,2,1,9.805594055129365e-05,0.0001386718854902372,9.805594055129365e-05,1
+B07,I-RRT,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,2,2,0,2,1,6.0,1.4142135623730951,6.0,1
+B07,I-RRT,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,2,2,0,2,1,13.0,1.4142135623730951,13.0,1
+B07,I-RRT,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,2,2,0,2,1,93.62500000000001,1.1667261889577873,93.62500000000001,1
+B07,I-RRT,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,2,2,0,2,1,4.90848674427044,0.8161277222155935,4.90848674427044,1000
+B07,I-RRT,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,2,2,0,2,1,15.000000000000124,0.0,15.000000000000124,1000
+B07,I-RRT,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,2,2,0,2,1,0.9093578547552132,0.4025997249927106,0.9093578547552132,1000
+B07,I-RRT,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,2,2,0,2,1,0.05880358265211831,0.006482903956604287,0.05880358265211831,57.29577951308232
+B07,I-RRT,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,2,2,0,2,1,0.1804515517483039,0.01745954499797228,0.1804515517483039,57.29577951308232
+B07,I-RRT,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,2,2,0,2,1,0.5694073888370395,0.01956008189597011,0.5694073888370395,57.29577951308232
+B07,I-RRT,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,2,2,0,2,1,0.1678583136069385,0.0012151180656953498,0.1678583136069385,1
+B07,I-RRT,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,2,1,39.373816733333335,35.94059719855901,33.1749068,1
+B07,I-RRT,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,2,1,2.041603933333333,1.7766465483800555,2.886756000000001,1
+B07,I-RRT,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,2,1,,,,1
+B07,I-RRT,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,30.492191,26.180253738221936,23.4292501,1
+B07,I-RRT,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,30.719694166666667,26.169236751025533,23.6979285,1
+B07,I-RRT,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.22750316666666667,0.035767384955337905,0.2097005,1
+B07,I-RRT,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,19.639309287789086,1.0715850421359983,19.55791598338427,1
+B07,I-RRT,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1766593073732075,0.0031653837275687213,0.17563921759397894,1
+B07,I-RRT,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15286224018296754,0.0027623056556064346,0.1521128090989296,1
+B07,I-RRT,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15918916349169743,0.009392027229526112,0.15684500605774934,1
+B07,I-RRT,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528389185,4.173316387848236e-15,0.2800830152838915,1
+B07,I-RRT,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.00015271536635659054,0.00013630048190748484,0.00019611177151190127,1
+B07,I-RRT,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,6.333333333333333,2.309401076758503,5.0,1
+B07,I-RRT,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,13.333333333333334,2.516611478423583,13.0,1
+B07,I-RRT,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,98.33333333333336,10.18900551247929,101.45000000000002,1
+B07,I-RRT,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,5.119904680088922,0.3362188182807491,5.219768668744795,1000
+B07,I-RRT,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B07,I-RRT,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.3165293549371322,0.95001936839734,0.9031952651607739,1000
+B07,I-RRT,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.06756970547931032,0.026880282233370374,0.060165986126907725,57.29577951308232
+B07,I-RRT,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.22314347962249037,0.016124928175522843,0.22255348283392615,57.29577951308232
+B07,I-RRT,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5850188475754973,0.013166324834424972,0.5808036211784497,57.29577951308232
+B07,I-RRT,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17044453173858676,0.003680034665599438,0.16988126331925255,1
+B07,I-RRT,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,27.71843,26.17922625298915,20.5915207,1
+B07,I-RRT,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.772251866666667,0.05698748539901812,2.754160800000001,1
+B07,I-RRT,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B07,I-RRT,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,6.5626754,3.1929112612180264,4.9463461,1
+B07,I-RRT,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,6.702383566666667,3.198462395191022,5.0795425000000005,1
+B07,I-RRT,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.13970816666666666,0.006597094365198469,0.1395407,1
+B07,I-RRT,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.439394908049977,0.5062978032725566,17.670155576624037,1
+B07,I-RRT,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18427234002824122,0.006270106826457884,0.1857611267278816,1
+B07,I-RRT,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15037093536405852,0.0005217288565919035,0.15008679864863872,1
+B07,I-RRT,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15143191116572846,0.0012409784862624442,0.15080833795945667,1
+B07,I-RRT,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800777856640619,4.528983631755344e-06,0.28007517085419814,1
+B07,I-RRT,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,5.654251979522055e-12,3.718573121543893e-12,5.5686191793319805e-12,1
+B07,I-RRT,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.6666666666666667,1.1547005383792515,1.0,1
+B07,I-RRT,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,6.666666666666667,1.5275252316519468,7.0,1
+B07,I-RRT,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,58.516666666666666,8.855694966140897,58.15,1
+B07,I-RRT,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,6.545316098370697,0.21633082704644374,6.630087003314251,1000
+B07,I-RRT,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B07,I-RRT,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.4634488278094973,0.32367761393731104,1.5108529584594912,1000
+B07,I-RRT,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.06278210459134911,0.010154354672416675,0.060668532354287576,57.29577951308232
+B07,I-RRT,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.22739303222967427,0.016241622986038002,0.21989915740674645,57.29577951308232
+B07,I-RRT,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5912282938287452,0.014534935468277204,0.5954928316464518,57.29577951308232
+B07,I-RRT,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17436927246618864,0.00627477460082693,0.1738588008078872,1
+B07,I-RRT,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.8475612333333333,3.1606978500612843,2.2354347,1
+B07,I-RRT,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.7143378333333334,0.03427003233983512,2.7102357,1
+B07,I-RRT,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B07,I-RRT,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.1721437666666668,0.0515209442308982,3.190693,1
+B07,I-RRT,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.283189833333333,0.059636873454041055,3.2893587,1
+B07,I-RRT,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.11104606666666667,0.014968090519613168,0.10679169999999999,1
+B07,I-RRT,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.03067874049983,0.0,17.03067874049983,1
+B07,I-RRT,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18367471398507695,0.0,0.18367471398507695,1
+B07,I-RRT,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15216052518706308,0.0,0.15216052518706308,1
+B07,I-RRT,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15006408936121335,0.0,0.15006408936121335,1
+B07,I-RRT,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28007517085449257,0.0,0.28007517085449257,1
+B07,I-RRT,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,3.226729538173754e-10,0.0,3.226729538173754e-10,1
+B07,I-RRT,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B07,I-RRT,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,5.0,0.0,5.0,1
+B07,I-RRT,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,47.55000000000001,0.0,47.55000000000001,1
+B07,I-RRT,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,5.656588194882503,0.0,5.656588194882503,1000
+B07,I-RRT,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B07,I-RRT,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.6222336471583987,0.0,1.6222336471583987,1000
+B07,I-RRT,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.04917263599633986,0.0,0.04917263599633986,57.29577951308232
+B07,I-RRT,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.23852252321589,0.0,0.23852252321589,57.29577951308232
+B07,I-RRT,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6075063758192298,0.0,0.6075063758192298,57.29577951308232
+B07,I-RRT,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17447333295326786,0.0,0.17447333295326786,1
+B07,I-RRT,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.15531073333333334,0.005601981397089191,0.1572526,1
+B07,I-RRT,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.0160893333333334,0.04643376411086369,3.0302008,1
+B07,I-RRT,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B07,I-RRT,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.2796468333333335,0.06411317761243276,3.3130896,1
+B07,I-RRT,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.453357866666667,0.13630184159952993,3.4765325000000002,1
+B07,I-RRT,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.17371103333333332,0.07812523425797412,0.1634429,1
+B07,I-RRT,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.165221559652068,0.0,17.165221559652068,1
+B07,I-RRT,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18358110279041995,0.0,0.18358110279041995,1
+B07,I-RRT,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15203973464570694,0.0,0.15203973464570694,1
+B07,I-RRT,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15156303619448913,0.0,0.15156303619448913,1
+B07,I-RRT,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28007517085438355,0.0,0.28007517085438355,1
+B07,I-RRT,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,5.887382535990692e-12,0.0,5.887382535990692e-12,1
+B07,I-RRT,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B07,I-RRT,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,5.0,0.0,5.0,1
+B07,I-RRT,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,47.55000000000001,0.0,47.55000000000001,1
+B07,I-RRT,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,5.5193316779501425,0.0,5.5193316779501425,1000
+B07,I-RRT,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B07,I-RRT,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,1.495640497833796,0.0,1.495640497833796,1000
+B07,I-RRT,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.0398090276323212,0.0,0.0398090276323212,57.29577951308232
+B07,I-RRT,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.2397214066352503,0.0,0.2397214066352503,57.29577951308232
+B07,I-RRT,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.613858039206999,0.0,0.613858039206999,57.29577951308232
+B07,I-RRT,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17450219162738134,0.0,0.17450219162738134,1
+B07,I-RRT,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.17226313333333335,0.015324269377145957,0.1647623,1
+B07,I-RRT,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.106612466666667,0.05590510747483936,3.1294556,1
+B07,I-RRT,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B08,CCDDE-IMCTAs,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,26.3968076,1.1096471569385595,26.8845127,1
+B08,CCDDE-IMCTAs,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,26.671903033333333,1.0656940009776554,27.1533938,1
+B08,CCDDE-IMCTAs,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.27509543333333336,0.045710420150479186,0.2688811,1
+B08,CCDDE-IMCTAs,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,18.79826884822573,0.0,18.79826884822573,1
+B08,CCDDE-IMCTAs,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B08,CCDDE-IMCTAs,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B08,CCDDE-IMCTAs,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16445747465497745,0.0,0.16445747465497745,1
+B08,CCDDE-IMCTAs,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838838,0.0,0.2800830152838838,1
+B08,CCDDE-IMCTAs,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,6.314426473628962e-13,0.0,6.314426473628962e-13,1
+B08,CCDDE-IMCTAs,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B08,CCDDE-IMCTAs,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,19.0,0.0,19.0,1
+B08,CCDDE-IMCTAs,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,113.45000000000002,0.0,113.45000000000002,1
+B08,CCDDE-IMCTAs,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.029254699983818,0.0,4.029254699983818,1000
+B08,CCDDE-IMCTAs,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B08,CCDDE-IMCTAs,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.060598360342862,0.0,3.060598360342862,1000
+B08,CCDDE-IMCTAs,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.004881725966211372,0.0,0.004881725966211372,57.29577951308232
+B08,CCDDE-IMCTAs,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.14697998109243107,0.0,0.14697998109243107,57.29577951308232
+B08,CCDDE-IMCTAs,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5808912186211712,0.0,0.5808912186211712,57.29577951308232
+B08,CCDDE-IMCTAs,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17237210336335348,0.0,0.17237210336335348,1
+B08,CCDDE-IMCTAs,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.1389459,0.16010741824009894,3.0719945,1
+B08,CCDDE-IMCTAs,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,23.2524027,1.09003054704475,23.5615493,1
+B08,CCDDE-IMCTAs,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B08,CCDDE-IMCTAs,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,22.162043733333334,0.32620899610480386,22.0094125,1
+B08,CCDDE-IMCTAs,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,22.346882166666667,0.2906324515568818,22.205417699999998,1
+B08,CCDDE-IMCTAs,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.18483843333333333,0.03600240115469153,0.1960052,1
+B08,CCDDE-IMCTAs,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.852639591535688,0.30685749219930414,17.915081191966014,1
+B08,CCDDE-IMCTAs,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.19395025678573072,0.02184460294958046,0.19729985886445675,1
+B08,CCDDE-IMCTAs,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.16215553327682128,0.013351625692202973,0.15904739384154004,1
+B08,CCDDE-IMCTAs,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.18187742858135938,0.020417992807489283,0.17685455772790526,1
+B08,CCDDE-IMCTAs,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528388896,4.501882494110187e-15,0.280083015283891,1
+B08,CCDDE-IMCTAs,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.3428555999956991,0.33341248891658093,0.36262122299851096,1
+B08,CCDDE-IMCTAs,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B08,CCDDE-IMCTAs,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,16.0,6.0,16.0,1
+B08,CCDDE-IMCTAs,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,96.55000000000001,21.28573465962591,106.60000000000002,1
+B08,CCDDE-IMCTAs,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.385082290443042,0.6629372384815083,3.2853171934616534,1000
+B08,CCDDE-IMCTAs,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B08,CCDDE-IMCTAs,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,21.688231825225046,17.821016950600303,23.425200948523646,1000
+B08,CCDDE-IMCTAs,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.39650067616528895,0.3429027805210845,0.5295809329547112,57.29577951308232
+B08,CCDDE-IMCTAs,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1586538219136379,0.02505995736502057,0.14478025948340092,57.29577951308232
+B08,CCDDE-IMCTAs,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5857232380651031,0.0278706496092055,0.5948844460490812,57.29577951308232
+B08,CCDDE-IMCTAs,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.19455767791302453,0.019820083191932972,0.19689598452606685,1
+B08,CCDDE-IMCTAs,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.0954821999999997,0.22957910657583802,2.9967498,1
+B08,CCDDE-IMCTAs,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,19.0637208,0.47837816719331977,19.071607999999998,1
+B08,CCDDE-IMCTAs,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B08,CCDDE-IMCTAs,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,20.298128733333332,0.9136015522855478,20.3172637,1
+B08,CCDDE-IMCTAs,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,20.534918,0.9716004376327083,20.4988227,1
+B08,CCDDE-IMCTAs,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.23678926666666666,0.07490574838751249,0.2067582,1
+B08,CCDDE-IMCTAs,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,16.812103835981993,0.11700588027240438,16.837541943177406,1
+B08,CCDDE-IMCTAs,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.20424154634114144,0.008744967763527406,0.20508187980509152,1
+B08,CCDDE-IMCTAs,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.16910691216116314,0.008547444499246033,0.17145002509178817,1
+B08,CCDDE-IMCTAs,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.18714196864280727,0.012253887691024513,0.18773532465831996,1
+B08,CCDDE-IMCTAs,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838944,3.2602268276522615e-15,0.2800830152838959,1
+B08,CCDDE-IMCTAs,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7223081363731286,0.11162503777879003,0.7757905793061899,1
+B08,CCDDE-IMCTAs,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B08,CCDDE-IMCTAs,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,12.666666666666666,4.932882862316247,15.0,1
+B08,CCDDE-IMCTAs,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,89.44999999999999,5.332916650389349,87.64999999999999,1
+B08,CCDDE-IMCTAs,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.788909165508044,0.4864499400576293,3.7291481124636734,1000
+B08,CCDDE-IMCTAs,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B08,CCDDE-IMCTAs,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,35.353448529884105,4.924801338837059,34.283125455597435,1000
+B08,CCDDE-IMCTAs,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3839952197773433,0.1942225332700596,0.46721085164914494,57.29577951308232
+B08,CCDDE-IMCTAs,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.17524378683130867,0.03539640792901244,0.17744827922973289,57.29577951308232
+B08,CCDDE-IMCTAs,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5658085902580947,0.058882540083780466,0.5995163832703154,57.29577951308232
+B08,CCDDE-IMCTAs,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.20465602739856104,0.010138439372698446,0.20948194309067333,1
+B08,CCDDE-IMCTAs,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.3573505333333333,0.03303343123508861,1.3509209,1
+B08,CCDDE-IMCTAs,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,18.939819333333332,0.8932575414692906,18.9883351,1
+B08,CCDDE-IMCTAs,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B08,CCDDE-IMCTAs,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,24.8083212,3.3685703696673386,23.4862067,1
+B08,CCDDE-IMCTAs,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,25.2122326,3.4621455633032574,23.8030324,1
+B08,CCDDE-IMCTAs,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.40391140000000003,0.10420622400552663,0.3755446,1
+B08,CCDDE-IMCTAs,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,20.95437625335576,0.23522285117141287,21.017677342675515,1
+B08,CCDDE-IMCTAs,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.2050466072134984,0.0056890781506696315,0.20408344854115334,1
+B08,CCDDE-IMCTAs,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.16694141671628837,0.005778516018235759,0.1648793992598789,1
+B08,CCDDE-IMCTAs,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.19559845272055298,0.003994710120234645,0.19428855879488052,1
+B08,CCDDE-IMCTAs,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528388796,3.682332680669028e-15,0.2800830152838898,1
+B08,CCDDE-IMCTAs,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7365081292421483,0.03127649192745014,0.7298271515895972,1
+B08,CCDDE-IMCTAs,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B08,CCDDE-IMCTAs,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,24.666666666666668,8.32666399786453,22.0,1
+B08,CCDDE-IMCTAs,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,134.43333333333334,11.685924581877698,129.35000000000002,1
+B08,CCDDE-IMCTAs,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.1709008621917043,0.3410051932856517,3.1131366756544083,1000
+B08,CCDDE-IMCTAs,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000006307363375,1.0294651357279262e-05,15.000000735065214,1000
+B08,CCDDE-IMCTAs,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,34.116393267355726,6.541993782412058,37.64893819371458,1000
+B08,CCDDE-IMCTAs,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.4812563492456371,0.22014443121133562,0.39581020711930875,57.29577951308232
+B08,CCDDE-IMCTAs,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.09811172173795023,0.012968341401432108,0.0962181718923131,57.29577951308232
+B08,CCDDE-IMCTAs,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.375339722932125,0.0065952482776256306,0.3774479370770395,57.29577951308232
+B08,CCDDE-IMCTAs,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.20485095675575174,0.0058796159730217954,0.2042255192918152,1
+B08,CCDDE-IMCTAs,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.002513466666666667,0.0007485194876109329,0.0023273,1
+B08,CCDDE-IMCTAs,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,24.804251166666663,3.3671273311052445,23.483379499999998,1
+B08,CCDDE-IMCTAs,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B08,CCDDE-IMCTAs,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,23.3026196,0.5597592131844912,23.4513774,1
+B08,CCDDE-IMCTAs,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,23.574559333333333,0.5638523157640682,23.7527813,1
+B08,CCDDE-IMCTAs,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2719397333333333,0.025630862296913328,0.2596239,1
+B08,CCDDE-IMCTAs,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,20.738279926871172,0.17499118975796255,20.698024831248233,1
+B08,CCDDE-IMCTAs,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.21050511412706377,0.002625552987299635,0.21075614387448538,1
+B08,CCDDE-IMCTAs,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17498621216123256,0.0009384647650224146,0.17494879248398587,1
+B08,CCDDE-IMCTAs,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.19232691430444013,0.004120626366592716,0.1930871203554412,1
+B08,CCDDE-IMCTAs,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528389357,1.1434937852517203e-15,0.2800830152838931,1
+B08,CCDDE-IMCTAs,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7579029686755195,0.01430097651228804,0.7641676512227876,1
+B08,CCDDE-IMCTAs,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B08,CCDDE-IMCTAs,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,28.666666666666668,5.8594652770823155,31.0,1
+B08,CCDDE-IMCTAs,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,131.0,3.3552198139615594,132.55,1
+B08,CCDDE-IMCTAs,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.379067311853274,0.8724418112806878,3.2532284316040063,1000
+B08,CCDDE-IMCTAs,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000004562138814,7.901856001204235e-06,15.000000000000124,1000
+B08,CCDDE-IMCTAs,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,34.464839868595995,8.68580969201324,38.50005747229964,1000
+B08,CCDDE-IMCTAs,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.7315313363731976,0.3487798367280503,0.8997122443514706,57.29577951308232
+B08,CCDDE-IMCTAs,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.10223562805627583,0.016759014099864855,0.10677225176794841,57.29577951308232
+B08,CCDDE-IMCTAs,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.38638217868401653,0.026994145495873433,0.37287560460183294,57.29577951308232
+B08,CCDDE-IMCTAs,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.2106454361727957,0.0027067687102479993,0.2105439406848022,1
+B08,CCDDE-IMCTAs,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,0.0026292999999999998,0.000785010999922931,0.0022824,1
+B08,CCDDE-IMCTAs,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,23.298665233333335,0.5591428869425629,23.4468322,1
+B08,CCDDE-IMCTAs,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,80.0412853,0.12051640741957313,80.0347811,1
+B13,TT-HA*,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,80.4280287,0.16339079442576124,80.51760610000001,1
+B13,TT-HA*,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.3867434,0.08644094140556315,0.362118,1
+B13,TT-HA*,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,18.79826884822573,0.0,18.79826884822573,1
+B13,TT-HA*,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B13,TT-HA*,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B13,TT-HA*,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16445747465497745,0.0,0.16445747465497745,1
+B13,TT-HA*,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838838,0.0,0.2800830152838838,1
+B13,TT-HA*,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,6.314426473628962e-13,0.0,6.314426473628962e-13,1
+B13,TT-HA*,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B13,TT-HA*,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,19.0,0.0,19.0,1
+B13,TT-HA*,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,113.45000000000002,0.0,113.45000000000002,1
+B13,TT-HA*,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.029254699983818,0.0,4.029254699983818,1000
+B13,TT-HA*,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B13,TT-HA*,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.060598360342862,0.0,3.060598360342862,1000
+B13,TT-HA*,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.004881725966211372,0.0,0.004881725966211372,57.29577951308232
+B13,TT-HA*,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.14697998109243107,0.0,0.14697998109243107,57.29577951308232
+B13,TT-HA*,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5808912186211712,0.0,0.5808912186211712,57.29577951308232
+B13,TT-HA*,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17237210336335348,0.0,0.17237210336335348,1
+B13,TT-HA*,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,59.59016846666667,2.57817161774162,60.2832779,1
+B13,TT-HA*,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,59.750984433333336,2.566829407735668,60.415410200000004,1
+B13,TT-HA*,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.16081596666666667,0.025513466053896573,0.16933779999999998,1
+B13,TT-HA*,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,18.123473927712247,0.0,18.123473927712247,1
+B13,TT-HA*,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B13,TT-HA*,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B13,TT-HA*,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16443961573706567,0.0,0.16443961573706567,1
+B13,TT-HA*,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2800830152838838,0.0,0.2800830152838838,1
+B13,TT-HA*,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,2.4522179294292e-12,0.0,2.4522179294292e-12,1
+B13,TT-HA*,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.0,0.0,3.0,1
+B13,TT-HA*,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,10.0,0.0,10.0,1
+B13,TT-HA*,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,72.10000000000002,0.0,72.10000000000002,1
+B13,TT-HA*,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.092247864907867,0.0,4.092247864907867,1000
+B13,TT-HA*,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B13,TT-HA*,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.0623305355684387,0.0,3.0623305355684387,1000
+B13,TT-HA*,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.007006137940433013,0.0,0.007006137940433013,57.29577951308232
+B13,TT-HA*,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.18758252578816445,0.0,0.18758252578816445,57.29577951308232
+B13,TT-HA*,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.5948844460490812,0.0,0.5948844460490812,57.29577951308232
+B13,TT-HA*,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17367216238187644,0.0,0.17367216238187644,1
+B13,TT-HA*,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,43.9563515,0.2766668774369796,44.0022107,1
+B13,TT-HA*,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,44.0639927,0.2803302145522827,44.103563799999996,1
+B13,TT-HA*,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.10764119999999999,0.007017546225711657,0.1063591,1
+B13,TT-HA*,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,16.957536754135695,0.0,16.957536754135695,1
+B13,TT-HA*,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B13,TT-HA*,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B13,TT-HA*,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16639874097290175,0.0,0.16639874097290175,1
+B13,TT-HA*,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528388413,0.0,0.28008301528388413,1
+B13,TT-HA*,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.00019611177134314456,0.0,0.00019611177134314456,1
+B13,TT-HA*,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B13,TT-HA*,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,6.0,0.0,6.0,1
+B13,TT-HA*,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,50.949999999999996,0.0,50.949999999999996,1
+B13,TT-HA*,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,5.5296328405833695,0.0,5.5296328405833695,1000
+B13,TT-HA*,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B13,TT-HA*,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.0747733291563897,0.0,3.0747733291563897,1000
+B13,TT-HA*,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.015329078713031083,0.0,0.015329078713031083,57.29577951308232
+B13,TT-HA*,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.23126294531687583,0.0,0.23126294531687583,57.29577951308232
+B13,TT-HA*,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6002146799800417,0.0,0.6002146799800417,57.29577951308232
+B13,TT-HA*,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17799350439568462,0.0,0.17799350439568462,1
+B13,TT-HA*,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,62.51813323333334,0.34762969237503866,62.3602118,1
+B13,TT-HA*,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,62.63072136666667,0.32487674280619716,62.5104466,1
+B13,TT-HA*,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.11258813333333333,0.03469672035774179,0.10563529999999999,1
+B13,TT-HA*,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,20.801149047143817,0.0,20.801149047143817,1
+B13,TT-HA*,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1797776014188011,0.0,0.1797776014188011,1
+B13,TT-HA*,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1511354868206111,0.0,0.1511354868206111,1
+B13,TT-HA*,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.15165158672451307,0.0,0.15165158672451307,1
+B13,TT-HA*,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.27969133132699336,0.0,0.27969133132699336,1
+B13,TT-HA*,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,6.15863865215805e-12,0.0,6.15863865215805e-12,1
+B13,TT-HA*,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B13,TT-HA*,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,2.0,0.0,2.0,1
+B13,TT-HA*,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,43.550000000000004,0.0,43.550000000000004,1
+B13,TT-HA*,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.7862960854666445,0.0,4.7862960854666445,1000
+B13,TT-HA*,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B13,TT-HA*,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,2.3512522023856057,0.0,2.3512522023856057,1000
+B13,TT-HA*,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.0018701313128791227,0.0,0.0018701313128791227,57.29577951308232
+B13,TT-HA*,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.1274200659057613,0.0,0.1274200659057613,57.29577951308232
+B13,TT-HA*,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3721891175300234,0.0,0.3721891175300234,57.29577951308232
+B13,TT-HA*,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1793333464416543,0.0,0.1793333464416543,1
+B13,TT-HA*,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,43.9190323,0.8893680813634595,43.5511511,1
+B13,TT-HA*,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,44.09643223333334,0.9267664906347032,43.739674,1
+B13,TT-HA*,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.17739993333333332,0.044460700986639116,0.1885229,1
+B13,TT-HA*,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,17.8156993898871,0.0,17.8156993898871,1
+B13,TT-HA*,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17062431715135462,0.0,0.17062431715135462,1
+B13,TT-HA*,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1506321219463842,0.0,0.1506321219463842,1
+B13,TT-HA*,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16092423012531323,0.0,0.16092423012531323,1
+B13,TT-HA*,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.28008301528388413,0.0,0.28008301528388413,1
+B13,TT-HA*,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,1.1338211931769337e-12,0.0,1.1338211931769337e-12,1
+B13,TT-HA*,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B13,TT-HA*,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,7.0,0.0,7.0,1
+B13,TT-HA*,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,55.349999999999994,0.0,55.349999999999994,1
+B13,TT-HA*,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,4.066002334137929,0.0,4.066002334137929,1000
+B13,TT-HA*,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B13,TT-HA*,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.05998858134338,0.0,3.05998858134338,1000
+B13,TT-HA*,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.003805980023341709,0.0,0.003805980023341709,57.29577951308232
+B13,TT-HA*,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.21026032939771144,0.0,0.21026032939771144,57.29577951308232
+B13,TT-HA*,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.6050895861220925,0.0,0.6050895861220925,57.29577951308232
+B13,TT-HA*,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1717541784761254,0.0,0.1717541784761254,1
+B13,TT-HA*,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B13,TT-HA*,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B00,DMU-EFS-Park,4.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,36.700352800000005,4.390002347137619,34.2035417,1
+B00,DMU-EFS-Park,4.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,37.293259000000006,4.741259351129114,34.607275400000006,1
+B00,DMU-EFS-Park,4.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.5929062,0.3622178917614231,0.479063,1
+B00,DMU-EFS-Park,4.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,28.019138587508404,0.09561459248727104,28.031806632166152,1
+B00,DMU-EFS-Park,4.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17627163079442065,0.001570915196156823,0.17592985695186508,1
+B00,DMU-EFS-Park,4.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15020979036541926,7.464112349558417e-05,0.15022737077936044,1
+B00,DMU-EFS-Park,4.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1610947274152363,0.0009008599328771824,0.1613987194225121,1
+B00,DMU-EFS-Park,4.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.27715277764488744,0.0008875235724031166,0.27683429594165315,1
+B00,DMU-EFS-Park,4.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7940893276180595,0.004614930202620401,0.7937085089027333,1
+B00,DMU-EFS-Park,4.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,9.0,0.0,9.0,1
+B00,DMU-EFS-Park,4.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,8.0,0.0,8.0,1
+B00,DMU-EFS-Park,4.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,130.46666666666664,0.7094598884597492,130.6,1
+B00,DMU-EFS-Park,4.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.0317650113711654,0.008141153097012811,3.027248418154759,1000
+B00,DMU-EFS-Park,4.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B00,DMU-EFS-Park,4.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.14461534708982407,0.06408044431503963,0.10816964714248256,1000
+B00,DMU-EFS-Park,4.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.020119933845822176,0.0016803667668655888,0.02029360705787922,57.29577951308232
+B00,DMU-EFS-Park,4.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.08794551713014664,0.0004519309872018073,0.08774802545516425,57.29577951308232
+B00,DMU-EFS-Park,4.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.37407958936000385,0.0001019018115706664,0.3740923638126908,57.29577951308232
+B00,DMU-EFS-Park,4.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17453561984387467,0.0024016287058387076,0.17490597924173884,1
+B00,DMU-EFS-Park,4.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,34.017128066666665,4.393542131712322,32.415503,1
+B00,DMU-EFS-Park,4.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.5158539666666666,0.9162159263273932,2.4933242,1
+B00,DMU-EFS-Park,4.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B00,DMU-EFS-Park,5.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.552274166666667,0.6495097229279353,3.4856302,1
+B00,DMU-EFS-Park,5.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.8900988666666665,0.5950411513219679,3.809364,1
+B00,DMU-EFS-Park,5.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.33782470000000003,0.057334941777854795,0.3237338,1
+B00,DMU-EFS-Park,5.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,27.6055111295546,0.3376498544829404,27.79426975239477,1
+B00,DMU-EFS-Park,5.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18240198347357692,0.0015869865430485448,0.1821473108799237,1
+B00,DMU-EFS-Park,5.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1534531089358955,0.00253038726432351,0.1520118072379155,1
+B00,DMU-EFS-Park,5.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1769551540574991,0.0008785585591132802,0.17741510623960274,1
+B00,DMU-EFS-Park,5.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2750158163094456,0.0034427422166576262,0.27485263602745835,1
+B00,DMU-EFS-Park,5.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7924338535953142,0.00753809730091962,0.7934336620925169,1
+B00,DMU-EFS-Park,5.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,6.333333333333333,1.1547005383792515,7.0,1
+B00,DMU-EFS-Park,5.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,5.333333333333333,1.1547005383792515,6.0,1
+B00,DMU-EFS-Park,5.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,122.38333333333333,6.075840133951297,124.64999999999999,1
+B00,DMU-EFS-Park,5.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.116727988034055,0.0920343380925131,3.092540870700169,1000
+B00,DMU-EFS-Park,5.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B00,DMU-EFS-Park,5.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.06809725883628058,0.008538433461323863,0.07031876749378675,1000
+B00,DMU-EFS-Park,5.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.026940537906677324,0.00028079765274403217,0.026856777983887043,57.29577951308232
+B00,DMU-EFS-Park,5.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.08867783535923178,0.0017428165553234072,0.08856781726221565,57.29577951308232
+B00,DMU-EFS-Park,5.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3739697720685026,0.00158749237456518,0.37363392702386083,57.29577951308232
+B00,DMU-EFS-Park,5.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.18196535391891622,0.0020808008762140716,0.18132182442299943,1
+B00,DMU-EFS-Park,5.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.9325893666666667,0.48605179585769803,2.1637041,1
+B00,DMU-EFS-Park,5.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.4703959333333334,0.7014560350392341,1.8687755,1
+B00,DMU-EFS-Park,5.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B00,DMU-EFS-Park,5.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,4.2177343333333335,0.513738787966894,4.3606603999999995,1
+B00,DMU-EFS-Park,5.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,4.472889733333333,0.46833868259034855,4.6301594999999995,1
+B00,DMU-EFS-Park,5.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.2551554,0.05201297154450995,0.2694991,1
+B00,DMU-EFS-Park,5.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,27.65340100921679,0.9536806429469808,28.019096368035385,1
+B00,DMU-EFS-Park,5.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.18162026419655466,0.0022839254981829623,0.1812433607788042,1
+B00,DMU-EFS-Park,5.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15353496466712083,0.0022390692553194663,0.1525313727313986,1
+B00,DMU-EFS-Park,5.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17061239099553321,0.0023205631004788113,0.16940662791992306,1
+B00,DMU-EFS-Park,5.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2730283647083414,0.00394968519449735,0.2748552586025627,1
+B00,DMU-EFS-Park,5.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7893988055893915,0.010388841930958598,0.7908357531857159,1
+B00,DMU-EFS-Park,5.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,3.6666666666666665,1.1547005383792515,3.0,1
+B00,DMU-EFS-Park,5.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,2.6666666666666665,1.1547005383792515,2.0,1
+B00,DMU-EFS-Park,5.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,105.53333333333333,12.324907031427594,107.10000000000001,1
+B00,DMU-EFS-Park,5.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.3985091326319634,0.27062503525575515,3.3605217727945202,1000
+B00,DMU-EFS-Park,5.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000000124,0.0,15.000000000000124,1000
+B00,DMU-EFS-Park,5.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.06123538943953312,0.01536451844724833,0.058691136113135416,1000
+B00,DMU-EFS-Park,5.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.02400671338933072,0.004936641713750334,0.026847304740125793,57.29577951308232
+B00,DMU-EFS-Park,5.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.0951047855133885,0.0049652329221634775,0.09419783824157996,57.29577951308232
+B00,DMU-EFS-Park,5.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.37498624521749857,0.005390334621948156,0.3718787217489855,57.29577951308232
+B00,DMU-EFS-Park,5.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1819628771132372,0.0020517847826641207,0.1816607831528929,1
+B00,DMU-EFS-Park,5.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.2910782333333333,0.13485352556820063,2.2232369,1
+B00,DMU-EFS-Park,5.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,1.8292437333333333,0.6369109290952097,2.0698521,1
+B00,DMU-EFS-Park,5.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B00,DMU-EFS-Park,6.0,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,5.177090033333333,0.6456230418720228,5.4839722,1
+B00,DMU-EFS-Park,6.0,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,5.429052266666667,0.645427153464714,5.7337817,1
+B00,DMU-EFS-Park,6.0,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.25196223333333334,0.0019659467981950514,0.2524147,1
+B00,DMU-EFS-Park,6.0,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,28.063084957037567,0.7083109308712094,27.83573965212405,1
+B00,DMU-EFS-Park,6.0,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.17881035808862636,0.004519367082033151,0.17943489738076332,1
+B00,DMU-EFS-Park,6.0,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.15446688431653946,0.006295845014740896,0.15116357858738802,1
+B00,DMU-EFS-Park,6.0,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.16632143558114026,0.0076170927629446465,0.1637724766613724,1
+B00,DMU-EFS-Park,6.0,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.2717806043724979,0.009496428275683769,0.27392739625290263,1
+B00,DMU-EFS-Park,6.0,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7942621889382211,0.003327640784388451,0.7960398981578497,1
+B00,DMU-EFS-Park,6.0,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.6666666666666667,1.1547005383792515,1.0,1
+B00,DMU-EFS-Park,6.0,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,0.6666666666666666,1.1547005383792515,0.0,1
+B00,DMU-EFS-Park,6.0,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,111.55000000000001,5.379358697837503,111.30000000000001,1
+B00,DMU-EFS-Park,6.0,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.2887345949076146,0.0628200302530289,3.2721794729847518,1000
+B00,DMU-EFS-Park,6.0,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.00000000113898,1.972557095917075e-09,15.000000000000124,1000
+B00,DMU-EFS-Park,6.0,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.03136021418028464,0.01677487018344348,0.040656270330922506,1000
+B00,DMU-EFS-Park,6.0,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.017560079047927172,0.00861414273796761,0.017821564222114256,57.29577951308232
+B00,DMU-EFS-Park,6.0,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.09092671971593941,0.003468445822392148,0.08902497596999653,57.29577951308232
+B00,DMU-EFS-Park,6.0,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3720875301883086,0.001302211684588683,0.3723110947101066,57.29577951308232
+B00,DMU-EFS-Park,6.0,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17843403802583355,0.004322038147997995,0.1785084220693908,1
+B00,DMU-EFS-Park,6.0,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.0665909,0.6398351282800827,2.4336512,1
+B00,DMU-EFS-Park,6.0,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.012911566666667,1.0715546683421493,3.0601881,1
+B00,DMU-EFS-Park,6.0,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1
+B00,DMU-EFS-Park,6.5,PlanningComputeTime_s,Planning computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,5.950715366666667,0.37788677713248087,5.7744715,1
+B00,DMU-EFS-Park,6.5,EndToEndCompute_s,Composite complete computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,6.230174866666666,0.37683615443336005,6.1076605,1
+B00,DMU-EFS-Park,6.5,PublicEvaluationTime_s,Re-measured public evaluation time,s,Planning efficiency,EvaluationExecuted,3,3,3,0,3,0,0.27945949999999997,0.0491728773613056,0.2684953,1
+B00,DMU-EFS-Park,6.5,Path_pathLength,Path length,m,Path quality,SpatialPassed,3,3,3,0,3,0,28.29227512916951,0.5340166026939063,28.334158009737475,1
+B00,DMU-EFS-Park,6.5,Path_sampledMinClearance,Minimum vehicle-body clearance,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1819238891930178,0.0021559624085139193,0.18069777978031332,1
+B00,DMU-EFS-Park,6.5,Path_clearanceLowerBound,Path continuous clearance lower bound,m,Safety,SpatialPassed,3,3,3,0,3,0,0.1558774763401636,0.0034946594714357748,0.1559607441809366,1
+B00,DMU-EFS-Park,6.5,Tracking_clearanceLowerBound,Actual continuous clearance lower bound,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.17036276529607147,0.00269228205966925,0.17006722049455808,1
+B00,DMU-EFS-Park,6.5,Path_maxCurvature,Maximum absolute curvature,m^{-1},Path quality,SpatialPassed,3,3,3,0,3,0,0.27007278974990206,0.007030965189737254,0.2733954081522118,1
+B00,DMU-EFS-Park,6.5,Path_maxCurvatureRate,Maximum spatial curvature rate,m^{-2},Path quality,SpatialPassed,3,3,3,0,3,0,0.7914479807193828,0.004201402758393373,0.7921511102952767,1
+B00,DMU-EFS-Park,6.5,Path_gearSwitches,Number of gear switches,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,1.0,0.0,1.0,1
+B00,DMU-EFS-Park,6.5,Path_stationarySteeringEvents,Number of stationary steering events,count,Trajectory execution,SpatialPassed,3,3,3,0,3,0,0.0,0.0,0.0,1
+B00,DMU-EFS-Park,6.5,Time_duration,Reference trajectory duration,s,Trajectory execution,TimePassed,3,3,3,0,3,0,114.53333333333335,1.8717193521821955,115.30000000000001,1
+B00,DMU-EFS-Park,6.5,Tracking_rmsLateralError,RMS lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,3.2491765753222395,0.007783551928366115,3.2474034943347547,1000
+B00,DMU-EFS-Park,6.5,Tracking_maxLateralError,Maximum lateral tracking error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,15.000000000222224,3.8468968695409776e-10,15.000000000000124,1000
+B00,DMU-EFS-Park,6.5,Tracking_terminalPositionError,Terminal position error,mm,Tracking,TrackingAttempted,3,3,3,0,3,0,0.05107681701266457,0.022339252482713977,0.061661478506805284,1000
+B00,DMU-EFS-Park,6.5,Tracking_terminalHeadingError,Terminal heading error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.010910195924413103,0.001742224772245,0.010022660588609653,57.29577951308232
+B00,DMU-EFS-Park,6.5,Tracking_rmsHeadingError,RMS heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.08866069700926492,0.0006300024090930056,0.08863680873932635,57.29577951308232
+B00,DMU-EFS-Park,6.5,Tracking_maxHeadingError,Maximum heading tracking error,deg,Tracking,TrackingAttempted,3,3,3,0,3,0,0.3719565864141235,0.00037949532052221525,0.3718990791721511,57.29577951308232
+B00,DMU-EFS-Park,6.5,Tracking_sampledMinClearance,Actual sampled minimum clearance,m,Safety,TrackingAttempted,3,3,3,0,3,0,0.1805840149531024,0.002940908083262753,0.1791121000927054,1
+B00,DMU-EFS-Park,6.5,FrontendTime_s,Frontend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,2.5071238,0.1213265128193752,2.4402483,1
+B00,DMU-EFS-Park,6.5,BackendTime_s,Backend computation time,s,Planning efficiency,Executed,3,3,3,0,3,0,3.3149583333333332,0.47398996859674497,3.0815726,1
+B00,DMU-EFS-Park,6.5,AccountingWallCompute_s,Fresh complete wall time unavailable,s,Planning efficiency,Executed,3,3,0,3,3,0,,,,1

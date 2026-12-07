@@ -1,0 +1,3 @@
+Copy this entire folder anywhere, open MATLAB R2023b, then run plot_Fig08_EFS_Planning_Time. No original planner or workspace is required. Input MAT and CSV contain genuine completed records only. Empty entries remain NaN; no simulated/interpolated observations. Native FIG, vector PDF and 600 DPI PNG are exported.
+
+Persistent-state EFS parameter sensitivity: planning time (s). Each setting follows the same 30-task stream from an identical initial EFS state. Error bars are sample SD across eligible tasks within one stream, not uncertainty across independent stream replications. The vertical line marks the shared default. Conditional quality populations and counts are supplied in the CSV. 

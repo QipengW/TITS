@@ -1,0 +1,68 @@
+[
+  {
+    "Figure": "Fig01_Planning_Time",
+    "Folder": "figures/Fig01_Planning_Time",
+    "Mode": "oat",
+    "Metric": "PlanningTime_s"
+  },
+  {
+    "Figure": "Fig02_Path_Length",
+    "Folder": "figures/Fig02_Path_Length",
+    "Mode": "oat",
+    "Metric": "Length_m"
+  },
+  {
+    "Figure": "Fig03_Tracking_Error",
+    "Folder": "figures/Fig03_Tracking_Error",
+    "Mode": "oat",
+    "Metric": "RMSLateral_m"
+  },
+  {
+    "Figure": "Fig04_Worst_Clearance",
+    "Folder": "figures/Fig04_Worst_Clearance",
+    "Mode": "oat",
+    "Metric": "WorstCertifiedClearance_m"
+  },
+  {
+    "Figure": "Fig05_Complete_Outcomes",
+    "Folder": "figures/Fig05_Complete_Outcomes",
+    "Mode": "outcomes",
+    "Metric": ""
+  },
+  {
+    "Figure": "Fig06_EFS_Rule_Evolution",
+    "Folder": "figures/Fig06_EFS_Rule_Evolution",
+    "Mode": "stream",
+    "Metric": "RulesAfter"
+  },
+  {
+    "Figure": "Fig07_EFS_Utility_Evolution",
+    "Folder": "figures/Fig07_EFS_Utility_Evolution",
+    "Mode": "stream",
+    "Metric": "MeanUtilityAfter"
+  },
+  {
+    "Figure": "Fig08_EFS_Planning_Time",
+    "Folder": "figures/Fig08_EFS_Planning_Time",
+    "Mode": "stream_summary",
+    "Metric": "PlanningTime_s"
+  },
+  {
+    "Figure": "Fig09_EFS_Path_Length",
+    "Folder": "figures/Fig09_EFS_Path_Length",
+    "Mode": "stream_summary",
+    "Metric": "Length_m"
+  },
+  {
+    "Figure": "Fig10_EFS_Tracking_Error",
+    "Folder": "figures/Fig10_EFS_Tracking_Error",
+    "Mode": "stream_summary",
+    "Metric": "RMSLateral_m"
+  },
+  {
+    "Figure": "Fig11_EFS_Worst_Clearance",
+    "Folder": "figures/Fig11_EFS_Worst_Clearance",
+    "Mode": "stream_summary",
+    "Metric": "WorstCertifiedClearance_m"
+  }
+]

@@ -1,0 +1,1 @@
+{"Passed":true,"SyntheticBodyChecks":15,"FrozenMapsChecked":15,"PlannerCalls":0,"Method":"Full-body segment intersection plus filled-box containment; independently compared with SAT","HistoricalSegmentRegressionChecks":1080,"HistoricalMaps":["S0","S1","S2"]}

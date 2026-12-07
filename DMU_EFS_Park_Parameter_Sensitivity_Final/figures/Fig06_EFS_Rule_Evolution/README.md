@@ -1,0 +1,3 @@
+Copy this entire folder anywhere, open MATLAB R2023b, then run plot_Fig06_EFS_Rule_Evolution. No original planner or workspace is required. Input MAT and CSV contain genuine completed records only. Empty entries remain NaN; no simulated/interpolated observations. Native FIG, vector PDF and 600 DPI PNG are exported.
+
+Continuous-task EFS sensitivity: rules after task. Every setting uses the same initial EFS state, 30-task scene sequence and paired seeds; the default curve is shared. One stream per setting; task samples are not independent stream replicates. Index 0 is the genuinely saved pre-task-1 state and is not an additional executed task. Coincident curves are retained without offsets. 

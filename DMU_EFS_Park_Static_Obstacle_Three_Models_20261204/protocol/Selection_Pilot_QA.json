@@ -1,0 +1,31 @@
+{
+  "Passed": true,
+  "Completed": 189,
+  "Audited": 189,
+  "SourceBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+  "SourceFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+  "Selected": [
+    "B03",
+    "B08",
+    "B00"
+  ],
+  "SelectionMetric": "Independent pilot complete-process count",
+  "PilotCounts": {
+    "B08": "27/27",
+    "B03": "26/27"
+  },
+  "PilotMaps": [
+    "S0",
+    "N1",
+    "N2"
+  ],
+  "FormalMaps": [
+    "S0",
+    "S1",
+    "S2",
+    "N1",
+    "N2"
+  ],
+  "NoFormalRankingUsed": true,
+  "NativeSourceByteIdentical": true
+}

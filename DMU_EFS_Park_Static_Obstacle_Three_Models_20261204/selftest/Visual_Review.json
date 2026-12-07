@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "ReviewedFigures": 3,
+  "Method": "Visual inspection of final Figure_Contact_Sheet.png",
+  "Checks": [
+    "Full original boundaries and added rectangles visible",
+    "Native raw, native final, accepted planning and saved actual paths represented in legend",
+    "Vehicle body snapshots, start, goal and minimum-clearance witness visible",
+    "Physical 0.15 m and planning 0.17 m thresholds readable in legend without overlapping inline labels",
+    "Axes units and historical counterfactual self-test notices visible"
+  ],
+  "Limitations": "Rendering checks use historical fixture counterfactuals and do not establish new experimental performance",
+  "NewPlannerExecutions": 0
+}

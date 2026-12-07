@@ -1,0 +1,129 @@
+{
+  "batch": "public_replay_20261126_191356_b2849cb4",
+  "nativeSourceHash": "8405fa59ca0a261e7c591e892d4a818b9b89a32b65d6051d2c4ece0d3da22455",
+  "publicEvaluationSourceHash": "b2849cb497e56e11e0be45fcfb85d1dccee417175dd066fd640f4d067b0ba64b",
+  "sourceRootRelativeToWorkspace": "八模型_TITS可信实验平台_20261125\\validated_platform\\runs\\public_replay_20261126_191356_b2849cb4",
+  "models": [
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B13",
+    "B00"
+  ],
+  "modelNames": [
+    "PSRO",
+    "HA-NMPC",
+    "mCMA-ES-SF",
+    "I-RRT",
+    "CCDDE-IMCTAs",
+    "TT-HA*",
+    "DMU-EFS-Park"
+  ],
+  "widths": [
+    4.5
+  ],
+  "representativeSeed": 2,
+  "sources": [
+    {
+      "ID": "B03",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B03/width_4.5m/rep_002",
+      "ResultSHA256": "7aa7c7b1a30b1fb39e450207f76a77ae8655258c7cc38c9dafcb2e11da44a347",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B04",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B04/width_4.5m/rep_002",
+      "ResultSHA256": "be427ce8f3e503e62650494c925a6de62ce0fd88bf951ec51915f80be4f7a995",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B05",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B05/width_4.5m/rep_002",
+      "ResultSHA256": "79400d04315c101b507bfbc42cb2aeb23ecba009a75fb9e57916924adea46618",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B07",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B07/width_4.5m/rep_002",
+      "ResultSHA256": "18ce877db18bf599a445f55eafe53b1d36bb4e12c33a4c3535a9ca5ba856e402",
+      "Reason": "No certified native final candidate; frontend/solver diagnostics retained in r.extra",
+      "SpatialPassed": false,
+      "FullPassed": false
+    },
+    {
+      "ID": "B08",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B08/width_4.5m/rep_002",
+      "ResultSHA256": "fe2eff9b5bb06a6921c687d5a5518927dabe696fc21006ce8bf247e8fd34f97b",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B13",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B13/width_4.5m/rep_002",
+      "ResultSHA256": "5792304476fa3e62950ebf093142ebbebb5adb555403f98b6209d65923ef0525",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    },
+    {
+      "ID": "B00",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Record": "B00/width_4.5m/rep_002",
+      "ResultSHA256": "c4e30bf8340de8de391d29824715f583be782b1b95dd91929565b55675839611",
+      "Reason": "",
+      "SpatialPassed": true,
+      "FullPassed": true
+    }
+  ],
+  "metrics": [],
+  "geometry": "Rear-axle pose; front extent 3.44m, rear extent 1.015m, width 1.916m, wheelbase 2.5m. Source MAT includes exact parameters.",
+  "clearancePostprocessing": "Exact saved-trajectory rectangle-to-obstacle-segment sampled clearance, independently computed with global-polygon geometry. helpers/FP_clearance.m preserves batch local-slab geometry for reproducibility; no control/planning rerun. Sampled profiles are not continuous certificates.",
+  "synchronization": "Saved tracking.reference timestamps checked against actual tracking.samples. Saved errors independently recomputed with max discrepancy <1e-9. No unequal-row trajectory subtraction.",
+  "nativeTiming": "Frozen native timing reused. Public stages re-measured. Composite complete cost is not a new whole-run wall measurement. Replay adds no independent planning trial.",
+  "limitations": "Three nominal repeats, deterministic duplicates retained; no population probability or significance claim. Public pass is not native optimizer/controller completion.",
+  "savedMATFields": {
+    "raw": "nativeRaw",
+    "optimized": "nativeOptimized",
+    "final": "nativeFinal",
+    "physical": "physical",
+    "reference": "tr.samples",
+    "actual": "tracking.samples",
+    "sync": "tracking.reference",
+    "scene": "sc",
+    "vehicle": "validCfg.vehicle",
+    "pathMetrics": "detail.metrics",
+    "trackingMetrics": "tracking.metrics",
+    "timeMetrics": "tr",
+    "stageFlagsAndTimes": "row / record.json"
+  },
+  "profileUnitConversions": {
+    "savedPositionAndLateralErrors": "metres; multiplied by 1000 for mm axes",
+    "savedHeadingErrors": "radians; multiplied by 180/pi for deg axes",
+    "referenceSteering": "atan(saved vehicle.wheelbase * reference curvature), radians converted to degrees",
+    "savedTimes": "seconds, unchanged; no stretching or normalization",
+    "sampledClearance": "metres, exact saved-pose rectangle/segment geometry"
+  },
+  "offlineFullRecords": "Source_Records_Selected at package root contains all 105 selected original records; B09 copies in Excluded_B09_Records. Independent figure folders use their own data/input_data.mat only."
+}

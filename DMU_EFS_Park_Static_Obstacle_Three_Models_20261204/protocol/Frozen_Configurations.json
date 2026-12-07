@@ -1,0 +1,2144 @@
+[
+  {
+    "ID": "B03",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B04",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B05",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B07",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B08",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B13",
+    "ActualNativeCfg": {
+      "vehicle": {
+        "length": 4.455,
+        "width": 1.916,
+        "L": 2.5,
+        "LF": 0.94,
+        "LB": 1.015,
+        "deltaMax": 0.6108652381980153,
+        "Rmin": 3.5703700168552865
+      },
+      "safe": {
+        "minClearance": 0.16999999999999998,
+        "riskDistance": 0.8
+      },
+      "pso": {
+        "numParticles": 70,
+        "maxIter": 70,
+        "w": 0.72,
+        "c1": 1.45,
+        "c2": 1.45,
+        "step": 0.2,
+        "bounds": [
+          [
+            1.2,
+            4.2
+          ],
+          [
+            3.7,
+            7.5
+          ],
+          [
+            0.35,
+            1.45
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            -1.0,
+            1.0
+          ]
+        ]
+      },
+      "hybrid": {
+        "xyResolution": 0.35,
+        "thetaResolution": 0.2617993877991494,
+        "step": 0.45,
+        "maxIter": 8000,
+        "goalTol": 0.7,
+        "headingTol": 0.6632251157578453,
+        "steerSamples": [
+          -0.6108652381980153,
+          -0.30543261909900765,
+          0.0,
+          0.30543261909900765,
+          0.6108652381980153
+        ],
+        "dirSamples": [
+          1,
+          -1
+        ],
+        "wDist": 1,
+        "wSteer": 0.08,
+        "wGear": 0.35,
+        "wRisk": 2,
+        "wHeur": 1.15
+      },
+      "efs": {
+        "featureMin": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.2,
+          0.0
+        ],
+        "featureMax": [
+          1.5,
+          2.5,
+          0.55,
+          1.2,
+          6.0,
+          2.5,
+          6.5,
+          4000.0
+        ],
+        "eps": 1e-08,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "pruneActivation": 0.03,
+        "pruneUtility": -0.2,
+        "maxRules": 12,
+        "cov0": 0.1,
+        "covMin": 0.015,
+        "learningRate": 0.12
+      },
+      "param": {
+        "default": [
+          2.0,
+          90.0,
+          350.0,
+          2500.0,
+          0.18,
+          0.55,
+          0.28,
+          1.0,
+          0.7
+        ],
+        "min": [
+          0.5,
+          20.0,
+          50.0,
+          300.0,
+          0.12,
+          0.2,
+          0.18,
+          0.35,
+          0.3
+        ],
+        "max": [
+          6.0,
+          250.0,
+          1500.0,
+          9000.0,
+          0.35,
+          0.9,
+          0.35,
+          1.5,
+          1.2
+        ]
+      },
+      "qp": {
+        "maxTrials": 4,
+        "gamma": 0.65,
+        "bMin": 0.05,
+        "bMax": 0.55,
+        "numInterp": 160
+      },
+      "traj": {
+        "ds": 0.08,
+        "totalTime": 18,
+        "dt": 0.05
+      },
+      "plot": {
+        "vehicleEvery": 18
+      },
+      "benchmark": {
+        "seconds": 120,
+        "seed": 1
+      }
+    },
+    "NativeCfgSource": "cfg passed to baseline native wrapper",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  },
+  {
+    "ID": "B00",
+    "ActualNativeCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "NativeCfgSource": "validCfg passed to dmu.run",
+    "CommonValidationCfg": {
+      "version": "2026.10.06",
+      "seed": 1,
+      "vehicle": {
+        "wheelbase": 2.5,
+        "front": 3.44,
+        "rear": 1.015,
+        "width": 1.916,
+        "length": 4.455,
+        "maxSteer": 0.6108652381980153
+      },
+      "limits": {
+        "maxCurvature": 0.2800830152838839,
+        "maxCurvatureRate": 0.8,
+        "maxSpeed": 1,
+        "maxAccel": 0.6,
+        "maxJerk": 1,
+        "maxSteerRate": 0.6
+      },
+      "safe": {
+        "clearance": 0.15,
+        "planningReserve": 0.02
+      },
+      "validation": {
+        "positionTol": 0.04,
+        "headingTol": 0.017453292519943295,
+        "sampleStep": 0.04,
+        "kinematicTol": 0.03
+      },
+      "search": {
+        "maxNodes": 16000,
+        "step": 0.25,
+        "xyResolution": 0.08,
+        "thetaResolution": 0.03490658503988659,
+        "sampleStep": 0.07,
+        "analyticDistance": 8,
+        "heuristicWeight": 1.15,
+        "riskWeight": 2,
+        "reversePenalty": 1.1,
+        "gearPenalty": 2,
+        "maxSeconds": 48,
+        "cacheEnabled": 0
+      },
+      "pso": {
+        "numParticles": 12,
+        "maxIter": 8,
+        "inertia": 0.65,
+        "cognitive": 1.4,
+        "social": 1.4,
+        "bounds": [
+          [
+            2.7,
+            4.8
+          ],
+          [
+            3.570370016855286,
+            5.2
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "sampleStep": 0.09
+      },
+      "efs": {
+        "temperature": 0.8,
+        "membershipNew": 0.18,
+        "noveltyNew": 0.55,
+        "maxRules": 16
+      },
+      "supervisor": {
+        "gain": 0.6
+      },
+      "qp": {
+        "maxTrials": 3,
+        "dynamicCorridor": 1,
+        "fixedWidth": 0.12,
+        "maxPoints": 100,
+        "minWidth": 0.015,
+        "maxWidth": 0.25
+      },
+      "time": {
+        "dt": 0.05
+      },
+      "tracking": {
+        "dt": 0.05,
+        "lookahead": 0.7,
+        "maxTimeFactor": 2,
+        "enforceSpatialRate": 1,
+        "initialError": [
+          0.015,
+          -0.015,
+          0.005235987755982988
+        ]
+      },
+      "outputDir": "D:\\Desktop\\自动泊车论文\\八模型_TITS可信实验平台_20261125\\validated_platform\\main_model\\results"
+    },
+    "Protocol": {
+      "schemaVersion": "TITS-v2-corrected-common-replay",
+      "phase": "public_replay",
+      "ids": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        13
+      ],
+      "widths": [
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5
+      ],
+      "nativeBudgetSeconds": 120,
+      "budgetGraceSeconds": 1,
+      "physicalClearance": 0.15,
+      "planningReserve": 0.02,
+      "commonMaxSpeed": 1,
+      "maxAcceleration": 0.6,
+      "maxJerk": 1,
+      "maxSteerRate": 0.6,
+      "maxCurvatureRate": 0.8,
+      "timeStep": 0.05,
+      "trackingInitialError": [
+        0.015,
+        -0.015,
+        0.005235987755982988
+      ],
+      "enforceActualSpatialRate": 1,
+      "cacheEnabled": 0,
+      "perturbationSeed": 20261125,
+      "posePerturbationBounds": [
+        0.2,
+        0.1,
+        0.03490658503988659
+      ],
+      "formalGateRequired": 1,
+      "repetitions": 3,
+      "modelDeterministic": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "determinismNote": "B00 PSO/B05 CMA/B07 RRT/B08 DE stochastic. Others deterministic conditional on map/start; formal repeats use paired presampled pose perturbations.",
+      "terminationNote": "All native wrappers receive 120 s. Cooperative checks/solver callbacks can overshoot one iteration; any measured native planning time >121 s is a budget failure. Raw over-budget results remain archived."
+    }
+  }
+]

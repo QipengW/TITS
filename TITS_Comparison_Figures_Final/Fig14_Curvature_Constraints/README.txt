@@ -1,0 +1,14 @@
+Fig14_Curvature_Constraints
+Purpose: Curvature Constraints
+Batch: public_replay_20261126_191356_b2849cb4; native 8405fa59ca0a261e7c591e892d4a818b9b89a32b65d6051d2c4ece0d3da22455; public b2849cb497e56e11e0be45fcfb85d1dccee417175dd066fd640f4d067b0ba64b.
+Model order: PSRO, HA-NMPC, mCMA-ES-SF, I-RRT, CCDDE-IMCTAs, TT-HA*, DMU-EFS-Park
+Width(s): [4.5, 5.0, 5.5, 6.0, 6.5]. Representative seed: all three nominal repeats
+Run in MATLAB R2023b or newer: plot_Fig14_Curvature_Constraints
+This folder is self-contained. No original model code, absolute source path, preloaded workspace, planner, or controller is required.
+Statistics: computation includes all executed trials; path metrics require SpatialPassed; reference duration requires TimePassed; tracking metrics include every attempted track with finite saved measurements. Error bars are sample SD; N<2 has no estimable SD. Zero SD for identical deterministic outputs is retained.
+The metric-specific eligible/valid N, full-process failures and missing counts are in data/statistics.csv (summary figures) or the root summary; profile figures contain actual saved rows.
+Axes: Parking aisle width (m), physical units in labels; time sequences use original seconds without rescaling. Geometry axes are equal aspect and common ranges.
+Data: data/input_data.mat is the immutable plotting input; *_data.mat and *_data.csv export the actual plotting data. Each CSV series is identified by model, width, seed and series name. data_source.json identifies original records and hashes.
+Means and sample standard deviations are shown over the eligible saved nominal repetitions (at most three); valid sample counts are supplied in the accompanying data. Missing metrics remain unavailable. The implementations are disclosed mechanism adaptations. Common evaluation does not establish native optimizer or controller completion.
+
+Font requirement: Times New Roman installed. The package root additionally preserves all selected original MAT/CSV/JSON records for Seeds 1, 2 and 3 in Source_Records_Selected; these are not dependencies of this standalone folder.

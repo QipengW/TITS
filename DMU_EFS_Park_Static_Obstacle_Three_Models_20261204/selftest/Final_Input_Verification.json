@@ -1,0 +1,8 @@
+{
+  "Passed": true,
+  "PilotTasks": 189,
+  "FormalTasks": 2100,
+  "PlannerCalls": 0,
+  "FreezeSHA256": "380ae235f8421c6847275083f9b95cbb2b0c9dfa04f1fa24445e8c119479e8fd",
+  "Evidence": "logs/final_visual_verification.log"
+}

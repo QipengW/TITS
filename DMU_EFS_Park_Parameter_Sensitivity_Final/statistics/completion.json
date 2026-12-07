@@ -1,0 +1,19 @@
+{
+  "completedIndependentRuns": 735,
+  "oatCompleted": 225,
+  "oatExpected": 225,
+  "streamCompleted": 510,
+  "streamExpected": 510,
+  "fullPassed": 735,
+  "failures": 0,
+  "unfinishedStarted": [],
+  "formal10or20Completed": false,
+  "streamsPerSetting": 1,
+  "allPlannedCompleted": true,
+  "nativeCallsReturned": 735,
+  "nativeCallExceptions": 0,
+  "nativeCompletePassed": 735,
+  "fullDefinition": "FullPassed is the common physical evaluation plus the native planning budget. NativeCompletePassed is separately derived from saved native planning, safety, time and tracking statuses.",
+  "interruptedAttemptsWithoutResults": 1,
+  "completedTasksPlusInterruptedAttempts": 736
+}

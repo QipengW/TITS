@@ -1,0 +1,1 @@
+raise RuntimeError('This reduced protocol is already prepared. Use launch_stage2.py for read-only checks, or publication/execute_three_model_batch.py to resume. Create a new version for any further scope change.')

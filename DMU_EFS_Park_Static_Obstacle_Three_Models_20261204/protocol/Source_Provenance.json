@@ -1,0 +1,10 @@
+{
+  "sourcePackages": [
+    "D:\\Desktop\\自动泊车论文\\DMU_EFS_Park_Static_Obstacle_Experiments_Final",
+    "D:\\Desktop\\自动泊车论文\\DMU_EFS_Park_Static_Stage2_Design_20261203"
+  ],
+  "sourceDesignApproval": "User accepted Stage2 design overall on 2026-12-04; this turn authorizes protocol/preflight only.",
+  "mapsUnchanged": true,
+  "algorithmCoreFilesIdentical": true,
+  "fixtureResultsAreNotExperiments": true
+}

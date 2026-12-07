@@ -1,0 +1,362 @@
+[
+  {
+    "Figure": "Fig01_Comparison_Overview",
+    "Folder": "Fig01_Comparison_Overview",
+    "Metrics": "PlanningComputeTime_s;Path_pathLength;Tracking_rmsLateralError;Path_sampledMinClearance;Path_gearSwitches;Time_duration",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": true
+  },
+  {
+    "Figure": "Fig02_Comparison_4p5m",
+    "Folder": "Fig02_Comparison_4p5m",
+    "Metrics": "PlanningComputeTime_s;Path_pathLength;Tracking_rmsLateralError",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": true
+  },
+  {
+    "Figure": "Fig03_Complete_Process_Outcomes",
+    "Folder": "Fig03_Complete_Process_Outcomes",
+    "Metrics": "outcomes",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": true
+  },
+  {
+    "Figure": "Fig04_Parking_Paths_4p5m",
+    "Folder": "Fig04_Parking_Paths_4p5m",
+    "Metrics": "paths",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": true
+  },
+  {
+    "Figure": "Fig05_Parking_Paths_5p0m",
+    "Folder": "Fig05_Parking_Paths_5p0m",
+    "Metrics": "paths",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig06_Parking_Paths_5p5m",
+    "Folder": "Fig06_Parking_Paths_5p5m",
+    "Metrics": "paths",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig07_Parking_Paths_6p0m",
+    "Folder": "Fig07_Parking_Paths_6p0m",
+    "Metrics": "paths",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig08_Parking_Paths_6p5m",
+    "Folder": "Fig08_Parking_Paths_6p5m",
+    "Metrics": "paths",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig09_All_Widths_Parking_Paths",
+    "Folder": "Fig09_All_Widths_Parking_Paths",
+    "Metrics": "allpaths",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig10_Planning_Time",
+    "Folder": "Fig10_Planning_Time",
+    "Metrics": "PlanningComputeTime_s",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig11_Path_Length",
+    "Folder": "Fig11_Path_Length",
+    "Metrics": "Path_pathLength",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig12_Tracking_Error",
+    "Folder": "Fig12_Tracking_Error",
+    "Metrics": "Tracking_rmsLateralError;Tracking_maxLateralError;Tracking_terminalPositionError",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig13_Safety_Clearance",
+    "Folder": "Fig13_Safety_Clearance",
+    "Metrics": "Path_sampledMinClearance;Path_clearanceLowerBound;Tracking_clearanceLowerBound",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig14_Curvature_Constraints",
+    "Folder": "Fig14_Curvature_Constraints",
+    "Metrics": "Path_maxCurvature;Path_maxCurvatureRate",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig15_Maneuver_Efficiency",
+    "Folder": "Fig15_Maneuver_Efficiency",
+    "Metrics": "Path_gearSwitches;Path_stationarySteeringEvents;Time_duration",
+    "Scenario": "all widths",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig16_Velocity_Acceleration_4p5m",
+    "Folder": "Fig16_Velocity_Acceleration_4p5m",
+    "Metrics": "velocity",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig17_Curvature_Steering_4p5m",
+    "Folder": "Fig17_Curvature_Steering_4p5m",
+    "Metrics": "steering",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig18_Tracking_Error_Profiles_4p5m",
+    "Folder": "Fig18_Tracking_Error_Profiles_4p5m",
+    "Metrics": "errors",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig19_Clearance_Profiles_4p5m",
+    "Folder": "Fig19_Clearance_Profiles_4p5m",
+    "Metrics": "clearance",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig20_Reference_Actual_Tracking_4p5m",
+    "Folder": "Fig20_Reference_Actual_Tracking_4p5m",
+    "Metrics": "tracking",
+    "Scenario": "4.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig16_Velocity_Acceleration_5p0m",
+    "Folder": "Additional_Width_5p0m/Fig16_Velocity_Acceleration_5p0m",
+    "Metrics": "velocity",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig17_Curvature_Steering_5p0m",
+    "Folder": "Additional_Width_5p0m/Fig17_Curvature_Steering_5p0m",
+    "Metrics": "steering",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig18_Tracking_Error_Profiles_5p0m",
+    "Folder": "Additional_Width_5p0m/Fig18_Tracking_Error_Profiles_5p0m",
+    "Metrics": "errors",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig19_Clearance_Profiles_5p0m",
+    "Folder": "Additional_Width_5p0m/Fig19_Clearance_Profiles_5p0m",
+    "Metrics": "clearance",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig20_Reference_Actual_Tracking_5p0m",
+    "Folder": "Additional_Width_5p0m/Fig20_Reference_Actual_Tracking_5p0m",
+    "Metrics": "tracking",
+    "Scenario": "5.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig16_Velocity_Acceleration_5p5m",
+    "Folder": "Additional_Width_5p5m/Fig16_Velocity_Acceleration_5p5m",
+    "Metrics": "velocity",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig17_Curvature_Steering_5p5m",
+    "Folder": "Additional_Width_5p5m/Fig17_Curvature_Steering_5p5m",
+    "Metrics": "steering",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig18_Tracking_Error_Profiles_5p5m",
+    "Folder": "Additional_Width_5p5m/Fig18_Tracking_Error_Profiles_5p5m",
+    "Metrics": "errors",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig19_Clearance_Profiles_5p5m",
+    "Folder": "Additional_Width_5p5m/Fig19_Clearance_Profiles_5p5m",
+    "Metrics": "clearance",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig20_Reference_Actual_Tracking_5p5m",
+    "Folder": "Additional_Width_5p5m/Fig20_Reference_Actual_Tracking_5p5m",
+    "Metrics": "tracking",
+    "Scenario": "5.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig16_Velocity_Acceleration_6p0m",
+    "Folder": "Additional_Width_6p0m/Fig16_Velocity_Acceleration_6p0m",
+    "Metrics": "velocity",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig17_Curvature_Steering_6p0m",
+    "Folder": "Additional_Width_6p0m/Fig17_Curvature_Steering_6p0m",
+    "Metrics": "steering",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig18_Tracking_Error_Profiles_6p0m",
+    "Folder": "Additional_Width_6p0m/Fig18_Tracking_Error_Profiles_6p0m",
+    "Metrics": "errors",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig19_Clearance_Profiles_6p0m",
+    "Folder": "Additional_Width_6p0m/Fig19_Clearance_Profiles_6p0m",
+    "Metrics": "clearance",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig20_Reference_Actual_Tracking_6p0m",
+    "Folder": "Additional_Width_6p0m/Fig20_Reference_Actual_Tracking_6p0m",
+    "Metrics": "tracking",
+    "Scenario": "6.0 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig16_Velocity_Acceleration_6p5m",
+    "Folder": "Additional_Width_6p5m/Fig16_Velocity_Acceleration_6p5m",
+    "Metrics": "velocity",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig17_Curvature_Steering_6p5m",
+    "Folder": "Additional_Width_6p5m/Fig17_Curvature_Steering_6p5m",
+    "Metrics": "steering",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig18_Tracking_Error_Profiles_6p5m",
+    "Folder": "Additional_Width_6p5m/Fig18_Tracking_Error_Profiles_6p5m",
+    "Metrics": "errors",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig19_Clearance_Profiles_6p5m",
+    "Folder": "Additional_Width_6p5m/Fig19_Clearance_Profiles_6p5m",
+    "Metrics": "clearance",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  },
+  {
+    "Figure": "Fig20_Reference_Actual_Tracking_6p5m",
+    "Folder": "Additional_Width_6p5m/Fig20_Reference_Actual_Tracking_6p5m",
+    "Metrics": "tracking",
+    "Scenario": "6.5 m",
+    "Batch": "public_replay_20261126_191356_b2849cb4",
+    "Status": "generated_and_standalone_verified",
+    "RecommendedMainText": false
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "PlannerCalls": 0,
+  "UnitChecks": [
+    "full vehicle inside solid rectangle detected",
+    "safe plan but below-threshold tracking detected without changing threshold",
+    "between-node complete-body collision detected",
+    "Hausdorff parallel-offset, symmetry, missing path",
+    "Holm and paired-effect zero/missing edge cases",
+    "synthetic administrative exception classified; never an experiment record",
+    "synthetic administrative exception classified; never an experiment record"
+  ],
+  "HistoricalFixtures": 5,
+  "HistoricalResponseRows": 252,
+  "HausdorffValidPairs": 244,
+  "NewPilotOrFormalSamples": 0,
+  "Origin": "All fixtures and derived historical rows are excluded from new experiments."
+}

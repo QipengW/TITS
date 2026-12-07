@@ -1,0 +1,64 @@
+{
+  "Passed": true,
+  "Observed": 189,
+  "CaughtImplementationErrors": [],
+  "Modules": [
+    {
+      "ID": "B00",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 27
+    },
+    {
+      "ID": "B03",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 26
+    },
+    {
+      "ID": "B04",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 25
+    },
+    {
+      "ID": "B05",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 27
+    },
+    {
+      "ID": "B07",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 21
+    },
+    {
+      "ID": "B08",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 27
+    },
+    {
+      "ID": "B13",
+      "Observed": 27,
+      "PrimaryModuleReached": 27,
+      "BackendReached": 25
+    }
+  ],
+  "PublicationLogicTests": {
+    "Passed": true,
+    "FixtureOrigin": "SYNTHETIC_IN_MEMORY_UNIT_TEST_ONLY",
+    "Checks": [
+      "S0 counterfactual retained despite missing new path",
+      "Missing actual clearance remains NaN",
+      "Failed planning time included in paired delta",
+      "Geometric/planning/full-process recovery separated",
+      "Invalid S0 candidates not promoted to valid recovery baselines",
+      "Numeric map geometry stays numeric in MAT exports",
+      "Single-sample SD stays unavailable"
+    ],
+    "NewExperimentObservations": 0
+  },
+  "Interpretation": "Unreached backend after normal search failure is not an implementation failure. Observed mechanism logs do not certify full paper reproduction."
+}

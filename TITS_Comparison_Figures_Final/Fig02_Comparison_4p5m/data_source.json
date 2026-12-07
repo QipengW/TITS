@@ -1,0 +1,267 @@
+{
+  "batch": "public_replay_20261126_191356_b2849cb4",
+  "nativeSourceHash": "8405fa59ca0a261e7c591e892d4a818b9b89a32b65d6051d2c4ece0d3da22455",
+  "publicEvaluationSourceHash": "b2849cb497e56e11e0be45fcfb85d1dccee417175dd066fd640f4d067b0ba64b",
+  "sourceRootRelativeToWorkspace": "八模型_TITS可信实验平台_20261125\\validated_platform\\runs\\public_replay_20261126_191356_b2849cb4",
+  "models": [
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B13",
+    "B00"
+  ],
+  "modelNames": [
+    "PSRO",
+    "HA-NMPC",
+    "mCMA-ES-SF",
+    "I-RRT",
+    "CCDDE-IMCTAs",
+    "TT-HA*",
+    "DMU-EFS-Park"
+  ],
+  "widths": [
+    4.5
+  ],
+  "representativeSeed": "all saved seeds 1,2,3",
+  "sources": [
+    {
+      "ID": "B03",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B03/width_4.5m/rep_001",
+      "resultMAT_SHA256": "8e76657e98ddd52c23b76b729be4dae5db462e9a57e9caf5eb273a5152364df3",
+      "recordJSON_SHA256": "01ac1bdb53d9d3f66f96da00e02f23531479cb52a50393d4a3c97c3fe44e5845"
+    },
+    {
+      "ID": "B03",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B03/width_4.5m/rep_002",
+      "resultMAT_SHA256": "7aa7c7b1a30b1fb39e450207f76a77ae8655258c7cc38c9dafcb2e11da44a347",
+      "recordJSON_SHA256": "3d24638181c24d60c800010e9336156b3be56ba26957a43c0f6a6aa2d75ed6ca"
+    },
+    {
+      "ID": "B03",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B03/width_4.5m/rep_003",
+      "resultMAT_SHA256": "6d11ab1461abb77c010070694e9d9e3b36ca47a7f1712c26de4df4cfd10f5bb8",
+      "recordJSON_SHA256": "bfdf1e2d12d884461bd29b9e26e4ada192820c8c51c23c7119d4a926efd9a3ea"
+    },
+    {
+      "ID": "B04",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B04/width_4.5m/rep_001",
+      "resultMAT_SHA256": "24cc6a5a029f055d4259c54735da6a2271d975d2000141ca5bef364880c73864",
+      "recordJSON_SHA256": "e0ad346ac49f0eb592f58cc8e0ed386b14526c65d495dba97cf1602bb4d199c0"
+    },
+    {
+      "ID": "B04",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B04/width_4.5m/rep_002",
+      "resultMAT_SHA256": "be427ce8f3e503e62650494c925a6de62ce0fd88bf951ec51915f80be4f7a995",
+      "recordJSON_SHA256": "c1a495380623dfca5970290e0e47a97085f378b02d4ab513646c1210ed64816b"
+    },
+    {
+      "ID": "B04",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B04/width_4.5m/rep_003",
+      "resultMAT_SHA256": "0687020d9c081f1971954d3d17934f581b91c7e9f97ddc75f5118bd2b3aeb86a",
+      "recordJSON_SHA256": "b8611429c6bbeae1d3aa415ba2f1e49aabf93e890ee29d5c628486a76432e7f8"
+    },
+    {
+      "ID": "B05",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B05/width_4.5m/rep_001",
+      "resultMAT_SHA256": "3cf43573397b784c5fef6322b83a50be3b12c913d522c06612a2df2db7573e53",
+      "recordJSON_SHA256": "2f228e02f3271038160d865bfe58120fac063264bbc0263e5693b39fd13c73fe"
+    },
+    {
+      "ID": "B05",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B05/width_4.5m/rep_002",
+      "resultMAT_SHA256": "79400d04315c101b507bfbc42cb2aeb23ecba009a75fb9e57916924adea46618",
+      "recordJSON_SHA256": "a0d65e6119c13f54c4b851b2eb01e820350117f5381871191f8f01be8216c8ed"
+    },
+    {
+      "ID": "B05",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B05/width_4.5m/rep_003",
+      "resultMAT_SHA256": "72850c6170b6796a66140289e9551fde3beecc668e8fd6d679229014969c5981",
+      "recordJSON_SHA256": "518fa54b4630fd8b5f03adc416714d63ad1c311ee3e18d5b563b9215e9510894"
+    },
+    {
+      "ID": "B07",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B07/width_4.5m/rep_001",
+      "resultMAT_SHA256": "39b27e5dcbb7f048cbaae5c427eff4b6dd2eea9810044b79cf14962b4bdfc1dd",
+      "recordJSON_SHA256": "970686f9b1e19a4ea52ea49a331fbb20cddb65454ea49bccc05e0a81daccbd01"
+    },
+    {
+      "ID": "B07",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B07/width_4.5m/rep_002",
+      "resultMAT_SHA256": "18ce877db18bf599a445f55eafe53b1d36bb4e12c33a4c3535a9ca5ba856e402",
+      "recordJSON_SHA256": "8d8cbc7561431210507d63819fd851e6619471c7c79c393c65b5cf6451a04fb6"
+    },
+    {
+      "ID": "B07",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B07/width_4.5m/rep_003",
+      "resultMAT_SHA256": "2cd148a8dc0dbcd05527f0975a225db626061e4682ca3380ac5bc941c4eabf5b",
+      "recordJSON_SHA256": "69d663428f8547b7174db381907fb68ba78c1212f2e8bca599bdce9542a4635f"
+    },
+    {
+      "ID": "B08",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B08/width_4.5m/rep_001",
+      "resultMAT_SHA256": "20761610933123a899177b542fb1701fdb2c3f10e7b4285f02b0845e302a0c5b",
+      "recordJSON_SHA256": "45c6fce369bca17b5bd714c135ada651e0c6942e7f3cc9b1ca6e48daf32d2f5b"
+    },
+    {
+      "ID": "B08",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B08/width_4.5m/rep_002",
+      "resultMAT_SHA256": "fe2eff9b5bb06a6921c687d5a5518927dabe696fc21006ce8bf247e8fd34f97b",
+      "recordJSON_SHA256": "14c974143ee8a32d00637e7756996545ef62c6e3ac82ca4e4e5a3de88fd7599d"
+    },
+    {
+      "ID": "B08",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B08/width_4.5m/rep_003",
+      "resultMAT_SHA256": "eabb5f16c024c72b0030587f046512038307011d6f3782fc8b8395f91b015791",
+      "recordJSON_SHA256": "65a75189eba168f3b0bf7d049bbd9a0ecd66aed343fd21b4fed0c8679a82d6ae"
+    },
+    {
+      "ID": "B13",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B13/width_4.5m/rep_001",
+      "resultMAT_SHA256": "8e60fd9c8a923ae15daafba0317005563911b25ffd12ae61d1ff949ea9f0bb3f",
+      "recordJSON_SHA256": "631780dff4bcdd230258adbbed09de06a8e1c30375c35c3879ec01d9bd46f349"
+    },
+    {
+      "ID": "B13",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B13/width_4.5m/rep_002",
+      "resultMAT_SHA256": "5792304476fa3e62950ebf093142ebbebb5adb555403f98b6209d65923ef0525",
+      "recordJSON_SHA256": "10fdf434ed3a5fe27cec07c5ee4df5855c977a6ab3b270001393fc9960fbcd60"
+    },
+    {
+      "ID": "B13",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B13/width_4.5m/rep_003",
+      "resultMAT_SHA256": "595a694118095c272a51a37e3195634b92f3c5acdb573263c0bf730481a73edd",
+      "recordJSON_SHA256": "67e8185ac104610becb886b4481409b0cd07be87138e48329a2609fee56dd61f"
+    },
+    {
+      "ID": "B00",
+      "Width_m": 4.5,
+      "Seed": 1,
+      "Replicate": 1,
+      "Record": "B00/width_4.5m/rep_001",
+      "resultMAT_SHA256": "279e1a7af993765fe6a48470d8b955ea304a366f93616d39a4e4e16f550b6d68",
+      "recordJSON_SHA256": "5a08046880eab5edc12d0cf202b7dda3d467a593dc3e8869d8aef95166203184"
+    },
+    {
+      "ID": "B00",
+      "Width_m": 4.5,
+      "Seed": 2,
+      "Replicate": 2,
+      "Record": "B00/width_4.5m/rep_002",
+      "resultMAT_SHA256": "c4e30bf8340de8de391d29824715f583be782b1b95dd91929565b55675839611",
+      "recordJSON_SHA256": "16e17685f7e616df9b71d4602a46aa0ae59d6c8b12bd0e16252e11f0020b6a68"
+    },
+    {
+      "ID": "B00",
+      "Width_m": 4.5,
+      "Seed": 3,
+      "Replicate": 3,
+      "Record": "B00/width_4.5m/rep_003",
+      "resultMAT_SHA256": "f15e9c81fc0abc416a1bc9b9441c98f25cc964b017b6857aa671b01a360130ee",
+      "recordJSON_SHA256": "d56e611705017f491c24e342edfb80d9d201a3fbcc58de143ca90d92f2e3752d"
+    }
+  ],
+  "metrics": [
+    {
+      "key": "PlanningComputeTime_s",
+      "unit": "s",
+      "population": "Executed",
+      "conversion": 1
+    },
+    {
+      "key": "Path_pathLength",
+      "unit": "m",
+      "population": "SpatialPassed",
+      "conversion": 1
+    },
+    {
+      "key": "Tracking_rmsLateralError",
+      "unit": "mm",
+      "population": "TrackingAttempted",
+      "conversion": 1000
+    }
+  ],
+  "geometry": "Rear-axle pose; front extent 3.44m, rear extent 1.015m, width 1.916m, wheelbase 2.5m. Source MAT includes exact parameters.",
+  "clearancePostprocessing": "Exact saved-trajectory rectangle-to-obstacle-segment sampled clearance, independently computed with global-polygon geometry. helpers/FP_clearance.m preserves batch local-slab geometry for reproducibility; no control/planning rerun. Sampled profiles are not continuous certificates.",
+  "synchronization": "Saved tracking.reference timestamps checked against actual tracking.samples. Saved errors independently recomputed with max discrepancy <1e-9. No unequal-row trajectory subtraction.",
+  "nativeTiming": "Frozen native timing reused. Public stages re-measured. Composite complete cost is not a new whole-run wall measurement. Replay adds no independent planning trial.",
+  "limitations": "Three nominal repeats, deterministic duplicates retained; no population probability or significance claim. Public pass is not native optimizer/controller completion.",
+  "savedMATFields": {
+    "raw": "nativeRaw",
+    "optimized": "nativeOptimized",
+    "final": "nativeFinal",
+    "physical": "physical",
+    "reference": "tr.samples",
+    "actual": "tracking.samples",
+    "sync": "tracking.reference",
+    "scene": "sc",
+    "vehicle": "validCfg.vehicle",
+    "pathMetrics": "detail.metrics",
+    "trackingMetrics": "tracking.metrics",
+    "timeMetrics": "tr",
+    "stageFlagsAndTimes": "row / record.json"
+  },
+  "profileUnitConversions": {
+    "savedPositionAndLateralErrors": "metres; multiplied by 1000 for mm axes",
+    "savedHeadingErrors": "radians; multiplied by 180/pi for deg axes",
+    "referenceSteering": "atan(saved vehicle.wheelbase * reference curvature), radians converted to degrees",
+    "savedTimes": "seconds, unchanged; no stretching or normalization",
+    "sampledClearance": "metres, exact saved-pose rectangle/segment geometry"
+  },
+  "offlineFullRecords": "Source_Records_Selected at package root contains all 105 selected original records; B09 copies in Excluded_B09_Records. Independent figure folders use their own data/input_data.mat only."
+}

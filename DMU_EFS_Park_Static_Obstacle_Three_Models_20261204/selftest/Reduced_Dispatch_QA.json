@@ -1,0 +1,16 @@
+{
+  "Passed": true,
+  "FrozenFiles": 162,
+  "FormalMatrixRows": 900,
+  "AllowedModels": [
+    "B03",
+    "B08",
+    "B00"
+  ],
+  "ConditionsPerCell": 20,
+  "CompletedAndAudited": 47,
+  "Remaining": 853,
+  "NewFirstTaskActuallyExecuted": true,
+  "NewFirstTaskModel": "B08",
+  "NativeParametersUnchanged": true
+}

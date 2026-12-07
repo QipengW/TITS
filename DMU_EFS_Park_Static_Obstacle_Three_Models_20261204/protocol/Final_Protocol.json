@@ -1,0 +1,161 @@
+{
+  "status": "USER_AUTHORIZED_THREE_MODEL_SCOPE",
+  "models": [
+    "B03",
+    "B08",
+    "B00"
+  ],
+  "mandatoryMaps": [
+    "S0",
+    "S1",
+    "S2",
+    "N1",
+    "N2"
+  ],
+  "optionalMaps": [],
+  "widths": [
+    4.5,
+    5.5,
+    6.5
+  ],
+  "pilotRepetitions": 3,
+  "formalRepetitions": 20,
+  "mandatoryPilotRuns": 189,
+  "optionalPilotRuns": 0,
+  "mandatoryFormalRuns": 900,
+  "optionalFormalRuns": 0,
+  "randomPoseDesignSeed": 20261203,
+  "algorithmSeedRanges": {
+    "pilot": [
+      31001,
+      31003
+    ],
+    "formal": [
+      41001,
+      41020
+    ]
+  },
+  "initialPosePerturbationBounds": [
+    0.2,
+    0.1,
+    0.03490658503988659
+  ],
+  "pairedAcrossAllModelsMapsWidths": true,
+  "cacheEnabled": false,
+  "DMU_ColdStartPerTask": true,
+  "DMU_ColdStartPolicy": "Same frozen EFS initialization; pass [] to native dmu.run, never carry previous task state.",
+  "nativeBudgetSeconds": 120,
+  "budgetGraceSeconds": 1,
+  "clearance": 0.15,
+  "planningReserve": 0.02,
+  "targetWitnessClearance": 0.18,
+  "targetWitnessClearanceIsNotAcceptanceThreshold": true,
+  "timeStep": 0.05,
+  "trackingInitialError": [
+    0.015,
+    -0.015,
+    0.005235987755982988
+  ],
+  "parameterPolicy": "Keep all frozen native settings and wrapper allocations unchanged. Only prespecified map/start/seed/output directory vary.",
+  "deterministicModels": [
+    "B03"
+  ],
+  "stochasticModels": [
+    "B08",
+    "B00"
+  ],
+  "deterministicEvaluation": "20 genuinely different paired starting poses; no repeated identical output as independent seeds.",
+  "formalGate": "Inherited 189-case all-model pilot validated; native source and frozen inputs byte-identical; adopted cases independently verified. Explicit user authorization for 900-case continuation.",
+  "timing": "Prefer one planner process at a time on a fixed machine; report MATLAB/JIT warmup and CPU isolation truthfully. Native timings and common replay timings remain separate.",
+  "statisticalProtocol": "Full-process success denominator all executed runs. Quality metrics conditional on relevant stage with N and both-complete paired subset. Paired binary outcomes: exact McNemar; continuous paired outcomes: permutation or Wilcoxon as assumptions allow, paired effect sizes; Holm correction over prespecified comparisons. No significance claims before runs.",
+  "allFailuresRetained": true,
+  "MissingNotZeroFilled": true,
+  "geometryWitnessesAreNotFormalPerformanceEvidence": true,
+  "schema": "Static-Obstacle-Three-Models-20261204",
+  "pilotMaps": [
+    "S0",
+    "N1",
+    "N2"
+  ],
+  "N3Enabled": false,
+  "N3SeparateFutureConfirmation": true,
+  "historicalOnlyMaps": [
+    "S3",
+    "S4"
+  ],
+  "activeOptionalRuns": 0,
+  "planningCertificateThreshold": 0.17,
+  "trackingCertificateThreshold": 0.15,
+  "planEndpointPositionTolerance_m": 0.04,
+  "planEndpointHeadingTolerance_rad": 0.017453292519943295,
+  "trackEndpointPositionTolerance_m": 0.08,
+  "trackEndpointHeadingTolerance_rad": 0.03490658503988659,
+  "finalSpeedTolerance_m_s": 0.02,
+  "certificateGeometry": "Complete rectangle body; segment boundaries plus filled rectangle SAT; linear and arc interpolants both checked.",
+  "responseMetrics": [
+    "MeanNormalizedArcOffset",
+    "MaxNormalizedArcOffset",
+    "SymmetricHausdorffEstimateAndBounds",
+    "LengthDelta",
+    "GearSwitchDelta",
+    "AddedObstaclePlanClearance",
+    "AddedObstacleActualTrackClearance",
+    "FullMapPlanClearance",
+    "FullMapActualTrackClearance",
+    "RMSDelta",
+    "PlanningTimeDelta"
+  ],
+  "statistics": {
+    "primaryFamilySize": 90,
+    "primaryTest": "Exact paired McNemar; 30 reported contrasts, original 90-contrast Holm family retained conservatively",
+    "primaryEffect": "Paired success risk difference, discordant wins/losses",
+    "secondaryMetrics": [
+      "PlanningTime_s",
+      "Length_m",
+      "RMSLateral_m",
+      "PlanClearanceLB_m",
+      "TrackClearanceLB_m",
+      "HausdorffVsS0_est_m",
+      "GearSwitches"
+    ],
+    "secondaryFamilySize": 630,
+    "secondaryTest": "Exact paired sign test; 210 reported contrasts with original 630-contrast Holm family; Wilcoxon sensitivity separately corrected",
+    "secondaryEffects": [
+      "paired mean and median difference",
+      "paired dz where defined",
+      "matched rank-biserial"
+    ],
+    "qualityDenominator": "Paired both-complete observations with valid metric. Native planning time uses all executed finite pairs.",
+    "deterministicLabel": "20 different paired initial-condition tests, not 20 random-algorithm repetitions",
+    "pilotFormalSeparate": true
+  },
+  "outputDirectories": [
+    "Stage2_Pilot",
+    "Stage2_Formal"
+  ],
+  "referenceOnlyMaps": [
+    "N3"
+  ],
+  "N3RequiresSeparateExtensionProtocol": true,
+  "pilotModels": [
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B13",
+    "B00"
+  ],
+  "selectionBasis": "Completed independent pilot full-process counts: B08 27/27, B03 26/27. Formal rankings were not used.",
+  "originalRegisteredComparators": [
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B13"
+  ],
+  "formalReportedModelComparisons": 30,
+  "formalReportedContinuousComparisons": 210,
+  "correctionPolicy": "Retain original conservative 90/630 model-comparison and 84/588 map-comparison Holm families after reducing execution scope; no post-selection loosening of multiplicity thresholds."
+}

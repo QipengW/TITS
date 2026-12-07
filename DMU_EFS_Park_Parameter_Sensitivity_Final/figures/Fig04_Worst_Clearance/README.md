@@ -1,0 +1,3 @@
+Copy this entire folder anywhere, open MATLAB R2023b, then run plot_Fig04_Worst_Clearance. No original planner or workspace is required. Input MAT and CSV contain genuine completed records only. Empty entries remain NaN; no simulated/interpolated observations. Native FIG, vector PDF and 600 DPI PNG are exported.
+
+Paired one-at-a-time sensitivity of DMU-EFS-Park: worst certified clearance (m). Each width uses three seeds; error bars denote sample standard deviation when at least two eligible values exist. The vertical line marks the default. The minimum covers all available planning and tracking certificates, including failed attempts; it is not a sample mean. The horizontal line is 0.15 m. 

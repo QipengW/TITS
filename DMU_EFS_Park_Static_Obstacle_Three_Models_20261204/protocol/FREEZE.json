@@ -1,0 +1,664 @@
+{
+  "schema": "Stage2-Final-Prerun-20261204",
+  "Status": "FROZEN_USER_AUTHORIZED_THREE_MODEL_SCOPE",
+  "Files": [
+    {
+      "File": "analysis/audit_metrics.py",
+      "SHA256": "d5d96c1ad7d39d21a6264b05e04e003513344627359d28e77b7afefd0aced2fa"
+    },
+    {
+      "File": "analysis/collect_stage2.py",
+      "SHA256": "08b8ea15856ea2d19e6b8ff0239917b920e79aae00799f06c0b9fd878ead4593"
+    },
+    {
+      "File": "analysis/common.py",
+      "SHA256": "9476969a4025565d9ea9c43eddb73b6c4bfac7d19998115e4f58fbf0d8a0d521"
+    },
+    {
+      "File": "analysis/geometry.py",
+      "SHA256": "3517263043978a5e768f3e509971f21723f292057eaa8cfe8bfc6d18a3259192"
+    },
+    {
+      "File": "analysis/physical_checks.py",
+      "SHA256": "3963554195a1ef3674dbde82fc01df8d20e47ca7ea2a80abc45d717bb9a55ee9"
+    },
+    {
+      "File": "analysis/selftest_analysis.py",
+      "SHA256": "95fb841b20aed36618ec5cbc24fcf9bb82e08ab5c98a0e10425a4312444fb66c"
+    },
+    {
+      "File": "analysis/statistics_stage2.py",
+      "SHA256": "788213bbe615c2c2cde4f537408ef977722d10c1f4498a887dab7789b0b0c5b4"
+    },
+    {
+      "File": "build_reduced_package.py",
+      "SHA256": "4d6989c9aff1df0c26dac519ab3fcefe90a8d5b4a0b79b9067154f58d1d78e3b"
+    },
+    {
+      "File": "finalize_reduced_inputs.py",
+      "SHA256": "b016c025b25bba9a5edb0bf8813656dc0ee005297848a106c6e1881c5656be91"
+    },
+    {
+      "File": "freeze_protocol.py",
+      "SHA256": "23cff89e229f9e030ce8fbe3a66e6ad9e1794f46d9c1548603246d713fdaf0c3"
+    },
+    {
+      "File": "geometry_execution_selftest.m",
+      "SHA256": "9f744ad3d18ef3a0a905a67f2b75d0805edcff7956b4ae567dc65d8f1a3240b6"
+    },
+    {
+      "File": "launch_stage2.py",
+      "SHA256": "c096979f5019368eb611b74e0630bbec7b0579cab10394dfd3eddd7c99890a63"
+    },
+    {
+      "File": "matlab_selftest.m",
+      "SHA256": "057967edab0e42b463348f0881f6d409b3eeee285ecd55f6d3b3649bbe7db102"
+    },
+    {
+      "File": "plot_stage2_outputs.m",
+      "SHA256": "f926021d6e2a1ff56324056b2413faf644860fc650ef2e93e37d71ca35d3e5ce"
+    },
+    {
+      "File": "prepare_execution.py",
+      "SHA256": "3aed2431598c345eb31952f2b93ecc4a4419abadcec04e632e292168bed6c5e8"
+    },
+    {
+      "File": "protocol/Active_Maps.json",
+      "SHA256": "63d5271d7e8d0d3534231531d96a83067e4bb1d08c51d2e7f9d77f63cd0ee9ee"
+    },
+    {
+      "File": "protocol/Adopted_Records.json",
+      "SHA256": "6f74c38487a7c547d502c51d6c5648a4f7d7ffba92b0321ba830f0f18fdd6fb3"
+    },
+    {
+      "File": "protocol/Final_Protocol.json",
+      "SHA256": "58dc7623db6663cacb4816a06b96018cbd90e74de7044b8957dfd42e9c1505a9"
+    },
+    {
+      "File": "protocol/Formal_Matrix.csv",
+      "SHA256": "52f705848bcb63d62c1d66bb6ac0cfeacbfd78854edfc988e09dc1a8f3fb3a92"
+    },
+    {
+      "File": "protocol/Frozen_Configurations.json",
+      "SHA256": "c8eca86d9d7b87d9bb3c107281972668412ca907f6db0802a117afd1b13d4c67"
+    },
+    {
+      "File": "protocol/Paired_Initial_Poses.csv",
+      "SHA256": "b3ed258b189821eec2b16a38fda21520638b31d5979176a84449f6e20c78e6b2"
+    },
+    {
+      "File": "protocol/Pilot_Matrix.csv",
+      "SHA256": "481852dd8136ba613242bba2affc9539cfa1a29b6086709e27ceae3408182123"
+    },
+    {
+      "File": "protocol/Runtime_Source_Freeze.json",
+      "SHA256": "30ac2dccdafe6777574aa000a74713908249d0e5c37d58243215174bdb355876"
+    },
+    {
+      "File": "protocol/Selection_Pilot_QA.json",
+      "SHA256": "9ac8ce5ec080ae7c477245b0b7f3e282e68246393d6c70e1224f08175d0e7ead"
+    },
+    {
+      "File": "protocol/Source_Provenance.json",
+      "SHA256": "aafe1e490705695194f8341e1e17fb4e30013856723c124e8a8a962c9d0a0dc8"
+    },
+    {
+      "File": "run_stage2_batch.m",
+      "SHA256": "b35589804b125dc4edb0437753433e551139dd801aa3774bd68bdcdc95b38fc6"
+    },
+    {
+      "File": "runtime/comparison/baselines/B01/B01_DEFS_Park.m",
+      "SHA256": "19eef2c62857fbc070a056ca6350c62f8668405f2de95ae98a100b62e154a7c0"
+    },
+    {
+      "File": "runtime/comparison/baselines/B02/B02_LightweightOCP_GVG_IAA.m",
+      "SHA256": "21d72553dd91e9ca926d31df43cd3c09a8a489e956b154fb8beaefa8f8d17f49"
+    },
+    {
+      "File": "runtime/comparison/baselines/B03/B03_AnytimePSRO.m",
+      "SHA256": "08683cec26cf8d8c8d98d24e420f0349ff616e1e872f71288d5a7ba77e33a27b"
+    },
+    {
+      "File": "runtime/comparison/baselines/B03/B03_CertifyCandidate.m",
+      "SHA256": "99b0e94a84a2b69d85cebf71854c153bc8c772c16167799e5fea37730526c9ca"
+    },
+    {
+      "File": "runtime/comparison/baselines/B03/B03_CreateReference.m",
+      "SHA256": "5921669444bd194ca6c8eee7bd5d7f6dcaeb7663eec126a3906d70530adb2345"
+    },
+    {
+      "File": "runtime/comparison/baselines/B03/B03_GoalOutArc.m",
+      "SHA256": "3a72585f9a3221fe1059c196c7378217bc57c3cc0d026502ccc34dcc244b98b5"
+    },
+    {
+      "File": "runtime/comparison/baselines/B03/B03_RevisedPlanner.m",
+      "SHA256": "9effe3d101b4dd24d562851da19cfcc967b4b727c19916e4e3b0978863689747"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_AnalyticTerminal.m",
+      "SHA256": "6939d9551014b6416fe60dd9988f09c032e5d9175ca777de4de8e446ee8553de"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_CertifyCandidate.m",
+      "SHA256": "9139c892e3da83b6112f996225cc021f1adbb809f01c3924f546390c45555038"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_CubicInitialTrajectory.m",
+      "SHA256": "f22be6bdb60b4c323e2c65448b338f7a824e783006f953a8b7b0ed846f311521"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_HybridA_NMPC.m",
+      "SHA256": "0cd9927ae620ffdd398bc5660df32e2ba37e1a667c048b6975e0d36e093b41a4"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_NativeHybridSearch.m",
+      "SHA256": "9da8b8e0f1ae666976dee0693b7a6d191223bd6d573521d15a265b1f63eca5a7"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_NonlinearTrajectoryOCP.m",
+      "SHA256": "dad0eed657c530ce324e640f4794ac638afddd8fd6a22269b88caf8601f0efa4"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_RecedingNMPC.m",
+      "SHA256": "084243c22331971116f71e60288ee84b2231473914154f6bd14eadd2ff583b2b"
+    },
+    {
+      "File": "runtime/comparison/baselines/B04/B04_RevisedPlanner.m",
+      "SHA256": "630ade4d77a2001449c42319d250a693b1f63ae2b7eb9016a3bfbfb1fdc0f44a"
+    },
+    {
+      "File": "runtime/comparison/baselines/B05/B05_GoalOutManeuver.m",
+      "SHA256": "4638aed8e4863d354b84dd5eebc0ae51afe591eb641a02271baee0dd5a68d57f"
+    },
+    {
+      "File": "runtime/comparison/baselines/B05/B05_mCMA_Core.m",
+      "SHA256": "7b4540556c0ee3ca3d9967c465da440ceab4e733f58695ccd03e0e4f35932c2f"
+    },
+    {
+      "File": "runtime/comparison/baselines/B05/B05_mCMAES_SF.m",
+      "SHA256": "2da1e26fab1f27f742f1c3283f8be5ed13cae1745e9fe6686b5f16500f940ef5"
+    },
+    {
+      "File": "runtime/comparison/baselines/B05/B05_RevisedPlanner.m",
+      "SHA256": "037b39b78df5cfee7ded9e343f69432b373dc0158a13d3da0cea12dd1eb9ec25"
+    },
+    {
+      "File": "runtime/comparison/baselines/B06/B06_ATWS_BilevelCorridor.m",
+      "SHA256": "644e813094b93e81cc7aa4149938a69ac88d7b1568a47d2facd905a565cb9871"
+    },
+    {
+      "File": "runtime/comparison/baselines/B07/B07_GraphOptimize.m",
+      "SHA256": "a459e4f1e2c6f3fe77d646fe587c7231a8d8f6c2c269e5af6d7758d798696a9b"
+    },
+    {
+      "File": "runtime/comparison/baselines/B07/B07_ImprovedRRT.m",
+      "SHA256": "5505126431cd4230494dba090d6923cf4994705e28599120070dc48591933f37"
+    },
+    {
+      "File": "runtime/comparison/baselines/B07/B07_RevisedPlanner.m",
+      "SHA256": "896d0a4fe9e95b327a32bdd612aa7f9ee219f6080960559366953bbd5eef5e06"
+    },
+    {
+      "File": "runtime/comparison/baselines/B08/B08_CCDDE_IMCTAs.m",
+      "SHA256": "f572510105eba3bd974a92986d4b1e26e2b9dbc34332951822391e43654879f4"
+    },
+    {
+      "File": "runtime/comparison/baselines/B08/B08_RevisedPlanner.m",
+      "SHA256": "e37eba9a511cafbcb51909f292d89e5d4ac881692da53ff62f7cc683901c853a"
+    },
+    {
+      "File": "runtime/comparison/baselines/B09/B09_CertifyPath.m",
+      "SHA256": "00514900ff5c4c01329c3595a0628917e542a0528aa547bdcbd1ca1e0aead024"
+    },
+    {
+      "File": "runtime/comparison/baselines/B09/B09_MIQPBranchBound.m",
+      "SHA256": "ebe7c72cb07130a7ee908b069124622d160e50732831b46024d6cac71b4aae2c"
+    },
+    {
+      "File": "runtime/comparison/baselines/B09/B09_MirroredRSConnect.m",
+      "SHA256": "1a5c7b7dbef10796771cc10a260ad3f3f3668020e969630a288bba539fe1620b"
+    },
+    {
+      "File": "runtime/comparison/baselines/B09/B09_MirroringParkingTarget.m",
+      "SHA256": "521fa7dc9c02022c60dc5f9bbaa04621e17e5148af911f4ffe758e1a38a980e0"
+    },
+    {
+      "File": "runtime/comparison/baselines/B09/B09_RevisedPlanner.m",
+      "SHA256": "a76846ade0b4872dfc4b00fcdba766ff6390fc3d925425ad2a904f32a30faa00"
+    },
+    {
+      "File": "runtime/comparison/baselines/B10/B10_Multimodal_ArcRelax_NMPC.m",
+      "SHA256": "37f25562a5b8d4a7c4702e12e6c6edc46237f7dffa928845ddf14666a5f959d1"
+    },
+    {
+      "File": "runtime/comparison/baselines/B11/B11_BackendObjective.m",
+      "SHA256": "e62eb58abb73415d4e493ae4be642ebbcd0aedaf00ee874c905241931efb1f44"
+    },
+    {
+      "File": "runtime/comparison/baselines/B11/B11_CertifyPath.m",
+      "SHA256": "44e82e29692f847a5cd04f049d651a339d6c2bb1ace7b3ec1aba46ce99ce423d"
+    },
+    {
+      "File": "runtime/comparison/baselines/B11/B11_HermiteApproach.m",
+      "SHA256": "6223e94503ff43e21c326ab82fabbbacecae6f37098c98d6e0bf23805758ac96"
+    },
+    {
+      "File": "runtime/comparison/baselines/B11/B11_MultiResExitSearch.m",
+      "SHA256": "3729b1e2b45140cb6c5160f06a6d63e1306ecbd6ba1648a688a5b34f731a6873"
+    },
+    {
+      "File": "runtime/comparison/baselines/B11/B11_MultiResolution_KDTree_IterOpt.m",
+      "SHA256": "0f244d9bbb1f7f9d3c69d567177078d07192ea67e949ddd6c4ebcbd148a3c8db"
+    },
+    {
+      "File": "runtime/comparison/baselines/B12/B12_CertifyPath.m",
+      "SHA256": "ed5c8ac432bf6bef2b59e65a52dae069c24d4feffe468df9c5a1b717da4e009b"
+    },
+    {
+      "File": "runtime/comparison/baselines/B12/B12_CorridorPlanner.m",
+      "SHA256": "8c012f01c9f5709b9ebca03b37198b1cbb55416713970df87ecba37f1ea7e9e6"
+    },
+    {
+      "File": "runtime/comparison/baselines/B12/B12_LimitedCorridor_Clothoid.m",
+      "SHA256": "0cdd2e6b19fb00e7560f46c504fd466001ddcc177eb0eb317f502ca3a7e27ea4"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_CertifyCandidate.m",
+      "SHA256": "ad690039140f46b5deff1d97f5f3ec003f3de44f92a87edcb4f0d5243f25eb85"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_CubicManeuver.m",
+      "SHA256": "56e11c80f69f4f432cf5932eb712a2b46edb34ab18bb85879af7626c4473354e"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_GoalOutBranch.m",
+      "SHA256": "2e0eb147389331b1e510b31ca10514dc5e94ae78d50ddfd5fd3998643b445511"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_RevisedPlanner.m",
+      "SHA256": "c9c84205570137b826e05bf657996ac78d1b57163d0962a90bac68d15da627d4"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_scan_terminal.m",
+      "SHA256": "b35e404a89ed62cc474e49942ad9b2da0593b2d78174e10e7c16236e11ddd270"
+    },
+    {
+      "File": "runtime/comparison/baselines/B13/B13_TargetTree_HybridA.m",
+      "SHA256": "ad6d422f42703a6384768b2153651a41366a6b47325b8be92b1db0d148427032"
+    },
+    {
+      "File": "runtime/comparison/common/B00_ProposedDMUEFS.m",
+      "SHA256": "98dab986de27933945a9863d9d3b2e54fec4da0d8c13ff701bc0da2eeb3a2070"
+    },
+    {
+      "File": "runtime/comparison/common/CM_AdaptiveMotionPrimitiveSearch.m",
+      "SHA256": "786744b3b841cdfb299d32124424b2422b10172d3a7c465b5a1df08ad7295c8e"
+    },
+    {
+      "File": "runtime/comparison/common/CM_AuditCandidate.m",
+      "SHA256": "6fb57c0b46cb75e5fe7ce72c5d7cc5c39b530df1c338c86cb83d064d020c2a18"
+    },
+    {
+      "File": "runtime/comparison/common/CM_CarLikeRRT.m",
+      "SHA256": "68f7ca1ea5c033d63f449e6a630b54fbac197843ae852a27d86d082d8afcefc6"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ClearanceProfile.m",
+      "SHA256": "90f51703fe77bfc00775f7c1400ad85f9fde2e30b835517cd0d2730d9c2c4fa5"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ClosedRectangles.m",
+      "SHA256": "1ad1d3097218276cfbd98a6ea010aac8b460ca031b52b387e661c4fcdcc4c20a"
+    },
+    {
+      "File": "runtime/comparison/common/CM_EnsurePath4.m",
+      "SHA256": "6464c5a5f7f070ea4cb6d26d39c19570f331dd1ca118966d9b3aa88366b88bbb"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ExplicitSteeringStops.m",
+      "SHA256": "3e54086c6c440e4c305391d573f29fb085b4160bc7b9a899b229215576dbb132"
+    },
+    {
+      "File": "runtime/comparison/common/CM_FinalizeResult.m",
+      "SHA256": "7a4a0d8db006924c2d35e69b40bfa8958c12b5cc9a44893001ad1ec02151f1f4"
+    },
+    {
+      "File": "runtime/comparison/common/CM_GridAStar.m",
+      "SHA256": "8107836077e30229c9e88742f5cb5056aa1f8ccba5569408643f0f80525ed1fc"
+    },
+    {
+      "File": "runtime/comparison/common/CM_HermiteParkingPath.m",
+      "SHA256": "cc965d61b29b3a71ab182fb12e88b4882582e333210581efc58d7a7daf052432"
+    },
+    {
+      "File": "runtime/comparison/common/CM_NMPCRefine.m",
+      "SHA256": "339252f2f89bee769502bcbe61851c157519de4ae19c2d18b96578fe5b0309fa"
+    },
+    {
+      "File": "runtime/comparison/common/CM_PathHeading.m",
+      "SHA256": "9a95af012e1a80c7b3a4a895f5ec7840570b572e221a62593603e7659a7dc2fa"
+    },
+    {
+      "File": "runtime/comparison/common/CM_PathObjective.m",
+      "SHA256": "48dec6687df8f9c2958cbca4b05fc2866e0f5aefe9370e28bd8be88404399d89"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ProjectedSmooth.m",
+      "SHA256": "5aefcb8ca2cdfd0585f2c96129d9e5993025162c6340f3426859bf8f049d8f30"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ResamplePath.m",
+      "SHA256": "3461064ff0f36112bb4d9c311d939663528a7d65f6cc4a04b366e313240e807c"
+    },
+    {
+      "File": "runtime/comparison/common/CM_Seed.m",
+      "SHA256": "54b411616c62b0b1393c2085990daba218c9a8288c67be2147931f46d636671c"
+    },
+    {
+      "File": "runtime/comparison/common/CM_ShortcutPath.m",
+      "SHA256": "d29f6937be909cc14192ff6caf4fd7a4e2b21f706d82910a7027c7640fa16fcb"
+    },
+    {
+      "File": "runtime/comparison/common/RP_BatchedClearance.m",
+      "SHA256": "7f84bd4546ecad5fbacc115e9649d8177c4a3388486399776eef37ef7b6bcab4"
+    },
+    {
+      "File": "runtime/comparison/common/RP_ControlDecode.m",
+      "SHA256": "b0ba94cd19d54d42f2550d369ee422ff4aec091f955b46b70457e4ec3596e575"
+    },
+    {
+      "File": "runtime/comparison/common/RP_ControlFitness.m",
+      "SHA256": "90c533f4ff8420ccd671d825178feff74f381ce535fde972d36dbcfbd54fd13d"
+    },
+    {
+      "File": "runtime/comparison/common/RP_ControlTemplate.m",
+      "SHA256": "2c92e10206da511a997e4bf8d66c5e2a9bb3649159adaa2bc92f1bdcedc5e8ba"
+    },
+    {
+      "File": "runtime/comparison/common/RP_DubinsReference.m",
+      "SHA256": "5126b7566be846a3951824daf87d1f32be87399741cfd8e85c59c80352ff048b"
+    },
+    {
+      "File": "runtime/comparison/common/RP_Lattice.m",
+      "SHA256": "74a599d0357353a959cf3db8c353d87e447d1289b451501f1abdd19c979dcc28"
+    },
+    {
+      "File": "runtime/comparison/common/RP_Reference.m",
+      "SHA256": "143c99914dd7f4b6a9a88e6cd57f2ac93286c63ecbec45fe9755134176139a3e"
+    },
+    {
+      "File": "runtime/comparison/common/RP_RRT.m",
+      "SHA256": "01e5800fe222828197316d041af1650888fc90432be7bcfbfcc973134bbc1c8d"
+    },
+    {
+      "File": "runtime/comparison/common/RP_RSConnect.m",
+      "SHA256": "d5842b0ee4a6bcceb3515ed4d9327f8564831cf8cc0ed3558176a309c657fed4"
+    },
+    {
+      "File": "runtime/comparison/common/RP_SupportPlanes.m",
+      "SHA256": "000a4d6b23ee98c9269b10b354a14a272ad6261805e25a3eecbcedad7dee09f0"
+    },
+    {
+      "File": "runtime/comparison/comparison_registry.m",
+      "SHA256": "a2364948841d91f13aa23189c113672fd0240c7420c125023fcc920ea72caa0d"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/BuildDifferenceMatrix.m",
+      "SHA256": "ae19f5a9aae2648728977ea62222c2056c40169f145581dc66395ec996673d9d"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/ComputePathMetrics.m",
+      "SHA256": "a74a4842f9515f8d384884f4681e9ee6cc60909fcd5750ede828c4051d19de58"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/ComputeVehicleClearance.m",
+      "SHA256": "c518409b72892845c03abcc54faef3d389ea9cb02b8c71e961cfa2aa23b7523d"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/CreateParkingScenario.m",
+      "SHA256": "0a812dd6511b3cc65f0d9625810c97733e2d997791667eb8d8bcefb466e0cef2"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/CurvatureRateLimiter.m",
+      "SHA256": "48f8816be09f7912bcb2981c89b642523d02560b6b888edc0332e40f5b44be82"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/EFS_InitParkingRules.m",
+      "SHA256": "551c340ffa7fc68cbe032f5ff80f6d72f7b2bafc7b07187a57cbd43e8b9834e4"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/EFS_PredictParkingParams.m",
+      "SHA256": "dbb0af480206d5a7d2501ff43d55d1fa9b85cdcef0d5370f66f36a6700072f7f"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/EFS_RuleActivation.m",
+      "SHA256": "86db7263ed61463ed90b29f38b26f0466e903d453eb725b5f6158dba2330ee48"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/EFS_UpdateParkingRules.m",
+      "SHA256": "80ded2177714fb916182e06bedb5360d0e5da92862b3dd4a4e0ce7b6050bcd8f"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/ExtractParkingRiskFeatures.m",
+      "SHA256": "7431cd2d02d5fd735bf5c123cf01f932a134269d083c3641ec8644d3f405b654"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/InitParkingConfig.m",
+      "SHA256": "fe8b3bbfca36e37f5c96f983a11e3663e754538ab082ecf76c7c504962be6ee9"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/JerkLimitedVelocityProfile.m",
+      "SHA256": "3a72ecd5c0649589dfbbc862b3c65c30301a3b3fc5ffa5c8aa73212177cabb34"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/main_DMU_EFS_Park.m",
+      "SHA256": "58a710ad2eebbedd98a0c962f1fa3ef7049a0a2b7b445fed7c5219d2d1599176"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/NormalizeRiskFeatures.m",
+      "SHA256": "86362ad691a0e0fd15f84f5e35aa0f850adcbafb1cf37bcfd4ff8d8faf077a76"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/PlotParkingResult.m",
+      "SHA256": "3b8161e963c438ce027cff83db2006ac82d2b9b67099b94a75c3ba14cdb3bb54"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/PointSegmentDistance.m",
+      "SHA256": "1f014d51697d1ac8bdca27e03d8eab3255feaf1a223e888448d5262f2fedfd1b"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/PSO_ReverseParkingInference.m",
+      "SHA256": "3b2ff6f548b27555acb51e5103d595363a161858fcf2736f72d567f8b630d79e"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/ReconstructPath.m",
+      "SHA256": "ccf6c235f719808e76a3a0295bfff577e0de0d3cb79572dceeec8f2f4635a5b0"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/RiskAwareHybridAStar.m",
+      "SHA256": "231037faaf0284d45cffa52f2ce0abb978aaca15d5ddc45d7a937f45b4f4f56e"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/RunOneScenario_DMU_EFS_Park.m",
+      "SHA256": "91be6a1c5e86e5edb78d23eb714e95b33ca3aa6b2d7d8eeab99097b257c5018d"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/SegmentsIntersect.m",
+      "SHA256": "38d5ddfb3a8b07970ca9ebe7b5af7f97fb7f16c5cff353365eaaafaa462be0e6"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/SimulateReverseParkingSegment.m",
+      "SHA256": "2e5a788d2302370210b9e6313dfb17f2b8aa69fd0563334623785badcafd5782"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/SpatialErrorGradientBuffer.m",
+      "SHA256": "03e06c84f22ee75162e9dc4154a855c8b18fc18ef478bb2b39c9def68c60de4e"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/TrajectorySmoothing_DynamicCorridorQP.m",
+      "SHA256": "082f8c3d834dbf8aaa1de8a4fda9c55a3d6b73cb6f40e3c27d41adff1feb3637"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/VehicleKinematicStep.m",
+      "SHA256": "d58948fc8d75cc9fb304585176a7f8ac9855bcd5cde3c79be5ede224f10c1938"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/VehiclePolygon.m",
+      "SHA256": "aff2d1048bcabdd5fad166de5749e3eb1bb7dae165342c37b508c38058e16028"
+    },
+    {
+      "File": "runtime/comparison/proposed_model/WrapToPiLocal.m",
+      "SHA256": "d0143a05445ed2dc8fe66f736e5c3a620b9c8c7cf9b20752244e40aa97f785b0"
+    },
+    {
+      "File": "runtime/comparison/setup_paths.m",
+      "SHA256": "0c5fde7c5fabc883402c99bf0a0ee1508dfa96f2bcb524b35cbe00acda5f4ac0"
+    },
+    {
+      "File": "runtime/main_model/+dmu/clearance.m",
+      "SHA256": "77e354931db65dabdd3a1eb6f5571359227408c00967ab05c77dff69634b21b8"
+    },
+    {
+      "File": "runtime/main_model/+dmu/config.m",
+      "SHA256": "c6ded24510d6c4b8e9434b1cbe8123dcad0fb81140f16106056c2d1882e61df5"
+    },
+    {
+      "File": "runtime/main_model/+dmu/connector.m",
+      "SHA256": "1dc461fe3fce3e0680e870a73faf6eb1bd3af49c88e6ac18c21b1eca842c4d9e"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsActivation.m",
+      "SHA256": "06e6efc81f98e3a22180ce6aa94e0195ec18e12a29f61dc08ff47c8832c03279"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsInit.m",
+      "SHA256": "a6a42ff9571956599de6ccab7709b8e67ecfbe4c52604ff897d78342b393610a"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsOptions.m",
+      "SHA256": "dcba2b62aac6cd1e870b373d01e101493c80d9a08f2d3901ccbc765110d32c68"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsParameterPolicy.m",
+      "SHA256": "e344d3aefb7567c71bb4519455e0110d1b1f024eb3ee51d65804057631bbd6ae"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsPredict.m",
+      "SHA256": "4d11f0da8081d65fc7c1bc6fb2d982fd4d4397ce62da27d5b1c4ef01773297cc"
+    },
+    {
+      "File": "runtime/main_model/+dmu/efsUpdate.m",
+      "SHA256": "ac78cdecc778ca223ffd810621cc4d81d10103bea966aa7230d557a58f986e34"
+    },
+    {
+      "File": "runtime/main_model/+dmu/join.m",
+      "SHA256": "d05bb77bdb9e2fd55976c9053526877e900e5298989e07e626300f38b38d0764"
+    },
+    {
+      "File": "runtime/main_model/+dmu/metrics.m",
+      "SHA256": "a1c983299e59a6fa25cf92074b8f2fb884e705e657e5b5260b2dfb8e8038e19f"
+    },
+    {
+      "File": "runtime/main_model/+dmu/nmpcTrack.m",
+      "SHA256": "6b6941cd6dd39054aa41ffd2d0978b06982adc31067cc700c9b30a1255957b69"
+    },
+    {
+      "File": "runtime/main_model/+dmu/plan.m",
+      "SHA256": "8e359a3d74514ba2bacec0f5844c188d444e818d36f4027f321c358e71b9db7e"
+    },
+    {
+      "File": "runtime/main_model/+dmu/plotResult.m",
+      "SHA256": "c66bbef94d5bc3a3d790bc5e05be8c9f97dee95b19a7a7c30e136a2a113a57f3"
+    },
+    {
+      "File": "runtime/main_model/+dmu/reversePath.m",
+      "SHA256": "e6340dd251dea78fe448bdf78720a2f5834eaec580bc8c9de7dbaf847b7f5a95"
+    },
+    {
+      "File": "runtime/main_model/+dmu/riskFeatures.m",
+      "SHA256": "9d62d664eea94b97ddec9359a681d44a4402e90b3d0a87c5fb88b8316d826940"
+    },
+    {
+      "File": "runtime/main_model/+dmu/riskTransport.m",
+      "SHA256": "4902183054b46764eb29a18496daba28a9f8a84cca4ac5fe4fc05bcca7b2a775"
+    },
+    {
+      "File": "runtime/main_model/+dmu/rollout.m",
+      "SHA256": "ea17745bbb2807860b37cba70f645f15050cb9c5dcd7c7700d4e705596d6837d"
+    },
+    {
+      "File": "runtime/main_model/+dmu/run.m",
+      "SHA256": "dd058508c609013c717fe8bb844288a1215f50e577e531eb1d206377aa366e23"
+    },
+    {
+      "File": "runtime/main_model/+dmu/scenario.m",
+      "SHA256": "53856b47842c75766e43adc372585a7439d77740a5646015760ef13e90aba2d2"
+    },
+    {
+      "File": "runtime/main_model/+dmu/search.m",
+      "SHA256": "5bf6fdf538e4a6b5a8b1eff217b4bc38a799687b237143a609913adabbc72118"
+    },
+    {
+      "File": "runtime/main_model/+dmu/smooth.m",
+      "SHA256": "d771e34596ffcdaf11020a40eaceca344cc80f2e891830eb70e8beeda89b9bb9"
+    },
+    {
+      "File": "runtime/main_model/+dmu/supervise.m",
+      "SHA256": "712a51d5857a0b31bca1596b5868aeff31c0cda0b1350d2d8f5f903d2a765a0f"
+    },
+    {
+      "File": "runtime/main_model/+dmu/terminal.m",
+      "SHA256": "be29586c0cfa8bee2ef02c677b68f7c8dddbf0bf213db947a22a9012c84d7de4"
+    },
+    {
+      "File": "runtime/main_model/+dmu/timeScale.m",
+      "SHA256": "890539ea48dfb307babb0b942297277757f6e53e1d96e375c1abe0c2d6bd2d88"
+    },
+    {
+      "File": "runtime/main_model/+dmu/track.m",
+      "SHA256": "e4dcec013207367012d63d3b7977415a6e3f40baa77c951ec7a1696270cf5bf7"
+    },
+    {
+      "File": "runtime/main_model/+dmu/validate.m",
+      "SHA256": "d1ffa87b84a455d3ddf8c718c025e20fda5c6a994e355fcb4f3d34dcbdd6532c"
+    },
+    {
+      "File": "runtime/main_model/+dmu/vehiclePolygon.m",
+      "SHA256": "f889757178b1fac88896c9e7645dfc3a26938a740b079f6d33e0e276d44d2ced"
+    },
+    {
+      "File": "runtime/main_model/+dmu/wrap.m",
+      "SHA256": "0f354e110bfb2c0954b56c24ea52d7c03e9a0d2f50037acfe73b4e82f97a4acf"
+    },
+    {
+      "File": "runtime/main_model/main_DMU_EFS_Park.m",
+      "SHA256": "26b0d03d1c0ba7d27f3fe8fc0549b7d9a5e743e6aff15e11bd3b9be9513eb42d"
+    },
+    {
+      "File": "stage2_preflight.m",
+      "SHA256": "3ba99d74b6173ed958dbadecfb833d6ff3e783c66f9cd4c67420761ce9113ffc"
+    },
+    {
+      "File": "stage2_sha256.m",
+      "SHA256": "6d81fcb8d727456e5c1695be7cd3398cc5366139514daa8c0ebe878858e3b504"
+    },
+    {
+      "File": "stage2_task_input.m",
+      "SHA256": "1644c059342d6d9fd3de01940d87cc880f8e45809646e772980d945dc17908c8"
+    },
+    {
+      "File": "validate_adopted_cases.m",
+      "SHA256": "4b10e8553447a910c8f0a41614070664265a8035998e545684037a8330c16d70"
+    }
+  ],
+  "activeMaps": [
+    "S0",
+    "S1",
+    "S2",
+    "N1",
+    "N2"
+  ],
+  "pilotTasks": 189,
+  "formalTasks": 900,
+  "N3Enabled": false
+}

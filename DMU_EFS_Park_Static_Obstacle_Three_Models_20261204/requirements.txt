@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+Pillow
+pypdf
+# MATLAB R2023b. Preflight checks fmincon/quadprog and Navigation Toolbox functions.

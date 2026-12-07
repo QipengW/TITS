@@ -1,0 +1,51 @@
+﻿Field,Unit,EligiblePopulation,Missing
+PlanningTime_s,s,all,Blank/NaN; never replaced by zero
+CompleteTime_s,s,all,Blank/NaN; never replaced by zero
+FrontendTime_s,s,all,Blank/NaN; never replaced by zero
+BackendTime_s,s,all,Blank/NaN; never replaced by zero
+PipelineCompute_s,s,all,Blank/NaN; never replaced by zero
+NativeDuration_s,s,NativeTimePassed,Blank/NaN; never replaced by zero
+NativeRMSLateral_m,m,NativeTrackingAttempted,Blank/NaN; never replaced by zero
+NativeTrackLower_m,m,NativeTrackingAttempted,Blank/NaN; never replaced by zero
+ExpandedNodes,nodes,all,Blank/NaN; never replaced by zero
+PSOEvaluations,coarse fitness calls,all,Blank/NaN; never replaced by zero
+StrictPSOEvaluations,strict fitness calls,all,Blank/NaN; never replaced by zero
+ObjectiveEvaluations,"PSO fitness calls, coarse + strict; excludes QP internal work",all,Blank/NaN; never replaced by zero
+Length_m,m,Spatial,Blank/NaN; never replaced by zero
+Gears,count,Spatial,Blank/NaN; never replaced by zero
+SteeringStops,count,Spatial,Blank/NaN; never replaced by zero
+SampledClearance_m,m,candidate,Blank/NaN; never replaced by zero
+ActualSampledClearance_m,m,TrackingAttempted,Blank/NaN; never replaced by zero
+PlanLower_m,m,candidate,Blank/NaN; never replaced by zero
+TrackLower_m,m,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxCurvature_1pm,1/m,candidate,Blank/NaN; never replaced by zero
+MaxRate_1pm2,1/m2,candidate,Blank/NaN; never replaced by zero
+Duration_s,s,TimePassed,Blank/NaN; never replaced by zero
+RMSLateral_m,m,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxLateral_m,m,TrackingAttempted,Blank/NaN; never replaced by zero
+TerminalPosition_m,m,TrackingAttempted,Blank/NaN; never replaced by zero
+TerminalHeading_rad,rad,TrackingAttempted,Blank/NaN; never replaced by zero
+RulesBefore,count,all,Blank/NaN; never replaced by zero
+RulesAfter,count,all,Blank/NaN; never replaced by zero
+Created,count,EFSUpdated,Blank/NaN; never replaced by zero
+Merged,count,EFSUpdated,Blank/NaN; never replaced by zero
+Pruned,count,EFSUpdated,Blank/NaN; never replaced by zero
+BestMembership,1,EFSUpdated,Blank/NaN; never replaced by zero
+MeanDensity,1,EFSUpdated,Blank/NaN; never replaced by zero
+Novelty,1,EFSUpdated,Blank/NaN; never replaced by zero
+MeanUtilityBefore,1,all,Blank/NaN; never replaced by zero
+MeanUtilityAfter,1,all,Blank/NaN; never replaced by zero
+MeanActivationAfter,1,all,Blank/NaN; never replaced by zero
+ParameterChangeNorm,1,all,Blank/NaN; never replaced by zero
+TrackMaxCurvature_1pm,1/m,TrackingAttempted,Blank/NaN; never replaced by zero
+TrackMaxRate_1pm2,1/m2,TrackingAttempted,Blank/NaN; never replaced by zero
+PhysicalViolationCount,criterion types,candidate,Blank/NaN; never replaced by zero
+TrackMaxRate_1pm2_RawExcess,1/m2,TrackingAttempted,Blank/NaN; never replaced by zero
+TrackMaxCurvature_1pm_RawExcess,1/m,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxSpeed_mps_RawExcess,m/s,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxAccel_mps2_RawExcess,m/s2,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxJerk_mps3_RawExcess,m/s3,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxSteer_rad_RawExcess,rad,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxSteerRate_radps_RawExcess,rad/s,TrackingAttempted,Blank/NaN; never replaced by zero
+MaxRate_1pm2_RawExcess,1/m2,candidate,Blank/NaN; never replaced by zero
+MaxCurvature_1pm_RawExcess,1/m,candidate,Blank/NaN; never replaced by zero

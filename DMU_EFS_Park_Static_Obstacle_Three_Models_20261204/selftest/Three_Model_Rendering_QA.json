@@ -1,0 +1,17 @@
+{
+  "Passed": true,
+  "ActualPartialRecords": 47,
+  "FinalExpectedRecords": 900,
+  "FigureClasses": 3,
+  "RenderedVersions": 5,
+  "EditableFIGReopened": true,
+  "VectorPDFVerified": true,
+  "PNG600DPIVerified": true,
+  "PlannerCalls": 0,
+  "OnlyModels": [
+    "B03",
+    "B08",
+    "B00"
+  ],
+  "Scope": "Renderer check only, not final experiment conclusions"
+}

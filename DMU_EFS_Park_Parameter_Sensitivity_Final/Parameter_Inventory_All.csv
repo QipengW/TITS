@@ -1,0 +1,98 @@
+﻿Section,Variable,EffectiveDefault,DefinitionDomain,CodeOccurrences,Selected,TestValues,UseBoundary
+cfg,version,"""2026.10.06""",Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:3,,,Fixed; not varied in this design
+cfg,seed,2,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:3; run.m:12; run.m:13,,,Fixed; not varied in this design
+cfg,vehicle.wheelbase,2.5,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:4; config.m:8; metrics.m:79; nmpcTrack.m:29; nmpcTrack.m:178; nmpcTrack.m:225; nmpcTrack.m:242; plotResult.m:26; terminal.m:24; timeScale.m:11; timeScale.m:113; track.m:7; validate.m:24,,,Fixed; not varied in this design
+cfg,vehicle.front,3.44,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:4; config.m:6; metrics.m:28; terminal.m:24,,,Fixed; not varied in this design
+cfg,vehicle.rear,1.015,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:5; config.m:6; metrics.m:28; scenario.m:15; terminal.m:24,,,Fixed; not varied in this design
+cfg,vehicle.width,1.916,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:5; metrics.m:28; terminal.m:24,,,Fixed; not varied in this design
+cfg,vehicle.length,4.455,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:6,,,Fixed; not varied in this design
+cfg,vehicle.maxSteer,0.6108652381980153,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:7; config.m:8; nmpcTrack.m:149; nmpcTrack.m:190; nmpcTrack.m:224; nmpcTrack.m:242; timeScale.m:20; track.m:39; track.m:153; validate.m:24,,,Fixed; not varied in this design
+cfg,limits.maxCurvature,0.2800830152838839,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:8; config.m:24; efsOptions.m:4; efsParameterPolicy.m:8; efsParameterPolicy.m:10; efsParameterPolicy.m:12; run.m:43; smooth.m:168; terminal.m:143; timeScale.m:20; track.m:136; validate.m:24,,,Fixed; not varied in this design
+cfg,limits.maxCurvatureRate,0.8,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:9; efsParameterPolicy.m:8; efsParameterPolicy.m:12; efsUpdate.m:132; efsUpdate.m:135; efsUpdate.m:147; run.m:44; smooth.m:169; terminal.m:144; track.m:85; track.m:137; validate.m:25,,,Fixed; not varied in this design
+cfg,limits.maxSpeed,1,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:10; efsParameterPolicy.m:8; efsParameterPolicy.m:12; nmpcTrack.m:148; nmpcTrack.m:189; nmpcTrack.m:217; nmpcTrack.m:243; timeScale.m:12; track.m:43; track.m:60; track.m:61; track.m:151,,,Fixed; not varied in this design
+cfg,limits.maxAccel,0.6,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:10; nmpcTrack.m:45; nmpcTrack.m:148; nmpcTrack.m:215; nmpcTrack.m:216; nmpcTrack.m:247; timeScale.m:14; timeScale.m:60; timeScale.m:105; track.m:53; track.m:55; track.m:56; track.m:152,,,Fixed; not varied in this design
+cfg,limits.maxJerk,1,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:11; nmpcTrack.m:149; nmpcTrack.m:214; timeScale.m:14; timeScale.m:61; timeScale.m:106; track.m:54; track.m:152,,,Fixed; not varied in this design
+cfg,limits.maxSteerRate,0.6,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:11; nmpcTrack.m:45; nmpcTrack.m:150; nmpcTrack.m:223; nmpcTrack.m:248; timeScale.m:14; timeScale.m:62; timeScale.m:106; timeScale.m:117; track.m:40; track.m:153,,,Fixed; not varied in this design
+cfg,safe.clearance,0.15,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:12; connector.m:27; efsParameterPolicy.m:7; efsParameterPolicy.m:9; efsParameterPolicy.m:11; efsUpdate.m:131; efsUpdate.m:134; efsUpdate.m:146; metrics.m:27; nmpcTrack.m:147; run.m:24; search.m:5; search.m:57; smooth.m:151; terminal.m:25; terminal.m:155; terminal.m:168; terminal.m:190; track.m:150; validate.m:29,,,Fixed; not varied in this design
+cfg,safe.planningReserve,0.02,Fixed by comparison protocol or no explicit range assertion; not scanned here,run.m:23,,,Fixed; not varied in this design
+cfg,validation.positionTol,0.04,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:13; run.m:59; validate.m:40; validate.m:41,,,Fixed; not varied in this design
+cfg,validation.headingTol,0.017453292519943295,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:13; run.m:60; validate.m:42; validate.m:43,,,Fixed; not varied in this design
+cfg,validation.sampleStep,0.04,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:14; connector.m:15; terminal.m:118,,,Fixed; not varied in this design
+cfg,validation.kinematicTol,0.03,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:14; run.m:60; track.m:138; validate.m:38; validate.m:39,,,Fixed; not varied in this design
+cfg,search.maxNodes,16000,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:15; search.m:14; terminal.m:27,,,Fixed; not varied in this design
+cfg,search.step,0.25,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:15; search.m:21; terminal.m:25,,,Fixed; not varied in this design
+cfg,search.xyResolution,0.08,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:16; search.m:91; terminal.m:26,,,Fixed; not varied in this design
+cfg,search.thetaResolution,0.03490658503988659,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:16; search.m:92; terminal.m:26,,,Fixed; not varied in this design
+cfg,search.sampleStep,0.07,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:17; search.m:51; terminal.m:26,,,Fixed; not varied in this design
+cfg,search.analyticDistance,8,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:17; search.m:39,,,Fixed; not varied in this design
+cfg,search.heuristicWeight,1.15,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:18; search.m:22; terminal.m:27,,,Fixed; not varied in this design
+cfg,search.riskWeight,2,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:18,,,Fixed; not varied in this design
+cfg,search.reversePenalty,1.1,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:19; search.m:60,,,Fixed; not varied in this design
+cfg,search.gearPenalty,2,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:19; search.m:22; terminal.m:27,,,Fixed; not varied in this design
+cfg,search.maxSeconds,48,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:20; search.m:25,,,Fixed; not varied in this design
+cfg,search.cacheEnabled,false,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:21; terminal.m:20,,,Fixed; not varied in this design
+cfg,pso.numParticles,12,"Rounded and max(1,...); tested integers >=6",config.m:22; terminal.m:82,particles,"[6, 9, 12, 15, 18]",12 includes permanent identity particle; actual coarse evaluations per call 1+(N_p-1)I
+cfg,pso.maxIter,8,"Rounded and max(1,...); tested integers >=4",config.m:22; terminal.m:82,iterations,"[4, 6, 8, 10, 12]",Maximum iterations; particle 1 is retained
+cfg,pso.inertia,0.65,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:23; terminal.m:100,,,Fixed; not varied in this design
+cfg,pso.cognitive,1.4,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:23; terminal.m:100,,,Fixed; not varied in this design
+cfg,pso.social,1.4,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:23; terminal.m:101,,,Fixed; not varied in this design
+cfg,pso.bounds,"[[2.7, 4.8], [3.570370016855286, 5.2], [0, 1]]",Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:24,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,pso.sampleStep,0.09,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:25,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,efs.temperature,0.8,Positive finite scalar (asserted),config.m:26,temperature,"[0.4, 0.6, 0.8, 1, 1.2]",sigmoid(logit(polarized risk)/T_r); overrides efsOptions 1.2
+cfg,efs.membershipNew,0.18,"Intended membership threshold [0,1]; not separately asserted",config.m:26,,,Resolved through efsOptions dynamic override; inspect effective option consumer
+cfg,efs.noveltyNew,0.55,"Intended novelty threshold [0,1]; not separately asserted",config.m:27,novelty,"[0.275, 0.4125, 0.55, 0.6875, 0.825]",Creation requires low membership AND novelty > threshold; cfg overrides .48
+cfg,efs.maxRules,16,Integer >=1 (asserted),config.m:27,rules,"[8, 12, 16, 20, 24]",Positive integer growth budget; no effect if observed rule count never reaches cap
+cfg,supervisor.gain,0.6,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:28; efsOptions.m:36,supervisor,"[0.3, 0.45, 0.6, 0.75, 0.9]",Scales directional correction without changing physical acceptance
+cfg,qp.maxTrials,3,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:29; smooth.m:104,,,Fixed; not varied in this design
+cfg,qp.dynamicCorridor,true,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:29; smooth.m:106,,,Fixed; not varied in this design
+cfg,qp.fixedWidth,0.12,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:29; smooth.m:158,,,Fixed; not varied in this design
+cfg,qp.maxPoints,100,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:30,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,qp.minWidth,0.015,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:30,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,qp.maxWidth,0.25,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:30,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,time.dt,0.05,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:31; timeScale.m:11; timeScale.m:113,,,Fixed; not varied in this design
+cfg,tracking.dt,0.05,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:32; nmpcTrack.m:5; nmpcTrack.m:21; track.m:7,,,Fixed; not varied in this design
+cfg,tracking.lookahead,0.7,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:32,,,"Defined legacy/configuration field; no effective use established in full path, do not treat as validated sensitivity target"
+cfg,tracking.maxTimeFactor,2,Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:33; nmpcTrack.m:39; track.m:8,,,Fixed; not varied in this design
+cfg,tracking.enforceSpatialRate,true,Fixed by comparison protocol or no explicit range assertion; not scanned here,track.m:44; track.m:156,,,Fixed; not varied in this design
+cfg,tracking.initialError,"[0.015, -0.015, 0.005235987755982988]",Fixed by comparison protocol or no explicit range assertion; not scanned here,nmpcTrack.m:35; track.m:13,,,Fixed; not varied in this design
+cfg,outputDir,"""D:\\Desktop\\\u81ea\u52a8\u6cca\u8f66\u8bba\u6587\\DMU_EFS_Park_Parameter_Sensitivity_Final\\main_model\\results""",Fixed by comparison protocol or no explicit range assertion; not scanned here,config.m:34,,,Fixed; not varied in this design
+efsOptions,featureMin,"[0, 0, 0, 0, 0, 0, 3.5, 0]",Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:3; efsOptions.m:39; efsOptions.m:43; riskTransport.m:8,,,Fixed; not varied in this design
+efsOptions,featureMax,"[1.5, 2.5, 0.2800830152838839, 1.2, 6, 2.5, 6.5, 12000]",Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:4; efsOptions.m:39; efsOptions.m:43; riskFeatures.m:7; riskFeatures.m:16; riskFeatures.m:17; riskTransport.m:8,,,Fixed; not varied in this design
+efsOptions,riskReverse,"[true, true, false, false, false, false, true, false]",Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:5; efsOptions.m:43; riskTransport.m:11,,,Fixed; not varied in this design
+efsOptions,temperature,0.8,Positive finite scalar (asserted),efsOptions.m:6; efsOptions.m:41; riskTransport.m:20; riskTransport.m:24,,,Fixed; not varied in this design
+efsOptions,logitClip,0.0001,Mathematically 0<clip<0.5 for finite logit; not separately asserted,efsOptions.m:7; riskTransport.m:18,,,Fixed; not varied in this design
+efsOptions,covariance,0.12,Positive density scale and covariance initialization; not separately asserted,efsActivation.m:13; efsActivation.m:16; efsInit.m:6; efsOptions.m:8; efsUpdate.m:48,,,Fixed; not varied in this design
+efsOptions,covarianceFloor,0.008,Positive-definite regularization; not separately asserted,efsActivation.m:9; efsActivation.m:18; efsOptions.m:9; efsUpdate.m:59,,,Fixed; not varied in this design
+efsOptions,learningRate,0.12,"Convex update intended in [0,1]; not separately asserted",efsOptions.m:10; efsUpdate.m:56,,,Fixed; not varied in this design
+efsOptions,membershipNew,0.18,"Intended membership threshold [0,1]; not separately asserted",efsOptions.m:11; efsUpdate.m:39; efsUpdate.m:42,,,Fixed; not varied in this design
+efsOptions,noveltyNew,0.55,"Intended novelty threshold [0,1]; not separately asserted",efsOptions.m:12; efsUpdate.m:39; efsUpdate.m:44,,,Fixed; not varied in this design
+efsOptions,maxRules,16,Integer >=1 (asserted),efsOptions.m:13; efsOptions.m:45; efsUpdate.m:40; efsUpdate.m:42; efsUpdate.m:44,,,Fixed; not varied in this design
+efsOptions,mergeDistance,0.32,Nonnegative center-distance threshold; not separately asserted,efsOptions.m:14; efsUpdate.m:80,,,Fixed; not varied in this design
+efsOptions,mergeOutputDistance,0.12,Nonnegative normalized-output-distance threshold; not separately asserted,efsOptions.m:15; efsUpdate.m:80,,,Fixed; not varied in this design
+efsOptions,pruneActivation,0.012,"Activation threshold [0,1] by definition; not separately asserted",efsOptions.m:16; efsUpdate.m:107; efsUpdate.m:124; efsUpdate.m:125,,,Fixed; not varied in this design
+efsOptions,pruneUtility,0.05,"Utility score threshold, scores clipped [-2,2]; not separately asserted",efsOptions.m:17; efsUpdate.m:110,,,Fixed; not varied in this design
+efsOptions,preserveUtility,0.22,"Utility score threshold, scores clipped [-2,2]; not separately asserted",efsOptions.m:18; efsUpdate.m:109; efsUpdate.m:125,,,Fixed; not varied in this design
+efsOptions,minPruneAge,12,Nonnegative age in updates; no explicit assertion,efsOptions.m:19; efsUpdate.m:106,,,Fixed; not varied in this design
+efsOptions,utilityRate,0.15,"Convex update intended in [0,1]; not separately asserted",efsOptions.m:20; efsUpdate.m:65,,,Fixed; not varied in this design
+efsOptions,utilityWeight,0.5,Finite utility exponent coefficient; no explicit source bound,efsOptions.m:21; efsPredict.m:21,,,Fixed; not varied in this design
+efsOptions,activationDecay,0.97,"EMA factor intended in [0,1]; not separately asserted",efsOptions.m:22; efsUpdate.m:34; efsUpdate.m:35; efsUpdate.m:49,,,Fixed; not varied in this design
+efsOptions,directionProbe,0.06,Positive (asserted),efsOptions.m:23; efsOptions.m:47; supervise.m:46,,,Fixed; not varied in this design
+efsOptions,directionGain,0.6,Finite >=0 (asserted); supervisor.gain takes precedence,efsOptions.m:24; efsOptions.m:36; efsOptions.m:47; supervise.m:61,,,Fixed; not varied in this design
+efsOptions,riskDistance,0.8,Positive finite scalar (asserted),efsOptions.m:25; efsOptions.m:38; efsOptions.m:49; supervise.m:20; supervise.m:38,,,Fixed; not varied in this design
+efsOptions,lambdaRisk,1,Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:26; efsOptions.m:51; supervise.m:62,,,Fixed; not varied in this design
+efsOptions,lambdaMargin,0.08,Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:27; efsOptions.m:51; supervise.m:62,,,Fixed; not varied in this design
+efsOptions,lambdaLateral,0.05,Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:28; efsOptions.m:51; supervise.m:63,,,Fixed; not varied in this design
+efsOptions,lambdaEta,0.3,Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:29; efsOptions.m:51; supervise.m:63,,,Fixed; not varied in this design
+efsOptions,lambdaVelocity,0.25,Fixed by comparison protocol or no explicit range assertion; not scanned here,efsOptions.m:30; efsOptions.m:51; supervise.m:63,,,Fixed; not varied in this design
+qpSolver,ConstraintTolerance,1e-08,Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,Display,"""off""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,FunctionTolerance,"""default dependent on problem""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,HessianMultiplyFcn,[],Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,MaxIterations,200,Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,OptimalityTolerance,1e-08,Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,StepTolerance,1e-12,Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,SubproblemAlgorithm,"""cg""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,TypicalX,"""ones(numberOfVariables,1)""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,LinearSolver,"""auto""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,ObjectiveLimit,-1e+20,Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design
+qpSolver,Algorithm,"""interior-point-convex""",Fixed by comparison protocol or no explicit range assertion; not scanned here,smooth.m:113; smooth.m:114,,,Fixed; not varied in this design

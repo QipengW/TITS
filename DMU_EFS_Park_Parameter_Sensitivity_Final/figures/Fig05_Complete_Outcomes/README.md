@@ -1,0 +1,3 @@
+Copy this entire folder anywhere, open MATLAB R2023b, then run plot_Fig05_Complete_Outcomes. No original planner or workspace is required. Input MAT and CSV contain genuine completed records only. Empty entries remain NaN; no simulated/interpolated observations. Native FIG, vector PDF and 600 DPI PNG are exported.
+
+Complete-process passes / actual completed tasks for the paired single-task OAT pilot; grey denotes unavailable settings. 

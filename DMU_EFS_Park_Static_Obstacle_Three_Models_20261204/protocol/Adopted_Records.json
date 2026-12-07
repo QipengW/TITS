@@ -1,0 +1,3424 @@
+[
+  {
+    "Folder": "Stage2_Formal/runs/N1/B00/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "e1e86d4c26c52badc1c991e2ead2750b8058dae67edc0823df0df3faa0ec5114",
+        "Bytes": 61538
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "e1e86d4c26c52badc1c991e2ead2750b8058dae67edc0823df0df3faa0ec5114",
+        "Bytes": 61538
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "d4647e874b93a2f354cd2f9b5bd961a2ce24ae99d42a17976068e3dff319cbf5",
+        "Bytes": 60234
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e1e86d4c26c52badc1c991e2ead2750b8058dae67edc0823df0df3faa0ec5114",
+        "Bytes": 61538
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "7c6007856d27a4339a3112bec74c914bac9e9858cc1387dc82353c471b403064",
+        "Bytes": 352050
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "374836d20a6ea6cc2e35c49d7bb09706b75c42596f13bf39b97a993c672ab56a",
+        "Bytes": 475571
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "83f0d2bac3ecc19ff482f4b0b7a8b5a6cde2c4da87bf3452d168a9e94e6bebe6",
+        "Bytes": 353202
+      },
+      {
+        "File": "record.json",
+        "SHA256": "9fc4cbf58fd4278d9969764470a356ae02c922bf14f04eec89289005b670a734",
+        "Bytes": 718
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "3de71a96a2eb329b95bb77bda4c7b8813c78f6bad976f2795c596c15d18bb985",
+        "Bytes": 1244794
+      },
+      {
+        "File": "started.json",
+        "SHA256": "d795cb7e2b84560649bc501197d27cf95d06a4d074ac938f344bef17ff975980",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B00/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "80e042c0c6a62c428a84b6ccd1b1ab4184ea4f6e84a42b2569ec4d771ebd3b21",
+        "Bytes": 61936
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "80e042c0c6a62c428a84b6ccd1b1ab4184ea4f6e84a42b2569ec4d771ebd3b21",
+        "Bytes": 61936
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "1d6bfa75161fa02b5f32d486baf61b63065af40c2d88f11a3bd0a7e9989330e2",
+        "Bytes": 60346
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "80e042c0c6a62c428a84b6ccd1b1ab4184ea4f6e84a42b2569ec4d771ebd3b21",
+        "Bytes": 61936
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "17a240121a12c7af923f906d800fe61464c81ed6b7865a38caf54469579c9ecd",
+        "Bytes": 319168
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "d5ee0ca527fd33efaced16193478e7796f29e1f72e80037d5464e323ff8deb71",
+        "Bytes": 421975
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ae40ef26838bc2b245368e3b4898576d8a16515a492fcbc54374058c6e3dba96",
+        "Bytes": 319856
+      },
+      {
+        "File": "record.json",
+        "SHA256": "5573153fa2e1bc7e1369d9205b8e254bf86852ae7a9883776adeac53d1134b4f",
+        "Bytes": 724
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "50a5d7721f4a8b0e04f30452e69e5311c5c6da721cb94e5c3ff5b4d982625a6b",
+        "Bytes": 1205100
+      },
+      {
+        "File": "started.json",
+        "SHA256": "b44e1574fb910308641e6f147b020bcef170ec599adc7c1a8da10c03ddadeb72",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B00/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "aa7e9cbf0e9aed673ebf9362e529a7eb94c1355225c0b416790bf15ea11799fa",
+        "Bytes": 355722
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "24c218f47d088966c88fe1500ab32b3d196da6a98399a533ff2f1a8b53b203ed",
+        "Bytes": 467960
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ca53b9e674519594236f934078c6d470c43e74e0721bb871ffa22143be6c8540",
+        "Bytes": 356342
+      },
+      {
+        "File": "record.json",
+        "SHA256": "bebcb8f0350e77b5a11d345a00b6b733a15476c7c858b13c2a47a7491e7139f0",
+        "Bytes": 733
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "4adcad146f4f660cb4ae276e0b71a7c6ab9943a8677cea6a54c2e0207c942c56",
+        "Bytes": 1298591
+      },
+      {
+        "File": "started.json",
+        "SHA256": "53f24d45452cfaab7775120738d02080b8f1fe724fa677e9d4e331cf9a9853e4",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B03/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "692d78e6a1f95a34f49cb684c4d7f86f10d964c2ab5035b973220256f225f53f",
+        "Bytes": 25937
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "692d78e6a1f95a34f49cb684c4d7f86f10d964c2ab5035b973220256f225f53f",
+        "Bytes": 25937
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "b03e53c0dbe09a3c170679ad8dd6cc6d9f16a4981cc3b58b7ff29946220e7dd6",
+        "Bytes": 32507
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "ae237b15c97adecda737fc92f843db9ff75f71adc60d3fe7d90275352d7176c2",
+        "Bytes": 316698
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "f720d35eccf9f5adf1e27168a4f5b27063ff0d2857a6fee0b56bca761bfc5bfd",
+        "Bytes": 456912
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "5b89b3eecd8a375a6508565391e09f5a29c032f3bf5b247df6c60c45c75efc98",
+        "Bytes": 317728
+      },
+      {
+        "File": "record.json",
+        "SHA256": "657ceb6e7904f9f443a2af6f5893d3bc38d600d4db53c1dc801ac3b6426a7d4c",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "2b879073509bd5579c1ad3269cdfbc0e3d8c3e5c9d9c911ba1e7ae2eaf3e38ff",
+        "Bytes": 677208
+      },
+      {
+        "File": "started.json",
+        "SHA256": "c79295c1a99d7fb93893cbb6184c985404b41e0ae2e3a0758b8ca4ccf3e3f2ea",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B03/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "fc565cac9772e61bf07204b5b4bdd4c0d323bc3249572c0a6e20c2381cc84c41",
+        "Bytes": 23555
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "fc565cac9772e61bf07204b5b4bdd4c0d323bc3249572c0a6e20c2381cc84c41",
+        "Bytes": 23555
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "6dc6d602ff747ad133f53b9fe1d6d11547c518ed70b11cf79b229212f82bfae2",
+        "Bytes": 27988
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "35d87860cfb6b68aff4b8e4c9295552303f92c89c8ac04aa1fb9a4ac8cae79de",
+        "Bytes": 146311
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "7aa764f407a6d5b5a25e84f39e7e6a1f0e8dc73ff06c0d0b832e45ebc98a8f75",
+        "Bytes": 212959
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "b771646f1d2a32a3434c4d13159db03b796bea67dc83e4e4a7642f6c1147705b",
+        "Bytes": 147168
+      },
+      {
+        "File": "record.json",
+        "SHA256": "1a5264f3c87d0cc090a3ad7ba564230e924b632c675d9c23c0f88114e89c94e5",
+        "Bytes": 714
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "fc473cc7adb5dcb60dcb95b95906cf270cd8df24df073bcb50593a3351d94b09",
+        "Bytes": 446189
+      },
+      {
+        "File": "started.json",
+        "SHA256": "75f6198526ae74d62dde9fda70829a67fb4511faebabbd3e199bb82c146473b7",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B03/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e2a69188ebd77494eb2280c63d1d08666088b28a7ce9b3bd0925e11173e8a26f",
+        "Bytes": 27958
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "66e2bf14f15113e75314001e4a9e252a092911bff67189a233950cf5802d7530",
+        "Bytes": 131683
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "0a780f61bb24420b327b31af61a2cecb0ae5d43b0c534ad686c30d2d5c8606f9",
+        "Bytes": 192012
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "d0a88e227e4d6fd88d39956cd134159d163455eac2af4ebc62935acd8ef248b9",
+        "Bytes": 132415
+      },
+      {
+        "File": "record.json",
+        "SHA256": "949f48e95d94b5593cd266587fc65b9e6a4f4cddc17fb7ac91ff207a38dda733",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "1f3e7e021b2b31a246d3cb71a1d35b41d8c13ce13fc16f192cbe6088ec4dc255",
+        "Bytes": 482548
+      },
+      {
+        "File": "started.json",
+        "SHA256": "0127391accc06f6146fdc1b2b03dfbaad92161bb13f341f8a6f544e4482b8961",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B08/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "692d78e6a1f95a34f49cb684c4d7f86f10d964c2ab5035b973220256f225f53f",
+        "Bytes": 25937
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "692d78e6a1f95a34f49cb684c4d7f86f10d964c2ab5035b973220256f225f53f",
+        "Bytes": 25937
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "b03e53c0dbe09a3c170679ad8dd6cc6d9f16a4981cc3b58b7ff29946220e7dd6",
+        "Bytes": 32507
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "ae237b15c97adecda737fc92f843db9ff75f71adc60d3fe7d90275352d7176c2",
+        "Bytes": 316698
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "f720d35eccf9f5adf1e27168a4f5b27063ff0d2857a6fee0b56bca761bfc5bfd",
+        "Bytes": 456912
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "5b89b3eecd8a375a6508565391e09f5a29c032f3bf5b247df6c60c45c75efc98",
+        "Bytes": 317728
+      },
+      {
+        "File": "record.json",
+        "SHA256": "f16d0b092822e2393ac5aaaf9ed3bea8a359ced1547d368946caae24aee22a55",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "21b7cfaa1fc9e7de864475ad378faa86f5afc294056bb17c7643e854624d2eb8",
+        "Bytes": 403473
+      },
+      {
+        "File": "started.json",
+        "SHA256": "29ec02547e240a922f047cb58958209d2ec92d6d24d937bbdec80a0f2de8a0ce",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B08/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c9f4604eac99bb318b387f9432d8175d15c823ab556868846b7858f35a7b5e5f",
+        "Bytes": 25651
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "c9f4604eac99bb318b387f9432d8175d15c823ab556868846b7858f35a7b5e5f",
+        "Bytes": 25651
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "fc565cac9772e61bf07204b5b4bdd4c0d323bc3249572c0a6e20c2381cc84c41",
+        "Bytes": 23555
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "4a28c349cab140bd68629099618520c8ee4a8f7ae4d8f3325207b0b91e5d7f21",
+        "Bytes": 35272
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "49d3d0b873a7257ce4eb2b46bd80587d1b7b25c1166d3c157b32e8906a064b3b",
+        "Bytes": 274717
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "e2b87e7c7347075886cceb43ffe0fe4d88ced4b77fe17a96dc09a2d2a2e12aad",
+        "Bytes": 373869
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "f746247797737b5d783a4f2509819e27e897f92ad162209c1fa268e9fc134446",
+        "Bytes": 276109
+      },
+      {
+        "File": "record.json",
+        "SHA256": "4f5fe7bff3ac47a21d5557f84f23d7d63a2a48fe2473d86ae2d782e082d7d62a",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "a6ecabd8c06ae0ebd1d2dcd27adb29e0304e7341283c62ba8527f3a635b62912",
+        "Bytes": 419842
+      },
+      {
+        "File": "started.json",
+        "SHA256": "7c4fb44efd523f9d2de27c7f70b06677f4f05afef4855adea52650ea7dc7bf5c",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N1/B08/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0793304e89efcd8f722a2fa3eb279cd1c4fe00b90e7a393aa1f4a79ac6f16aeb",
+        "Bytes": 35345
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5dac1c04d26aeef2f7b886be368fdf555d981223e67163f564ed27ec6b329b0b",
+        "Bytes": 271558
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a7ba013e54f67df7101e5de75b36726274f7b6d3dfb6b47b4cc136f2df859dd7",
+        "Bytes": 372754
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "4773f032a3546942a163e1a7a0fc04c450d537618db028134a37224763b82e6b",
+        "Bytes": 273243
+      },
+      {
+        "File": "record.json",
+        "SHA256": "053f0b6d486d09e56541e6bdad2143534dd29f6061f3eb0b34226e78d79e759b",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "01ef306e43f63ad1233ac47385a072e19b268b16c86596d1766222051b44296d",
+        "Bytes": 410547
+      },
+      {
+        "File": "started.json",
+        "SHA256": "16cdc7d314f499ee1246a70f6a41802e1ea2d3f12f81a23468161b1a1ac93b4d",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B00/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "b0272ba9ff414fc16a2b3fa78c8ab7b14dd5857c98d290318ad05b9ea857b79a",
+        "Bytes": 54433
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "b0272ba9ff414fc16a2b3fa78c8ab7b14dd5857c98d290318ad05b9ea857b79a",
+        "Bytes": 54433
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "069091f576137a05fb1647039bf3c446788d0070a91c4f7969f4173fa3c169ae",
+        "Bytes": 53113
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "b0272ba9ff414fc16a2b3fa78c8ab7b14dd5857c98d290318ad05b9ea857b79a",
+        "Bytes": 54433
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "a572a142a8deaa2b1b46d720a9d2d2331ce26faf2fbb622e94da8a6b08bf5b90",
+        "Bytes": 338393
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "5312595d8f7ecbe9c33e910e1af8ffd7e4769201f19263feeaa43aa8fd9170d0",
+        "Bytes": 461441
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "caf1a60abef000b7544e7e0d8b7304b7ea1753a81f115bddb955884184c3334e",
+        "Bytes": 339292
+      },
+      {
+        "File": "record.json",
+        "SHA256": "b352770af808afed9b1640ee517c708a180ffb6239b8bc5721670abbaf44ff07",
+        "Bytes": 733
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "88e7fef7206147e131580964896aac3275450418dc661b7bf1017e44b584d1b8",
+        "Bytes": 1145092
+      },
+      {
+        "File": "started.json",
+        "SHA256": "30968c5f1748c427ef91c8a30dde161f7577627c44c1b6f2ae9eb8eb1380dede",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B00/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "7590d9bfa69b823b53e8059a6ceb71c46382e018929b2976f2ac44d461def817",
+        "Bytes": 53259
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "7590d9bfa69b823b53e8059a6ceb71c46382e018929b2976f2ac44d461def817",
+        "Bytes": 53259
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "5885d56d9d5bb711f9e026886acf3e765f4c80e8241804c6c28874c000c311f6",
+        "Bytes": 51645
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "7590d9bfa69b823b53e8059a6ceb71c46382e018929b2976f2ac44d461def817",
+        "Bytes": 53259
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "90393615961089a3e8796e5788716045e4393c5d5ae22992eb25f5b29167676d",
+        "Bytes": 319170
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "f3a15814c5d290cfc3b8f3086bb602f994a96188d310e9eb35db0678abcc401c",
+        "Bytes": 426310
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "a38179d0c6544ab2f09cfd4439bd7c45d2e8cd04ee26804a7bdfa2db2a39950a",
+        "Bytes": 320021
+      },
+      {
+        "File": "record.json",
+        "SHA256": "6ba0039d0022fc2b6aa65b324c67e6e5379b1dd5590a2b7d7fe1f038486936e0",
+        "Bytes": 724
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "8e85a9dff3e17ed8c6f491e5b18f2c1e1a84ff52d18631c1a28c0d13d9a0c711",
+        "Bytes": 1131342
+      },
+      {
+        "File": "started.json",
+        "SHA256": "3de3e468e72d9674d1adc3bf35bca8e7f40cc977ff3fa4d83d8923e6c3e22d89",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B00/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "a95734b8b827a39b3374b6b1761d12c2d505e5af22ef5fc13f870d5f307345c1",
+        "Bytes": 58735
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "a95734b8b827a39b3374b6b1761d12c2d505e5af22ef5fc13f870d5f307345c1",
+        "Bytes": 58735
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "fedeeb50648653e76c9e1d38a6c63c42d73eba0084d0c5d9d9aeed713dd3a0b6",
+        "Bytes": 57148
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "a95734b8b827a39b3374b6b1761d12c2d505e5af22ef5fc13f870d5f307345c1",
+        "Bytes": 58735
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "36e4b50b49d7fd95f5dbe1f914a10b1e1605875c643e9a3ae47131022dad63ce",
+        "Bytes": 326127
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "537eda76e4db805edcad52a13c5e1379203eba4d39f0ad9aa95c0d137e6fda73",
+        "Bytes": 428752
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "51f7b21c47aff08ffea49d86019b16f5988a553208a8d7e88171d47ce0a35fed",
+        "Bytes": 326771
+      },
+      {
+        "File": "record.json",
+        "SHA256": "39dca85451a710ebbf097ee1b8089ab042e415bc41452289e741c66b2140a422",
+        "Bytes": 724
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "dbfd72f943ca78de93b499f59c4cf89c7f6308a161594151d4cb82e51ae5de6c",
+        "Bytes": 1215360
+      },
+      {
+        "File": "started.json",
+        "SHA256": "639c050b06ba1c09e16f19be960be8e657ebfbb779e477350197638b2b80fe91",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B03/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "8c6b589076849b2e54f71ac88f4f5bb07a2bd626ea6f17d9f317e6d97800a974",
+        "Bytes": 31611
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "53cac4a627185be30481112fbc3a51b77fdef1ab97e06350047a88ca3e084192",
+        "Bytes": 322675
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "c3496def412447dbf49d0e53222a85952bb99113755ada676a864ab4150f4855",
+        "Bytes": 470991
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "23de202fe0e362e0ced2ead36dc80e56cd88614001edcf8b71a4eb4903577938",
+        "Bytes": 323981
+      },
+      {
+        "File": "record.json",
+        "SHA256": "cbcf2504afab7e26ed5127be2a27cacdcf8e16600c05b3c4a35ecf940eaf0923",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "1bdeeaf3c3897f7c1a98224616375349699598c88efc7e29d576a6b2b3a5b741",
+        "Bytes": 718013
+      },
+      {
+        "File": "started.json",
+        "SHA256": "0bd390c5e5ba226f6e294dc9c105bf6f14c62e4eb9aff4a9e3f6cb8687f6e92b",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B03/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "5d60dd5145135ef223669b4b5b4634c04ea8d06fd50f9d43fc5bc121c221f275",
+        "Bytes": 27433
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "92344e0484f45c22d6ec757ccaa3286ead72eb0cf20e095237ff1f6bba95a842",
+        "Bytes": 138872
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "469121e86abfa8b5122684f46d03b169dd5dc4545281f7815047a4a88eea7819",
+        "Bytes": 200406
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ac977af20dc189f2c6c9e3a6da1ffcf1ebacd0c74035946d9ad4e9c9167b0060",
+        "Bytes": 139718
+      },
+      {
+        "File": "record.json",
+        "SHA256": "5171fe5e5c3e47b532388229a708ddcd53c0967891f972ad4b395c2a48321eee",
+        "Bytes": 711
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "4e2050490000fb4bbc09cda9996e3e4def072aee91ae480a0f62217819c55eb2",
+        "Bytes": 429805
+      },
+      {
+        "File": "started.json",
+        "SHA256": "945d5c969c6604edbf8b1df95151a7d02ed717f78528b04d7512d9757bd35584",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B03/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e2a69188ebd77494eb2280c63d1d08666088b28a7ce9b3bd0925e11173e8a26f",
+        "Bytes": 27958
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "66e2bf14f15113e75314001e4a9e252a092911bff67189a233950cf5802d7530",
+        "Bytes": 131683
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "0a780f61bb24420b327b31af61a2cecb0ae5d43b0c534ad686c30d2d5c8606f9",
+        "Bytes": 192012
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "d0a88e227e4d6fd88d39956cd134159d163455eac2af4ebc62935acd8ef248b9",
+        "Bytes": 132415
+      },
+      {
+        "File": "record.json",
+        "SHA256": "123cb2eecde560fd1d5c565ad0abce7d0f61027ce3b84dfa3fff3c84d679be81",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "55fda043b3322c7c83e851483ca79e684207f2ed2c4842fa661223bf2bb188cc",
+        "Bytes": 456315
+      },
+      {
+        "File": "started.json",
+        "SHA256": "13762f748d27246f446bf5f6a3daba6a8ad448e13b67167c5466b8f98e3232e9",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B08/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "8c6b589076849b2e54f71ac88f4f5bb07a2bd626ea6f17d9f317e6d97800a974",
+        "Bytes": 31611
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "53cac4a627185be30481112fbc3a51b77fdef1ab97e06350047a88ca3e084192",
+        "Bytes": 322675
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "c3496def412447dbf49d0e53222a85952bb99113755ada676a864ab4150f4855",
+        "Bytes": 470991
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "23de202fe0e362e0ced2ead36dc80e56cd88614001edcf8b71a4eb4903577938",
+        "Bytes": 323981
+      },
+      {
+        "File": "record.json",
+        "SHA256": "1d282dd90473ccda1946de91f2be226728bab1740f73b0f289d6efda12299373",
+        "Bytes": 700
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "b1ac10e8656cceab0f4ebe7aee7eeaff6054c0dea453f88158804dc9f478b3f9",
+        "Bytes": 401247
+      },
+      {
+        "File": "started.json",
+        "SHA256": "fd4889d5885151f9f109ccf04cc6879c89ab7f2dea6772b58a620901f971fe75",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B08/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "9f1650af6dc78eb0fd0a25e6d3b5c884e02c54fce8beed296dfd8b4c84d52e86",
+        "Bytes": 34033
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "b35314bdf79ba0cd0e78cb2370f792830612f7cc4482fa9c28aa79fb754046a5",
+        "Bytes": 227651
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "7a243e7ecf51224e6c19797ecb04914576ac4a7f06ba34a94259efc598ed9f65",
+        "Bytes": 306453
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "bb5c50499ccd0962a6b12b5b16cea5329b099f1223629002112a9158a2a82f63",
+        "Bytes": 228850
+      },
+      {
+        "File": "record.json",
+        "SHA256": "aa87f4c128705806a961ccffbe530096bccddc897d26ce8d01d2da9c85a37e3e",
+        "Bytes": 711
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "d9f490b10167661ee344688fb03f41cd7e4798e7320beff0928cad0cbdf79174",
+        "Bytes": 369833
+      },
+      {
+        "File": "started.json",
+        "SHA256": "5d64b2c5072098ed0810aaa3764abbf22fca9d4f2f3a65b1f3a0ce6be4794e50",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/N2/B08/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "N2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0793304e89efcd8f722a2fa3eb279cd1c4fe00b90e7a393aa1f4a79ac6f16aeb",
+        "Bytes": 35345
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5dac1c04d26aeef2f7b886be368fdf555d981223e67163f564ed27ec6b329b0b",
+        "Bytes": 271558
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a7ba013e54f67df7101e5de75b36726274f7b6d3dfb6b47b4cc136f2df859dd7",
+        "Bytes": 372754
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "4773f032a3546942a163e1a7a0fc04c450d537618db028134a37224763b82e6b",
+        "Bytes": 273243
+      },
+      {
+        "File": "record.json",
+        "SHA256": "9cd3be3023a9906e7385e1f9e5707e53f7355e0b14a5f70c439b2e332462182b",
+        "Bytes": 701
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "5f3e5a8e140cdc6a0b4b63b63d31cdc410de3aefbb3f88252d50ea213712cefb",
+        "Bytes": 410553
+      },
+      {
+        "File": "started.json",
+        "SHA256": "4eecb0f4af01ff660759ec85301a91a91f809bff010b4ce46626646f35c2aa1c",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B00/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "56b06e81abc00d97deeb23049dd87e4397393bed297b8b61c18566ad8afd47de",
+        "Bytes": 63087
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "56b06e81abc00d97deeb23049dd87e4397393bed297b8b61c18566ad8afd47de",
+        "Bytes": 63087
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "94e519b0e3f792094bbcba1d6e13f7ad7a487cf469773fbefb8bc115f10a9540",
+        "Bytes": 61753
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "56b06e81abc00d97deeb23049dd87e4397393bed297b8b61c18566ad8afd47de",
+        "Bytes": 63087
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "15d3619bad0726a0d678b261b3de8c620f6e6c4a485dd8a8ac9519f148172a49",
+        "Bytes": 384578
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "6dbccc0d8c86b0aa29e05e0d6010211ef835cd77d82def0447aa093f4fcebad6",
+        "Bytes": 522041
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "47736f8d70aa2fd32608ceab44647038241886a89e1e174eef6f69d004bce1ad",
+        "Bytes": 385621
+      },
+      {
+        "File": "record.json",
+        "SHA256": "8205e7356a1eeed946960891a3e98b26615d9e8180694c2ff69eb14cc7bc38a3",
+        "Bytes": 717
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "42905db426adc1752f3da959579c3a9d61d30c5cb7e040989f386fbd2482fbcc",
+        "Bytes": 1295868
+      },
+      {
+        "File": "started.json",
+        "SHA256": "e58f2260a572d1bf694ceb2e5f22d8616d28afb2e90f89cc12a09e8a47d60e8e",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B00/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "b419413b7d396fded5b9a43a7363f58f32381391e4c43c15f8afabf87b195da4",
+        "Bytes": 61865
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "b419413b7d396fded5b9a43a7363f58f32381391e4c43c15f8afabf87b195da4",
+        "Bytes": 61865
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "1d6bfa75161fa02b5f32d486baf61b63065af40c2d88f11a3bd0a7e9989330e2",
+        "Bytes": 60346
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "b419413b7d396fded5b9a43a7363f58f32381391e4c43c15f8afabf87b195da4",
+        "Bytes": 61865
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "323673ac79e471d954c6581532a5d294c70af09a497d6d2d921f938ab06d2ad0",
+        "Bytes": 319129
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "e271c1c6b69b7e021d15439d2fe680fd37fe8abbda07276ac2fbc29c27802d96",
+        "Bytes": 421994
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "a995c544cab8eaebf42a690b856cb1fa38174d08ed9a395a899e3537c09a5a8a",
+        "Bytes": 319822
+      },
+      {
+        "File": "record.json",
+        "SHA256": "619aff7918afc48426e0fc85650c96314a7963da076b7c9acb3b82fa609eba5b",
+        "Bytes": 721
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "54f951f69b542d78637d6fbf827e2fa698f544bca32c5227703ae06dda4207a5",
+        "Bytes": 1202724
+      },
+      {
+        "File": "started.json",
+        "SHA256": "299717db74583a33c6b49d241dce9afe9413073d63b6a62d29431554a0fdb095",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B00/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "aa7e9cbf0e9aed673ebf9362e529a7eb94c1355225c0b416790bf15ea11799fa",
+        "Bytes": 355722
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "24c218f47d088966c88fe1500ab32b3d196da6a98399a533ff2f1a8b53b203ed",
+        "Bytes": 467960
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ca53b9e674519594236f934078c6d470c43e74e0721bb871ffa22143be6c8540",
+        "Bytes": 356342
+      },
+      {
+        "File": "record.json",
+        "SHA256": "44acfd5758e04a0f4feae9c6116f973c01d71c6e8e62b722f8f595ab0d92e9bd",
+        "Bytes": 724
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "48d6d7e55ddfe64887864c510251f962fb280310759b8442c3c23032a7b313d6",
+        "Bytes": 1298157
+      },
+      {
+        "File": "started.json",
+        "SHA256": "8ff4ff5c8be0fe46f747bf57135d37e86a93e26d85df3bcaa168d43d2d71f57f",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B03/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "8c6b589076849b2e54f71ac88f4f5bb07a2bd626ea6f17d9f317e6d97800a974",
+        "Bytes": 31611
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "53cac4a627185be30481112fbc3a51b77fdef1ab97e06350047a88ca3e084192",
+        "Bytes": 322675
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "c3496def412447dbf49d0e53222a85952bb99113755ada676a864ab4150f4855",
+        "Bytes": 470991
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "23de202fe0e362e0ced2ead36dc80e56cd88614001edcf8b71a4eb4903577938",
+        "Bytes": 323981
+      },
+      {
+        "File": "record.json",
+        "SHA256": "2acfdeb5c3fd6c48a487094e207d5dff8fbbaa07124adaa78cbd71935b43f6ae",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "fc97be5f59036bcf0f67e7a47ec250087154684690326a25f5f69bc9b769a580",
+        "Bytes": 695260
+      },
+      {
+        "File": "started.json",
+        "SHA256": "623009ff50e117cd701d8691127b02d4c105de06685a27401fd1cbcb3e384258",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B03/width_4.5m/rep_002",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "2",
+      "AlgorithmSeed": "41002",
+      "StartX": "-7.533625316081934",
+      "StartY": "2.198346595484892",
+      "StartTheta": "0.0173262545275892",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "a790ea8e391c1ebd93e7dd19c1f45e4b1fb20446f237e7af26b7c5258c4d9062",
+        "Bytes": 25356
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "a790ea8e391c1ebd93e7dd19c1f45e4b1fb20446f237e7af26b7c5258c4d9062",
+        "Bytes": 25356
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "b35b347acc5a1ad5b256346b109c3ce9670fe023e1cb2c740dff0a339956afb3",
+        "Bytes": 31474
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "bca3da0e9f1a33ea582f215e62b963ed64f41b20ff33649269261165a86d7a24",
+        "Bytes": 314041
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a139750ee96e4f83a76bd64a2d66f23e5aac1c6deec00dab55d98bd847734778",
+        "Bytes": 455237
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "c267f42cfc3cda67615b0b1973aab6de16def66c7c35a9fee1b040ede125517d",
+        "Bytes": 315153
+      },
+      {
+        "File": "record.json",
+        "SHA256": "9e703e630919e80f78fe812f34e62140210688feb2a1924aa857569c529e4cf8",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "abc2b3702a66083b9504f079537b80fac1f211176d8ef77559512bbd8029adf3",
+        "Bytes": 673764
+      },
+      {
+        "File": "started.json",
+        "SHA256": "c3cbccd0a07bfa5285707bd8234d1f18d73d27d0ec61bad6f8c8eb3de27bc031",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B03/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "5d60dd5145135ef223669b4b5b4634c04ea8d06fd50f9d43fc5bc121c221f275",
+        "Bytes": 27433
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "92344e0484f45c22d6ec757ccaa3286ead72eb0cf20e095237ff1f6bba95a842",
+        "Bytes": 138872
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "469121e86abfa8b5122684f46d03b169dd5dc4545281f7815047a4a88eea7819",
+        "Bytes": 200406
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ac977af20dc189f2c6c9e3a6da1ffcf1ebacd0c74035946d9ad4e9c9167b0060",
+        "Bytes": 139718
+      },
+      {
+        "File": "record.json",
+        "SHA256": "90a65792a27d102005ac2d8cd79ceb2c3d47d58040fac4f1431776377f8a6029",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "9bbbc7f639e3d8a959bdc55564ea42eac19f6ce550741a8daa1d7329599e7ce9",
+        "Bytes": 429982
+      },
+      {
+        "File": "started.json",
+        "SHA256": "0b6e8823c731b7f906efd400b32925f9e1bd675b859fbb99e82afeeffb6f5886",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B03/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e2a69188ebd77494eb2280c63d1d08666088b28a7ce9b3bd0925e11173e8a26f",
+        "Bytes": 27958
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "66e2bf14f15113e75314001e4a9e252a092911bff67189a233950cf5802d7530",
+        "Bytes": 131683
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "0a780f61bb24420b327b31af61a2cecb0ae5d43b0c534ad686c30d2d5c8606f9",
+        "Bytes": 192012
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "d0a88e227e4d6fd88d39956cd134159d163455eac2af4ebc62935acd8ef248b9",
+        "Bytes": 132415
+      },
+      {
+        "File": "record.json",
+        "SHA256": "13f8ee4c542eacc22031f508ee3d532417bc20e9a723421f8c68e826c9ab6c33",
+        "Bytes": 714
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "0cff1f137057b6355e51c442d1ecc93a8051c4e5d2866fc82b5858aa10f3591d",
+        "Bytes": 397771
+      },
+      {
+        "File": "started.json",
+        "SHA256": "dc40cba71e14b343fb5b000ea727461caafc32431adcd6b66144a03bd9c21568",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B08/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "10de0fb9fdd886d977d22751385fd5a86b96a48aaf4fe9d1562f89f433620bf7",
+        "Bytes": 25594
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "8c6b589076849b2e54f71ac88f4f5bb07a2bd626ea6f17d9f317e6d97800a974",
+        "Bytes": 31611
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "53cac4a627185be30481112fbc3a51b77fdef1ab97e06350047a88ca3e084192",
+        "Bytes": 322675
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "c3496def412447dbf49d0e53222a85952bb99113755ada676a864ab4150f4855",
+        "Bytes": 470991
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "23de202fe0e362e0ced2ead36dc80e56cd88614001edcf8b71a4eb4903577938",
+        "Bytes": 323981
+      },
+      {
+        "File": "record.json",
+        "SHA256": "b29f0830707ec254c70b5d7eee0f74b10b4c9f906a6bf6990dc211a4fcc42767",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "1cc1f978a3e8b166fc3a23ec20b5ba79160b0e9086ffdfeeaa190ab950b31162",
+        "Bytes": 401198
+      },
+      {
+        "File": "started.json",
+        "SHA256": "e32663d482ae8202e0690ecb471358bc79d418ca4fd774df9bc8343926ab58af",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B08/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "9f1650af6dc78eb0fd0a25e6d3b5c884e02c54fce8beed296dfd8b4c84d52e86",
+        "Bytes": 34033
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "b35314bdf79ba0cd0e78cb2370f792830612f7cc4482fa9c28aa79fb754046a5",
+        "Bytes": 227651
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "7a243e7ecf51224e6c19797ecb04914576ac4a7f06ba34a94259efc598ed9f65",
+        "Bytes": 306453
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "bb5c50499ccd0962a6b12b5b16cea5329b099f1223629002112a9158a2a82f63",
+        "Bytes": 228850
+      },
+      {
+        "File": "record.json",
+        "SHA256": "56c5cefea74ce6528b579f310771da8230477f5ee5945001b1493db87658e429",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "59ba52964bf49fd10d1e8ac937037f0a6f9ddc8a7422346a53f1ff7960268164",
+        "Bytes": 369803
+      },
+      {
+        "File": "started.json",
+        "SHA256": "a98550a27881da29e3a7b3dac25499c6976b09cdcee287949f70dd4750e4081f",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S0/B08/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S0",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0793304e89efcd8f722a2fa3eb279cd1c4fe00b90e7a393aa1f4a79ac6f16aeb",
+        "Bytes": 35345
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5dac1c04d26aeef2f7b886be368fdf555d981223e67163f564ed27ec6b329b0b",
+        "Bytes": 271558
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a7ba013e54f67df7101e5de75b36726274f7b6d3dfb6b47b4cc136f2df859dd7",
+        "Bytes": 372754
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "4773f032a3546942a163e1a7a0fc04c450d537618db028134a37224763b82e6b",
+        "Bytes": 273243
+      },
+      {
+        "File": "record.json",
+        "SHA256": "1924c215c09c5b3fac0ac6c2cd62aee6c924d8c0155d6a732f6f97712dc5d3ea",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "75897440f6c16dec91063d369f0ee1efbb529f8ac507e2678ae06f940409a9cb",
+        "Bytes": 410522
+      },
+      {
+        "File": "started.json",
+        "SHA256": "bd548f6d82a25e54e4915d1192a45d4b41b42e912b03cc798d8daba1eab6b628",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B00/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "9ddb98e2c4ae3922fc52d0eee477a8e4c3af961e3f782f2cb00b039beee5ae4b",
+        "Bytes": 63096
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "9ddb98e2c4ae3922fc52d0eee477a8e4c3af961e3f782f2cb00b039beee5ae4b",
+        "Bytes": 63096
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "94e519b0e3f792094bbcba1d6e13f7ad7a487cf469773fbefb8bc115f10a9540",
+        "Bytes": 61753
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "9ddb98e2c4ae3922fc52d0eee477a8e4c3af961e3f782f2cb00b039beee5ae4b",
+        "Bytes": 63096
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "9276b93d5449ee5d12869bdaf5eb268e48350d2091d9b76cf113ceedd83fc27a",
+        "Bytes": 384826
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "e8a483414d8a444fc14296a584db98075f3db56dd60cc1b2dc22c213771ab78e",
+        "Bytes": 522045
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "9c51a2ea300d474e739cd2eabd4c722758ac20184a8dddef396f0da2ebc97753",
+        "Bytes": 385847
+      },
+      {
+        "File": "record.json",
+        "SHA256": "175d0b96effa6c0c9e3ad6df98d9a98431186f0aa72d8487038ff9e2fdadfec0",
+        "Bytes": 725
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "bda3881c951cfd60a7fa3c5e245768ca7340ac2b6cb940eddd1597148d764053",
+        "Bytes": 1295790
+      },
+      {
+        "File": "started.json",
+        "SHA256": "003eaf3d181da047dc89a4eb1d914fd599a7ce2513a21b7788aed172aca70445",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B00/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "0a546960a9bb4f5ee45c5c4cad0931b0a2b139c8bba23a10f900269b6166e52d",
+        "Bytes": 52529
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "0a546960a9bb4f5ee45c5c4cad0931b0a2b139c8bba23a10f900269b6166e52d",
+        "Bytes": 52529
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "bcb6cf295ac0dcc5b7e189f2fba03ebe99772a85d3aa351690f5c01eb4467e95",
+        "Bytes": 52515
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0a546960a9bb4f5ee45c5c4cad0931b0a2b139c8bba23a10f900269b6166e52d",
+        "Bytes": 52529
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "546f3461caec097fa40ceb0aeb09f993ed9c507657ded146e5b0b7c2373b7ac2",
+        "Bytes": 280437
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "769a119f5d7b3ae9805ff206fe0d68c617c5319ea255718669b29566b02edbed",
+        "Bytes": 379387
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "2d3756c3d385a2789d67da16a6cceb4fc84b4926e39af52bd94e2aa72c72f6bb",
+        "Bytes": 281085
+      },
+      {
+        "File": "record.json",
+        "SHA256": "37ed6bd757962149ef66aa7016defddd6e17adac6573e0a0b1bee83fdcf0829d",
+        "Bytes": 726
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "faa3fd245a5086d98d51c7267b057331d7a0fbce7e68549505b802c6d300a5bc",
+        "Bytes": 993667
+      },
+      {
+        "File": "started.json",
+        "SHA256": "1fb3e927514e4eabad937ebc10fbe4a4d539869cab922018d96419e9e8d15f27",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B00/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "04b0e4f39262f3fa619ef42702941d12d56fef9f752a1c752b7d4abef5d85464",
+        "Bytes": 52681
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "04b0e4f39262f3fa619ef42702941d12d56fef9f752a1c752b7d4abef5d85464",
+        "Bytes": 52681
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "80cb17995934c786cda21d44105fa2a6cad08be7e3ab3b316ddcb81a0350daab",
+        "Bytes": 52676
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "04b0e4f39262f3fa619ef42702941d12d56fef9f752a1c752b7d4abef5d85464",
+        "Bytes": 52681
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "69466cc931d01f50251502c91c8e3ed132a477b93bbc3b3e54e06540de788c72",
+        "Bytes": 297598
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "407b1c1b2d374cf48efcaba43a3865353235b1fb359bd092dc4a9f27a4c39246",
+        "Bytes": 397279
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "b81ac20f25501095bcdb39adbf7a1b34430c9977aff8a8bee090d68f435d3b2b",
+        "Bytes": 298216
+      },
+      {
+        "File": "record.json",
+        "SHA256": "78aefd6f7da66f5ccdb4b38eaccf51d2306d493b61b8fce950294416920d5295",
+        "Bytes": 725
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "c84b5003b8c83e06bf4e28d19ef12c281cbf90fd298165a9a9685fab8672c70f",
+        "Bytes": 1049365
+      },
+      {
+        "File": "started.json",
+        "SHA256": "6a0f56fa7489535eb0c6af55cd42a155c11f6b082dab49056538b01cd229af9d",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B03/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "f40639af4ca669a2aa709a508e1334c1935d216111b7acdcef3623d956e16314",
+        "Bytes": 25627
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "f40639af4ca669a2aa709a508e1334c1935d216111b7acdcef3623d956e16314",
+        "Bytes": 25627
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "ac0270ec5f14f37f40ea0d7315f02643fca9f5c9e8128588ed350a08fe28193a",
+        "Bytes": 31514
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "3d2ad2ed0c5ded893e2cb49ddbf15b86d4d0646d2a7de475c79402a66d949b62",
+        "Bytes": 305682
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "4dd25f5a4add9a3a3e2680d58c16c08fb966fce4057dc86f1c8e2fd6011fd78b",
+        "Bytes": 443306
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "13041da40f27c1b6378514fb9d0b3dcdd8fcf04a7d88a3fd4c128b70acda7516",
+        "Bytes": 307452
+      },
+      {
+        "File": "record.json",
+        "SHA256": "79eee8a83304d1724410ba556f440540af9a03b9829115a5edd0b9cdb306df79",
+        "Bytes": 702
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "ad0738c3a905fb8383a81f21fba0a67fc7b0765d87318884babb8fba8b239608",
+        "Bytes": 673636
+      },
+      {
+        "File": "started.json",
+        "SHA256": "28069a66f8cd75a9b7ad91dc82cfea413c4aaf75ade9c5e6d1cb469e81726531",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B03/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "5d60dd5145135ef223669b4b5b4634c04ea8d06fd50f9d43fc5bc121c221f275",
+        "Bytes": 27433
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "92344e0484f45c22d6ec757ccaa3286ead72eb0cf20e095237ff1f6bba95a842",
+        "Bytes": 138872
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "469121e86abfa8b5122684f46d03b169dd5dc4545281f7815047a4a88eea7819",
+        "Bytes": 200406
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ac977af20dc189f2c6c9e3a6da1ffcf1ebacd0c74035946d9ad4e9c9167b0060",
+        "Bytes": 139718
+      },
+      {
+        "File": "record.json",
+        "SHA256": "28ce4f31e81bec145d04aa90dab2e33b975a3b87f57fae45871d3fe389ccb00b",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "ce877f4b27e4f8329b5dbcc57717a187195d2ceea9f0e11d6aafcf395d9304f0",
+        "Bytes": 430389
+      },
+      {
+        "File": "started.json",
+        "SHA256": "3de8ece6b2dd231749664ed00611e257b132784a512f4bf334bb8f0590428546",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B03/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e2a69188ebd77494eb2280c63d1d08666088b28a7ce9b3bd0925e11173e8a26f",
+        "Bytes": 27958
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "66e2bf14f15113e75314001e4a9e252a092911bff67189a233950cf5802d7530",
+        "Bytes": 131683
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "0a780f61bb24420b327b31af61a2cecb0ae5d43b0c534ad686c30d2d5c8606f9",
+        "Bytes": 192012
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "d0a88e227e4d6fd88d39956cd134159d163455eac2af4ebc62935acd8ef248b9",
+        "Bytes": 132415
+      },
+      {
+        "File": "record.json",
+        "SHA256": "bf5b3a41accc03533e7eb8dc6268eb5a70495426660b7b1d536f2e8199241373",
+        "Bytes": 707
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "63c2f19a47d070f4aeb6ccca13e37321a7608f2e83eedd9e64e086cd32a161d3",
+        "Bytes": 1935805
+      },
+      {
+        "File": "started.json",
+        "SHA256": "e0d7aa8cad24ce22ea9391c96667e08895ed1306f8469fc786291436ffc5fb85",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B08/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "f40639af4ca669a2aa709a508e1334c1935d216111b7acdcef3623d956e16314",
+        "Bytes": 25627
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "f40639af4ca669a2aa709a508e1334c1935d216111b7acdcef3623d956e16314",
+        "Bytes": 25627
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "ac0270ec5f14f37f40ea0d7315f02643fca9f5c9e8128588ed350a08fe28193a",
+        "Bytes": 31514
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "3d2ad2ed0c5ded893e2cb49ddbf15b86d4d0646d2a7de475c79402a66d949b62",
+        "Bytes": 305682
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "4dd25f5a4add9a3a3e2680d58c16c08fb966fce4057dc86f1c8e2fd6011fd78b",
+        "Bytes": 443306
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "13041da40f27c1b6378514fb9d0b3dcdd8fcf04a7d88a3fd4c128b70acda7516",
+        "Bytes": 307452
+      },
+      {
+        "File": "record.json",
+        "SHA256": "09f6bd4a57c3dd5bf50f1ae03fd02d327c53d587d317179becb337db16b84802",
+        "Bytes": 701
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "53a38adfa6b73dca4036252ea0701459e3d5db0294043af148c52bcda184bc75",
+        "Bytes": 388181
+      },
+      {
+        "File": "started.json",
+        "SHA256": "fdde11686f1992c16e1216484c7306f1c8b3b708de76507fca875cf8b68d4312",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B08/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "9f1650af6dc78eb0fd0a25e6d3b5c884e02c54fce8beed296dfd8b4c84d52e86",
+        "Bytes": 34033
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "b35314bdf79ba0cd0e78cb2370f792830612f7cc4482fa9c28aa79fb754046a5",
+        "Bytes": 227651
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "7a243e7ecf51224e6c19797ecb04914576ac4a7f06ba34a94259efc598ed9f65",
+        "Bytes": 306453
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "bb5c50499ccd0962a6b12b5b16cea5329b099f1223629002112a9158a2a82f63",
+        "Bytes": 228850
+      },
+      {
+        "File": "record.json",
+        "SHA256": "8ce7cb8068aedb44b5ac2092c0ddf3b2b550fef821c0cb2bfb25afd50e02bc15",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "d4c3fde11de5cb40818b461e8ad9a8955e4c13599f8a92c2da19a556d27f5985",
+        "Bytes": 369885
+      },
+      {
+        "File": "started.json",
+        "SHA256": "467cf362200a07e09b6d3134c6be1cbdb40579d38982614b7e441dc47a25cf47",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S1/B08/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S1",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0793304e89efcd8f722a2fa3eb279cd1c4fe00b90e7a393aa1f4a79ac6f16aeb",
+        "Bytes": 35345
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5dac1c04d26aeef2f7b886be368fdf555d981223e67163f564ed27ec6b329b0b",
+        "Bytes": 271558
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a7ba013e54f67df7101e5de75b36726274f7b6d3dfb6b47b4cc136f2df859dd7",
+        "Bytes": 372754
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "4773f032a3546942a163e1a7a0fc04c450d537618db028134a37224763b82e6b",
+        "Bytes": 273243
+      },
+      {
+        "File": "record.json",
+        "SHA256": "7a43d116d7f95367ed908875a0a06abb0150e7cc9483e1fcfa9cc58e774a5c38",
+        "Bytes": 711
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "ad0559d6a980fd61ea29b7cc7c9a515d9d2a6495ef60e3f4be1f7abe6ef1fe86",
+        "Bytes": 410600
+      },
+      {
+        "File": "started.json",
+        "SHA256": "0ff430beb3c099d07c33d4b38caf2539b20b692ffad1b044a99ecd021bcfd41d",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B00/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "758713ede2e0243136140b0fb8b9c144d8b037f992dde3b8a64968db4efc4c6a",
+        "Bytes": 61729
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "758713ede2e0243136140b0fb8b9c144d8b037f992dde3b8a64968db4efc4c6a",
+        "Bytes": 61729
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "ea03804bfc3fddca91fbbcce39a7a1831245c5880d58b78608fdec2d8731a163",
+        "Bytes": 60439
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "758713ede2e0243136140b0fb8b9c144d8b037f992dde3b8a64968db4efc4c6a",
+        "Bytes": 61729
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5bd44dc8b2172e3d8ec523652b7ab2350bd38f2755abf5aeb5c53ab2aa1583a0",
+        "Bytes": 316011
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "665a9de30ef957775ec956fbe67fda4dbf7aad71508c376dc28d84f2b49718e6",
+        "Bytes": 426855
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "7cc9deb2ba6fcae137fd03b1f2bc3ad91abf15b5ef4258e6e7c40e5a99768b45",
+        "Bytes": 316911
+      },
+      {
+        "File": "record.json",
+        "SHA256": "d4525b31581e5f1419f6a4fbc6401c6a1e7d4c2687484c916251ce3725b2c87d",
+        "Bytes": 719
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "f30a819bf71bcda07b2ea9181aca489e1ccb0d4f837d877f0a00f9f36574cebb",
+        "Bytes": 1170141
+      },
+      {
+        "File": "started.json",
+        "SHA256": "1f640fa01498ddc83c47a8b7662ab09300995097e51c7a54a0957e66540e9c61",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B00/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "a625ec6876462eb95170f3e1caf1d97e5e20d32fa72548727932ab692ed3dc95",
+        "Bytes": 61785
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "a625ec6876462eb95170f3e1caf1d97e5e20d32fa72548727932ab692ed3dc95",
+        "Bytes": 61785
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "1d6bfa75161fa02b5f32d486baf61b63065af40c2d88f11a3bd0a7e9989330e2",
+        "Bytes": 60346
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "a625ec6876462eb95170f3e1caf1d97e5e20d32fa72548727932ab692ed3dc95",
+        "Bytes": 61785
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "7d76495a4e6f3cbd2164178658259b755700eed1e677923fa5c4040bd44e5348",
+        "Bytes": 319080
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "f8a76230bd7c1f7c54407fe87a1ea9feb2d99993140af643298dfbad4608bc15",
+        "Bytes": 421944
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "51ea032975893a44430e69539618474b5c542c60dc1c460d8266a6fae720fbc2",
+        "Bytes": 319757
+      },
+      {
+        "File": "record.json",
+        "SHA256": "1d19a42b06be512c31d4d31aa7e80854dac21f674240dadf0670621de74d16a8",
+        "Bytes": 713
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "5199906a890fdb67f56a674c6fb8856715cd6d0ab76a95f60a36883ef9ffbe83",
+        "Bytes": 1202715
+      },
+      {
+        "File": "started.json",
+        "SHA256": "df595f3c647721c2d29b280945d32265eca0485684193ab1a7f032b60d5df4f9",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B00/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B00",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "f0f0cff3717ed725afdb2eb17c6321adcb2fd51c3ed1e506b9aa8540e160274d",
+        "Bytes": 60465
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "aa7e9cbf0e9aed673ebf9362e529a7eb94c1355225c0b416790bf15ea11799fa",
+        "Bytes": 355722
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "24c218f47d088966c88fe1500ab32b3d196da6a98399a533ff2f1a8b53b203ed",
+        "Bytes": 467960
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ca53b9e674519594236f934078c6d470c43e74e0721bb871ffa22143be6c8540",
+        "Bytes": 356342
+      },
+      {
+        "File": "record.json",
+        "SHA256": "f5e852299cd442896cec1f8c41da6a5bc64b3af146d77cf6515b665af1369d4b",
+        "Bytes": 732
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "eb9e9500262192dc2a8ef6c9173b2a31cd13b98876355f17873acee639a98246",
+        "Bytes": 1298817
+      },
+      {
+        "File": "started.json",
+        "SHA256": "94d844c6b2cdb7bc3e9d4834e912d60b7808d46f0a6baed62870063b4216fbe1",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B03/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "7597ef763e9ef358bfe7e1bf5e35f1b4d28022c24fd8bd7f894ed8f9cdce43b6",
+        "Bytes": 25644
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "7597ef763e9ef358bfe7e1bf5e35f1b4d28022c24fd8bd7f894ed8f9cdce43b6",
+        "Bytes": 25644
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "f038fe1e99da9e1abd5906d34884b506c2900ab298d3728d2ff897de184c0585",
+        "Bytes": 31466
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "42d09c6a2ace4193a5d91d870619060844c53aa3b9673fd9490e7038b4790574",
+        "Bytes": 291979
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "1d7538a3c1e89e09344f74e6524143b4daa2faa10bee28b32ee52fc457d8d613",
+        "Bytes": 423491
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "a406af4d5f85bac31cc8258b8739f63c13986ce57c103328f85708b05be9e5cd",
+        "Bytes": 293660
+      },
+      {
+        "File": "record.json",
+        "SHA256": "25008cb65dea6f0aa4020bd59aa2d44c9b0c3e44eca5efcba654ee5d0bf4aaac",
+        "Bytes": 712
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "33b8d7245c5aba1c6b53f8264e85c810c58e7dfd976266247d8a39968b7828c8",
+        "Bytes": 677950
+      },
+      {
+        "File": "started.json",
+        "SHA256": "439be87f9fa8f86bc9e6d969d6f7d535fee4371e706433a4d1c887d1f7fb18f2",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B03/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "5d60dd5145135ef223669b4b5b4634c04ea8d06fd50f9d43fc5bc121c221f275",
+        "Bytes": 27433
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "92344e0484f45c22d6ec757ccaa3286ead72eb0cf20e095237ff1f6bba95a842",
+        "Bytes": 138872
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "469121e86abfa8b5122684f46d03b169dd5dc4545281f7815047a4a88eea7819",
+        "Bytes": 200406
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "ac977af20dc189f2c6c9e3a6da1ffcf1ebacd0c74035946d9ad4e9c9167b0060",
+        "Bytes": 139718
+      },
+      {
+        "File": "record.json",
+        "SHA256": "244ca81a4173d3707d51d4f45d331b270e8d2758bf879968663dc27d9f2a2b14",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "2391270ae802a300b87208da5c853f1e92009eabe1025a21673e9b16e0163364",
+        "Bytes": 431535
+      },
+      {
+        "File": "started.json",
+        "SHA256": "10af70df775af28c94e794d530f16e48c0f380cf446512c090aed99717766dd8",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B03/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B03",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "e2a69188ebd77494eb2280c63d1d08666088b28a7ce9b3bd0925e11173e8a26f",
+        "Bytes": 27958
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "66e2bf14f15113e75314001e4a9e252a092911bff67189a233950cf5802d7530",
+        "Bytes": 131683
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "0a780f61bb24420b327b31af61a2cecb0ae5d43b0c534ad686c30d2d5c8606f9",
+        "Bytes": 192012
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "d0a88e227e4d6fd88d39956cd134159d163455eac2af4ebc62935acd8ef248b9",
+        "Bytes": 132415
+      },
+      {
+        "File": "record.json",
+        "SHA256": "d89a9ac420dea1020ed3291181c27b0248bc6d5b84bf68d9eea2775481f98758",
+        "Bytes": 715
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "190ca5a28b6f8a96511c7e333bc810cd06462659ebb23019af559057cef4bb2c",
+        "Bytes": 397932
+      },
+      {
+        "File": "started.json",
+        "SHA256": "5302e3d5fe2e2d5fb95ba4dd752297c235c5c6e1bc43204a622534cce2d0c36b",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B08/width_4.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "4.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "7597ef763e9ef358bfe7e1bf5e35f1b4d28022c24fd8bd7f894ed8f9cdce43b6",
+        "Bytes": 25644
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "7597ef763e9ef358bfe7e1bf5e35f1b4d28022c24fd8bd7f894ed8f9cdce43b6",
+        "Bytes": 25644
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "f038fe1e99da9e1abd5906d34884b506c2900ab298d3728d2ff897de184c0585",
+        "Bytes": 31466
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "42d09c6a2ace4193a5d91d870619060844c53aa3b9673fd9490e7038b4790574",
+        "Bytes": 291979
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "1d7538a3c1e89e09344f74e6524143b4daa2faa10bee28b32ee52fc457d8d613",
+        "Bytes": 423491
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "a406af4d5f85bac31cc8258b8739f63c13986ce57c103328f85708b05be9e5cd",
+        "Bytes": 293660
+      },
+      {
+        "File": "record.json",
+        "SHA256": "df6b17643ceeb13aefe3212ba76e85713e35947b1f9b13f46a7d9f432b023b83",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "37a70d7277616c2edd9e5689cd2d331d33e60af3b59d708325ef85f4b2034e4c",
+        "Bytes": 377973
+      },
+      {
+        "File": "started.json",
+        "SHA256": "2406f1c11394a63eba9ce744cfb7206b0a015ac558eadd5a366c85388cd4e318",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B08/width_5.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "5.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "2.7537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "26c246d02208249dd6e912869b78d0dfe02a4e3daec680d9d5d6c867193a755f",
+        "Bytes": 25002
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "e35659a0994b58ada85f80f2bafd4f4c4be82fc89e5bab12010b03aa971b4c4e",
+        "Bytes": 23006
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "9f1650af6dc78eb0fd0a25e6d3b5c884e02c54fce8beed296dfd8b4c84d52e86",
+        "Bytes": 34033
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "b35314bdf79ba0cd0e78cb2370f792830612f7cc4482fa9c28aa79fb754046a5",
+        "Bytes": 227651
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "7a243e7ecf51224e6c19797ecb04914576ac4a7f06ba34a94259efc598ed9f65",
+        "Bytes": 306453
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "bb5c50499ccd0962a6b12b5b16cea5329b099f1223629002112a9158a2a82f63",
+        "Bytes": 228850
+      },
+      {
+        "File": "record.json",
+        "SHA256": "321cf87577087febc2e4125aa9aca56fac81b5239087174adbf4d7a994419260",
+        "Bytes": 703
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "a44e32597637e5a75ebe27ee0f71566d73ac061e8b223779446d92be2c6cc228",
+        "Bytes": 369884
+      },
+      {
+        "File": "started.json",
+        "SHA256": "2307e4931ca809430d95ce9f851c70093d9f314c6d464e284a8b3be8d383b9b2",
+        "Bytes": 136
+      }
+    ]
+  },
+  {
+    "Folder": "Stage2_Formal/runs/S2/B08/width_6.5m/rep_001",
+    "OriginalBatch": "DMU_EFS_Park_Static_Obstacle_Final_Experiments",
+    "OriginalFreezeSHA256": "2487fe30e54de72452240940d11c1b368f647c901757f29b9887dfbec94a96a6",
+    "TaskIdentity": {
+      "Phase": "formal",
+      "Map": "S2",
+      "Optional": "False",
+      "ID": "B08",
+      "Width_m": "6.5",
+      "Replicate": "1",
+      "AlgorithmSeed": "41001",
+      "StartX": "-7.430984767669691",
+      "StartY": "3.2537104573088467",
+      "StartTheta": "-0.0157613918152849",
+      "GoalX": "0",
+      "GoalY": "-4.685",
+      "GoalTheta": "1.5707963267948966",
+      "NativeBudget_s": "120",
+      "Grace_s": "1",
+      "PhysicalClearance_m": "0.15",
+      "PlanningReserve_m": "0.02",
+      "TimeStep_s": "0.05"
+    },
+    "Files": [
+      {
+        "File": "native_final_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_optimized_path.csv",
+        "SHA256": "287b50bda64b417f3164b740923cc99cd0802c609b178cf020e9804a1ce5d91d",
+        "Bytes": 25554
+      },
+      {
+        "File": "native_raw_path.csv",
+        "SHA256": "c64830248ab078eae8bacda702f4cdd79f33653e3d8776e68ed02f13b3670186",
+        "Bytes": 23929
+      },
+      {
+        "File": "public_physical_path.csv",
+        "SHA256": "0793304e89efcd8f722a2fa3eb279cd1c4fe00b90e7a393aa1f4a79ac6f16aeb",
+        "Bytes": 35345
+      },
+      {
+        "File": "public_reference.csv",
+        "SHA256": "5dac1c04d26aeef2f7b886be368fdf555d981223e67163f564ed27ec6b329b0b",
+        "Bytes": 271558
+      },
+      {
+        "File": "public_tracking.csv",
+        "SHA256": "a7ba013e54f67df7101e5de75b36726274f7b6d3dfb6b47b4cc136f2df859dd7",
+        "Bytes": 372754
+      },
+      {
+        "File": "public_tracking_reference.csv",
+        "SHA256": "4773f032a3546942a163e1a7a0fc04c450d537618db028134a37224763b82e6b",
+        "Bytes": 273243
+      },
+      {
+        "File": "record.json",
+        "SHA256": "1fd6e3393ed7c5655c79a5dfecd4a6675faf9e4681a4b19c10aca02b9a1d167d",
+        "Bytes": 702
+      },
+      {
+        "File": "result.mat",
+        "SHA256": "95eb5c76cd12978b67bff2dd856384ef0f768848ecc3425c5e83a3cc832ecf1a",
+        "Bytes": 410595
+      },
+      {
+        "File": "started.json",
+        "SHA256": "5576e854063600f95ffe0266bc0a42cc6c08a6b19cbb09bc934fdae55c3dc8ff",
+        "Bytes": 136
+      }
+    ]
+  }
+]

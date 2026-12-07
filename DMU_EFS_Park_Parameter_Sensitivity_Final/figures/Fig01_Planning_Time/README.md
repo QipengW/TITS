@@ -1,0 +1,3 @@
+Copy this entire folder anywhere, open MATLAB R2023b, then run plot_Fig01_Planning_Time. No original planner or workspace is required. Input MAT and CSV contain genuine completed records only. Empty entries remain NaN; no simulated/interpolated observations. Native FIG, vector PDF and 600 DPI PNG are exported.
+
+Paired one-at-a-time sensitivity of DMU-EFS-Park: planning time (s). Each width uses three seeds; error bars denote sample standard deviation when at least two eligible values exist. The vertical line marks the default. 
